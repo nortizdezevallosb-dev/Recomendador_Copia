@@ -1,0 +1,127 @@
+# ============================================================================
+#  Modelo de CE SAG — configuración de producción (IOC Quellaveco)
+#  Todo lo que cambia con la operación vive aquí, no en el código.
+# ============================================================================
+
+version_modelo: "2026.09.26b"
+
+lineas: [1, 2]
+
+# --- Relineos (fechas oficiales, 07:00). Agregar la nueva fila en cada relineo:
+#     el contador de Mt se reinicia solo al cruzar la fecha.
+relineos:
+  1:
+    C2: "2023-06-13 07:00"
+    C3: "2024-01-19 13:16"
+    C4: "2024-07-13 05:37"
+    C5: "2025-01-19 16:06"
+    C6: "2025-08-25 03:22"
+    C7: "2026-03-19 13:07"
+    C8: "2026-10-05 17:28"
+  2:
+    C2: "2023-10-03 07:00"
+    C3: "2024-04-06 07:36"
+    C4: "2024-10-07 04:46"
+    C5: "2025-05-12 11:17"
+    C6: "2025-12-14 01:52"
+    C7: "2026-07-11 22:35"
+
+
+seeq:
+  datasource_planta: QVC-PHD-MES
+  feeders:        # n_feeders_efectivos = RunStop ≥ 0.5 y velocidad > 5 (igual que el export)
+    1: {vel: [PCS.P.ML1_ALIMENTACION.3140FE001.DRV.RBKOUT.VALUE, PCS.P.ML1_ALIMENTACION.3140FE002.DRV.RBKOUT.VALUE, PCS.P.ML1_ALIMENTACION.3140FE003.DRV.RBKOUT.VALUE, PCS.P.ML1_ALIMENTACION.3140FE004.DRV.RBKOUT.VALUE],
+        runstop: [DOM.P.ML1_ALIMENTACION.3140FE001.DRV.STATUS1.HLT, DOM.P.ML1_ALIMENTACION.3140FE002.DRV.STATUS1.HLT, DOM.P.ML1_ALIMENTACION.3140FE003.DRV.STATUS1.HLT, DOM.P.ML1_ALIMENTACION.3140FE004.DRV.STATUS1.HLT]}
+    2: {vel: [PCS.P.ML2_ALIMENTACION.3140FE005.DRV.RBKOUT.VALUE, PCS.P.ML2_ALIMENTACION.3140FE006.DRV.RBKOUT.VALUE, PCS.P.ML2_ALIMENTACION.3140FE007.DRV.RBKOUT.VALUE, PCS.P.ML2_ALIMENTACION.3140FE008.DRV.RBKOUT.VALUE],
+        runstop: [DOM.P.ML2_ALIMENTACION.3140FE005.DRV.STATUS1.HLT, DOM.P.ML2_ALIMENTACION.3140FE006.DRV.STATUS1.HLT, DOM.P.ML2_ALIMENTACION.3140FE007.DRV.STATUS1.HLT, DOM.P.ML2_ALIMENTACION.3140FE008.DRV.STATUS1.HLT]}
+  bolas_totalizador:   # kg_ult_24h = bolas_recargas (eventos con UPSERT en estado/bolas_eventos.parquet)
+    1: PCS.P.ML1_ALIMENTACION.3210QFQIC961.TOT.CS
+    2: PCS.P.ML2_ALIMENTACION.3210QFQIC971.TOT.CS
+
+# --- Geometría y desgaste. Constantes EXTERNAS: no se ajustan con datos
+#     (no son identificables desde el CE; ver MODEL_CARD.md).
+geometria:
+  D_nuevo_m: 11.936            # D sobre placa, revestimiento nuevo (Bradken)
+  D_bola_m: 0.127              # bola de 5"
+  placa_a: 1.48                # pérdida de placa [mm] = a·Mt + b·Mt²
+  placa_b: 0.086
+  k_acero_t_por_mm:
+    1: 6.26                    # calibrado: 265 t a 15.2 Mt (Bradken, SAG1)
+    2: 6.67                    # ESCALADO desde SAG1 por razón de saltos de relineo
+  mt_breakin: 0.6              # Mt, constante de asentamiento
+
+# --- Filtro de calidad de dato ("todos los rangos"). NO filtrar régimen.
+filtros:
+  rpm_min: 6
+  tph_min: 1500
+  zv_min: 50                   # t/h en la zaranda de la línea
+  zv_congelada_min: 10         # minutos con desviación cero = sensor congelado
+  pebbles_generado_max: 1450   # trip de faja
+  ce_min: 2.5
+  ce_max: 12.0
+  f80_min: 10
+  phi_min: 0.3
+  w_min: 300
+  arranque_max_min: 90         # la variable de arranque vale 0 pasado este tiempo
+  mineral:                     # MINA_OK sobre mineral ALINEADO (stockpile v3.1)
+    cu_min: 0.30
+    axb_min: 10
+    cao_min: 0.1
+    cpy_min: 0.1
+    publicable: 1
+
+# --- Ancla dinámica
+ancla:
+  ventana_h: 24
+  rezago_h:
+    monitoreo: 1
+    pronostico: 24
+  min_horas: 6
+
+# --- Capa ML (solo para predecir; nunca para what-if ni diagnóstico)
+ml:
+  usar: {1: true, 2: true}
+  # Solo mineral y molino. Se sacaron nivel de pila, nivel de hopper, feeders
+  # efectivos y generación de pebbles (variables del circuito, no del SAG): cuestan
+  # 0.04 pp en SAG1 y 0.03 pp en SAG2, o sea nada, y ensucian el alcance del modelo.
+  # Impactos, arranque y |ΔTPH| sí se quedan: sacarlos cuesta 0.26 y 0.49 pp.
+  variables: [Axb, BWI, F80, g_fino, g_i1, g_i2, g_grueso, tops, phi, W, Mt, breakin,
+              imp, bolas24, arranque, dTPH]
+  hiperparametros:
+    max_iter: 250
+    learning_rate: 0.03
+    max_depth: 4
+    l2_regularization: 10.0
+    min_samples_leaf: 2000
+    random_state: 0
+
+# --- What-if
+whatif:
+  estabilidad_max_pct: 50      # coeficientes más inestables que esto se rechazan
+  fuera_rango_max_pct: 10      # % del escenario fuera del rango entrenado que dispara aviso
+
+# --- Entrenamiento y validación
+entrenamiento:
+  inicio: "2024-01-01"
+  cortes_origen_movil: ["2025-09-30", "2025-12-31", "2026-03-31", "2026-06-30"]
+  horizonte_prueba_dias: 60
+  # Compuertas de aceptación: si no se cumplen, el modelo NO se publica.
+  compuertas:
+    rmse_monitoreo_max_pct: 12.0
+    mape_dia_monitoreo_max_pct: 5.0
+    ml_gana_min_ventanas: 3          # de 4; si no, la capa ML se desactiva sola
+    sesgo_abs_max_pct: 3.0
+
+# --- Scoring en línea
+scoring:
+  ventana_pull_min: 120        # historia que se trae en cada corrida (rolling de 10 min, arranque)
+  retraso_min: 4               # ZV1/ZV2 llegan con 2–7 min de atraso al historian
+  buffer_residuos_h: 50        # residuos guardados para el ancla
+  datasource: "IOC Modelos"
+  prefijo_senal: "CE_SAG"
+
+# --- Monitoreo de deriva del propio modelo
+deriva:
+  ventana_dias: 7
+  rmse_alarma_pct: 13.0
+  sesgo_alarma_pct: 4.0

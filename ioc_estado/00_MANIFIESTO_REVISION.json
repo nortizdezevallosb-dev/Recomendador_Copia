@@ -1,0 +1,5113 @@
+{
+  "proyecto": "/home/datalab/.ioc_estado",
+  "generado_en": "2026-11-28T03:19:31.460418",
+  "incluidos": [
+    {
+      "archivo": "analisis/_morrell_mon.py",
+      "oculto": false,
+      "bytes": 3216,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/ana_tg_apc.json",
+      "oculto": false,
+      "bytes": 4427,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/anticipa_6m.json",
+      "oculto": false,
+      "bytes": 5245,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/anticipa_6m.py",
+      "oculto": false,
+      "bytes": 7704,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/ayer.py",
+      "oculto": false,
+      "bytes": 4520,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/ayer_9nov.json",
+      "oculto": false,
+      "bytes": 4195,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/backfill_presion_descansos.py",
+      "oculto": false,
+      "bytes": 1885,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/backtest_peso2.json",
+      "oculto": false,
+      "bytes": 4082,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/backtest_rpm.json",
+      "oculto": false,
+      "bytes": 3612,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/bt_mc_peb.json",
+      "oculto": false,
+      "bytes": 1432,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/bt_mc_peb.py",
+      "oculto": false,
+      "bytes": 3781,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/bt_peb_exo.json",
+      "oculto": false,
+      "bytes": 1897,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/bt_peb_exo.py",
+      "oculto": false,
+      "bytes": 6884,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/bt_peso.py",
+      "oculto": false,
+      "bytes": 5381,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/bt_peso2.py",
+      "oculto": false,
+      "bytes": 6302,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/bt_rpm.py",
+      "oculto": false,
+      "bytes": 4190,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/buscar_cucn.py",
+      "oculto": false,
+      "bytes": 670,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/buscar_cucn2.py",
+      "oculto": false,
+      "bytes": 1083,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/buscar_pub.py",
+      "oculto": false,
+      "bytes": 497,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/buscar_pub2.py",
+      "oculto": false,
+      "bytes": 728,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/ce_jbjc_U.json",
+      "oculto": false,
+      "bytes": 4338,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/ce_jbjc_suave.json",
+      "oculto": false,
+      "bytes": 2780,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/ce_modelo_desde_mayo_ucs_2026-10-29.json",
+      "oculto": false,
+      "bytes": 7137,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/ce_sag1_sensibilidad_axb_2026-10-27.json",
+      "oculto": false,
+      "bytes": 5288,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/chancado_peb.json",
+      "oculto": false,
+      "bytes": 17327,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/circuito_axb40_2026-10-23.csv",
+      "oculto": false,
+      "bytes": 2431,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/circuito_palancas_axb32_2026-10-23.csv",
+      "oculto": false,
+      "bytes": 2613,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/curvas_graf.json",
+      "oculto": false,
+      "bytes": 13219,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/dispersion_modelos.json",
+      "oculto": false,
+      "bytes": 58484,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/dispersion_modelos.py",
+      "oculto": false,
+      "bytes": 2959,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/efectos_pebbles_turno_2026-10-22.csv",
+      "oculto": false,
+      "bytes": 351,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/ejecutivo_6m.json",
+      "oculto": false,
+      "bytes": 2093,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/ejecutivo_6m.py",
+      "oculto": false,
+      "bytes": 6592,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/escenarios_2026-10-22.csv",
+      "oculto": false,
+      "bytes": 3418,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/escenarios_campana_2026-10-22.csv",
+      "oculto": false,
+      "bytes": 29026,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/escenarios_dias_campana_2026-10-22.csv",
+      "oculto": false,
+      "bytes": 18866,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/esperar_y_backtest.sh",
+      "oculto": false,
+      "bytes": 245,
+      "extension": ".sh"
+    },
+    {
+      "archivo": "analisis/estado_prueba/ahora.json",
+      "oculto": false,
+      "bytes": 830,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/estado_prueba2/ahora.json",
+      "oculto": false,
+      "bytes": 834,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/ev_peso.json",
+      "oculto": false,
+      "bytes": 989,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/graficas_dureza_2026-10-30.json",
+      "oculto": false,
+      "bytes": 136840,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/granulometria_axb_bajo_vs_22oct.csv",
+      "oculto": false,
+      "bytes": 689,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/guardias_12m.json",
+      "oculto": false,
+      "bytes": 1549965,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/holistico/hueco_resumen.json",
+      "oculto": false,
+      "bytes": 7124,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/holistico/rampas_SAG1.csv",
+      "oculto": false,
+      "bytes": 2417,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/holistico/rampas_SAG2.csv",
+      "oculto": false,
+      "bytes": 2266,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/holistico/resumen.json",
+      "oculto": false,
+      "bytes": 5502,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/holistico/tres_huecos.json",
+      "oculto": false,
+      "bytes": 6338,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/holistico_6m.py",
+      "oculto": false,
+      "bytes": 8155,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/hueco_6m.py",
+      "oculto": false,
+      "bytes": 5162,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/inchancables_css_turno_2026-10-23.csv",
+      "oculto": false,
+      "bytes": 27286,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/inchancables_presion_css_2026-10-23.csv",
+      "oculto": false,
+      "bytes": 403,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/inchancables_presion_eventos_2026-10-23.csv",
+      "oculto": false,
+      "bytes": 11801,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/inchancables_severidad_css_2026-10-23.csv",
+      "oculto": false,
+      "bytes": 92761,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/inchancables_variables_2026-10-23.csv",
+      "oculto": false,
+      "bytes": 3671,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/jbjc_boxplot.json",
+      "oculto": false,
+      "bytes": 2817,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/lims_ts.py",
+      "oculto": false,
+      "bytes": 881,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/modelo_apc_2026-10-23.json",
+      "oculto": false,
+      "bytes": 277,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/morrell_c.py",
+      "oculto": false,
+      "bytes": 2867,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/oficial_dia_SAG1.csv",
+      "oculto": false,
+      "bytes": 18426,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/oficial_dia_SAG2.csv",
+      "oculto": false,
+      "bytes": 19816,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/perfil_granulometrico_eval.csv",
+      "oculto": false,
+      "bytes": 22413,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/piloto_pot.json",
+      "oculto": false,
+      "bytes": 583,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/piloto_pot.py",
+      "oculto": false,
+      "bytes": 1620,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/planta_axb40_2026-10-22.csv",
+      "oculto": false,
+      "bytes": 540,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/planta_palancas_axb30_fina_2026-10-22.csv",
+      "oculto": false,
+      "bytes": 881,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/prioridad_cr.json",
+      "oculto": false,
+      "bytes": 2052,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/prioridad_cr.py",
+      "oculto": false,
+      "bytes": 4060,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/prueba_api.json",
+      "oculto": false,
+      "bytes": 203901,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/prueba_api_bolas.json",
+      "oculto": false,
+      "bytes": 295657,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/prueba_tipo_mineral_2026-10-28.json",
+      "oculto": false,
+      "bytes": 1333,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/pub_aqp_tags.csv",
+      "oculto": false,
+      "bytes": 100354,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/pv_once.py",
+      "oculto": false,
+      "bytes": 450,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/r2_modelos.json",
+      "oculto": false,
+      "bytes": 10627,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/r2_modelos.py",
+      "oculto": false,
+      "bytes": 2299,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/recursivo_validacion_2026-10-30.json",
+      "oculto": false,
+      "bytes": 1064,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/reentreno_criterio_v3.json",
+      "oculto": false,
+      "bytes": 580,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/reentreno_criterio_v3.py",
+      "oculto": false,
+      "bytes": 4655,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/reentreno_pilecam_2026-10-28.json",
+      "oculto": false,
+      "bytes": 1163,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/retro_6m/episodios.csv",
+      "oculto": false,
+      "bytes": 53279,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/retro_6m/resumen.json",
+      "oculto": false,
+      "bytes": 15311,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/retro_6m.py",
+      "oculto": false,
+      "bytes": 11174,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/retro_peb/episodios_SAG1.csv",
+      "oculto": false,
+      "bytes": 40175,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/retro_peb/episodios_SAG2.csv",
+      "oculto": false,
+      "bytes": 50729,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/retro_peb/resumen.json",
+      "oculto": false,
+      "bytes": 7345,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/retro_peb.py",
+      "oculto": false,
+      "bytes": 7652,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/secuencia_episodios_30d.json",
+      "oculto": false,
+      "bytes": 106180,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/sim_axb40_ancla_15oct_escenarios.csv",
+      "oculto": false,
+      "bytes": 1559,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/sim_axb40_ancla_15oct_palancas.csv",
+      "oculto": false,
+      "bytes": 2450,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/sim_axb40_granulometria_2026-10-22.csv",
+      "oculto": false,
+      "bytes": 3622,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/sim_axb40_granulometria_2026-10-23.csv",
+      "oculto": false,
+      "bytes": 1294,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/sim_axb40_granulometria_sinlim_2026-10-23.csv",
+      "oculto": false,
+      "bytes": 875,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/sim_axb40_palancas_pebbles_2026-10-22.csv",
+      "oculto": false,
+      "bytes": 2445,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/sim_axb40_planta_2026-10-22.csv",
+      "oculto": false,
+      "bytes": 3009,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/sim_axb40_vivo_2026-10-22.csv",
+      "oculto": false,
+      "bytes": 8009,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/simulacion_guardias.py",
+      "oculto": false,
+      "bytes": 10805,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/sobrecarga_validacion_30d.json",
+      "oculto": false,
+      "bytes": 7014,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tmp_planta/chancado_peb.json",
+      "oculto": false,
+      "bytes": 8857,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cambios_forros.csv",
+      "oculto": false,
+      "bytes": 339,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/css_backtest.csv",
+      "oculto": false,
+      "bytes": 395,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/css_equipo.csv",
+      "oculto": false,
+      "bytes": 27843,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/css_equipo_backtest.csv",
+      "oculto": false,
+      "bytes": 6516,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/css_equipo_backtest.json",
+      "oculto": false,
+      "bytes": 1031,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/css_estado.json",
+      "oculto": false,
+      "bytes": 1663,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/css_soft_sensor.csv",
+      "oculto": false,
+      "bytes": 30855,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/desgaste_por_campana.csv",
+      "oculto": false,
+      "bytes": 561,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/dureza_viva.json",
+      "oculto": false,
+      "bytes": 142,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/escalones.csv",
+      "oculto": false,
+      "bytes": 166396,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/eventos.csv",
+      "oculto": false,
+      "bytes": 69905,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/horas_energia.csv",
+      "oculto": false,
+      "bytes": 84465,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/horas_por_modo.csv",
+      "oculto": false,
+      "bytes": 78490,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/horas_una_chancadora.csv",
+      "oculto": false,
+      "bytes": 53304,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/interfaz.html",
+      "oculto": false,
+      "bytes": 134073,
+      "extension": ".html"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/plomadas.csv",
+      "oculto": false,
+      "bytes": 40055,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/plomadas_alineadas.csv",
+      "oculto": false,
+      "bytes": 99413,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/resumen.json",
+      "oculto": false,
+      "bytes": 22050,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/sensibilidad.csv",
+      "oculto": false,
+      "bytes": 1452,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/tags_usados.csv",
+      "oculto": false,
+      "bytes": 2622,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/tiempo_real.json",
+      "oculto": false,
+      "bytes": 116,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/vida_forros.json",
+      "oculto": false,
+      "bytes": 1547,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn.py",
+      "oculto": false,
+      "bytes": 4317,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_0.56.json",
+      "oculto": false,
+      "bytes": 5429,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_0.66.json",
+      "oculto": false,
+      "bytes": 5395,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_2026.json",
+      "oculto": false,
+      "bytes": 8187,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_2026.py",
+      "oculto": false,
+      "bytes": 3792,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_2026_dia.json",
+      "oculto": false,
+      "bytes": 4159,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_2026_guardia.json",
+      "oculto": false,
+      "bytes": 4765,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_2026_h.json",
+      "oculto": false,
+      "bytes": 8187,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_2026_h.py",
+      "oculto": false,
+      "bytes": 4111,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_b.py",
+      "oculto": false,
+      "bytes": 5081,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_bombas_0.56.json",
+      "oculto": false,
+      "bytes": 5945,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_bombas_0.66.json",
+      "oculto": false,
+      "bytes": 5911,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_disp.json",
+      "oculto": false,
+      "bytes": 6343,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_disp.py",
+      "oculto": false,
+      "bytes": 4622,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/tph_axb_peso.json",
+      "oculto": false,
+      "bytes": 2897,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_peso.py",
+      "oculto": false,
+      "bytes": 3645,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/tph_axb_tipo.json",
+      "oculto": false,
+      "bytes": 8309,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_tipo.py",
+      "oculto": false,
+      "bytes": 3168,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/tph_axb_tipo_mismaventana.json",
+      "oculto": false,
+      "bytes": 7327,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_axb_tipo_mv.py",
+      "oculto": false,
+      "bytes": 3747,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/tph_oficial_cucn.json",
+      "oculto": false,
+      "bytes": 2859,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_oficial_cucn.py",
+      "oculto": false,
+      "bytes": 4693,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/tph_oficial_hora.json",
+      "oculto": false,
+      "bytes": 2890,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_oficial_hora.py",
+      "oculto": false,
+      "bytes": 3183,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/tph_oficial_hora_wm.json",
+      "oculto": false,
+      "bytes": 2937,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/tph_oficial_hora_wm.py",
+      "oculto": false,
+      "bytes": 3864,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/tres_huecos_6m.py",
+      "oculto": false,
+      "bytes": 10125,
+      "extension": ".py"
+    },
+    {
+      "archivo": "analisis/turnos_pebbles_bolas_agua_SAG1.csv",
+      "oculto": false,
+      "bytes": 126318,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/turnos_pebbles_bolas_agua_SAG2.csv",
+      "oculto": false,
+      "bytes": 123531,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/validacion_30d_semanal_2026-10-23.csv",
+      "oculto": false,
+      "bytes": 1136,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/validacion_J.json",
+      "oculto": false,
+      "bytes": 42631,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/validacion_capa_apc_2026-10-23.csv",
+      "oculto": false,
+      "bytes": 964597,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "analisis/validacion_curva.json",
+      "oculto": false,
+      "bytes": 4305,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/ventana_dureza_comparacion_2026-10-30.json",
+      "oculto": false,
+      "bytes": 4810,
+      "extension": ".json"
+    },
+    {
+      "archivo": "analisis/ventana_esperada_comparacion_2026-10-30.json",
+      "oculto": false,
+      "bytes": 5660,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/_maze/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/b/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/b/zdcd9cb8.py",
+      "oculto": false,
+      "bytes": 15697,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/k/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/k/z15b245d.py",
+      "oculto": false,
+      "bytes": 8039,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/m/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/m/z121b235.py",
+      "oculto": false,
+      "bytes": 12472,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/m/z9432ec7.py",
+      "oculto": false,
+      "bytes": 34530,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/m/zccd99ea.py",
+      "oculto": false,
+      "bytes": 15815,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/n/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/n/z83eafa9.py",
+      "oculto": false,
+      "bytes": 15791,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/x/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/x/zdeb62b4.py",
+      "oculto": false,
+      "bytes": 3277,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/z/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_core/z/z8c69776.py",
+      "oculto": false,
+      "bytes": 2559,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/b/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/b/zf80485d.py",
+      "oculto": false,
+      "bytes": 3409,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/k/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/k/zbd2a382.py",
+      "oculto": false,
+      "bytes": 2924,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/n/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/n/z1fa0b97.py",
+      "oculto": false,
+      "bytes": 27680,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/n/zc8cc56e.py",
+      "oculto": false,
+      "bytes": 3347,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/q/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/q/z4553531.py",
+      "oculto": false,
+      "bytes": 7331,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/z/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/z/z4964f6b.py",
+      "oculto": false,
+      "bytes": 3895,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_io/z/z5f2588a.py",
+      "oculto": false,
+      "bytes": 4280,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_mdl/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_mdl/z/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_mdl/z/z6fcf209.py",
+      "oculto": false,
+      "bytes": 2634,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_rt/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_rt/a/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_rt/a/z3fe4e85.py",
+      "oculto": false,
+      "bytes": 23680,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_rt/a/ze3d266a.py",
+      "oculto": false,
+      "bytes": 3268,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_rt/m/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_rt/m/za117c8a.py",
+      "oculto": false,
+      "bytes": 3660,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_rt/q/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_rt/q/zfa63d60.py",
+      "oculto": false,
+      "bytes": 23674,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_rt/x/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_rt/x/zc298ef2.py",
+      "oculto": false,
+      "bytes": 4206,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_rt/z/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_rt/z/zd09191e.py",
+      "oculto": false,
+      "bytes": 15377,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_svc/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_svc/k/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_svc/k/zae8d0cf.py",
+      "oculto": false,
+      "bytes": 3575,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_svc/k/zb61248f.py",
+      "oculto": false,
+      "bytes": 1584,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_sys/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_sys/b/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_sys/b/z59d154e.py",
+      "oculto": false,
+      "bytes": 23074,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_sys/k/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_sys/k/z2d16e4e.py",
+      "oculto": false,
+      "bytes": 6451,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_sys/n/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_sys/n/z0d39091.py",
+      "oculto": false,
+      "bytes": 25873,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_sys/q/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_sys/q/zb0a9bba.py",
+      "oculto": false,
+      "bytes": 3846,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_sys/z/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_sys/z/z19e0e36.py",
+      "oculto": false,
+      "bytes": 17724,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/_maze/_sys/z/zdab9a83.py",
+      "oculto": false,
+      "bytes": 11683,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/apc.py",
+      "oculto": false,
+      "bytes": 273,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/api_estado.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/app.py",
+      "oculto": false,
+      "bytes": 34425,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/arrancar.sh",
+      "oculto": false,
+      "bytes": 917,
+      "extension": ".sh"
+    },
+    {
+      "archivo": "app/balance_jk.py",
+      "oculto": false,
+      "bytes": 273,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/causa_mineral.json",
+      "oculto": false,
+      "bytes": 1173,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/chancado_peb.py",
+      "oculto": false,
+      "bytes": 274,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/correccion_bolas.py",
+      "oculto": false,
+      "bytes": 273,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/datos_seeq.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/desgaste.py",
+      "oculto": false,
+      "bytes": 273,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/detalle_auth.json",
+      "oculto": false,
+      "bytes": 274,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/diagnostico.py",
+      "oculto": false,
+      "bytes": 274,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/equipos.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/equipos_tags.json",
+      "oculto": false,
+      "bytes": 6143,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/evento_2026-10-24.json",
+      "oculto": false,
+      "bytes": 8474,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/eventos.py",
+      "oculto": false,
+      "bytes": 274,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/gestion.py",
+      "oculto": false,
+      "bytes": 274,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/jupyter_server_config.py",
+      "oculto": false,
+      "bytes": 335,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/morrell_c.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/morrell_mon.py",
+      "oculto": false,
+      "bytes": 274,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/peb_variables.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/peso2.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/peso_rec.py",
+      "oculto": false,
+      "bytes": 274,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/peso_v2_metricas.json",
+      "oculto": false,
+      "bytes": 7085,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/piso.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/planta.py",
+      "oculto": false,
+      "bytes": 273,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/prescr_limites.json",
+      "oculto": false,
+      "bytes": 9319,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/pronostico.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/recomendacion.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/recursivo.py",
+      "oculto": false,
+      "bytes": 273,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/recursivo_estado.json",
+      "oculto": false,
+      "bytes": 1887,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/recursivo_param.json",
+      "oculto": false,
+      "bytes": 15442,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/recursivo_ultimo.json",
+      "oculto": false,
+      "bytes": 2109,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/regimenes_circuito.json",
+      "oculto": false,
+      "bytes": 11544,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/registrar_app.py",
+      "oculto": false,
+      "bytes": 1089,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/reglas_aprendidas.json",
+      "oculto": false,
+      "bytes": 9571,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/reglas_restriccion_anual.json",
+      "oculto": false,
+      "bytes": 37036,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/restricciones_1min.json",
+      "oculto": false,
+      "bytes": 24200,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/restricciones_aprendidas.json",
+      "oculto": false,
+      "bytes": 16374,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/restricciones_lift_periodo.json",
+      "oculto": false,
+      "bytes": 2416,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/restricciones_sostenibles.json",
+      "oculto": false,
+      "bytes": 941,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/riesgo_1min_validacion.json",
+      "oculto": false,
+      "bytes": 8523,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/secuencia.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/sens_modelos.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/sesion.py",
+      "oculto": false,
+      "bytes": 273,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/seteos_peb.py",
+      "oculto": false,
+      "bytes": 274,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/simulador.py",
+      "oculto": false,
+      "bytes": 273,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/sintonia.py",
+      "oculto": false,
+      "bytes": 273,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/static/curva_ce_jbjc.json",
+      "oculto": false,
+      "bytes": 11877,
+      "extension": ".json"
+    },
+    {
+      "archivo": "app/static/estado_modelos.html",
+      "oculto": false,
+      "bytes": 351681,
+      "extension": ".html"
+    },
+    {
+      "archivo": "app/static/simulacion.html",
+      "oculto": false,
+      "bytes": 17502,
+      "extension": ".html"
+    },
+    {
+      "archivo": "app/tipo_mineral.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "app/vigilante_estado.ipynb",
+      "oculto": false,
+      "bytes": 1987,
+      "extension": ".ipynb"
+    },
+    {
+      "archivo": "ce_sag/CAMBIOS_2026-09.md",
+      "oculto": false,
+      "bytes": 3619,
+      "extension": ".md"
+    },
+    {
+      "archivo": "ce_sag/MODEL_CARD.md",
+      "oculto": false,
+      "bytes": 12871,
+      "extension": ".md"
+    },
+    {
+      "archivo": "ce_sag/README.md",
+      "oculto": false,
+      "bytes": 5102,
+      "extension": ".md"
+    },
+    {
+      "archivo": "ce_sag/RUNBOOK.md",
+      "oculto": false,
+      "bytes": 4030,
+      "extension": ".md"
+    },
+    {
+      "archivo": "ce_sag/artifacts/2026.09.26b/reporte_validacion.json",
+      "oculto": false,
+      "bytes": 9383,
+      "extension": ".json"
+    },
+    {
+      "archivo": "ce_sag/artifacts/2026.09.26b/sag1_monitoreo.json",
+      "oculto": false,
+      "bytes": 2248,
+      "extension": ".json"
+    },
+    {
+      "archivo": "ce_sag/artifacts/2026.09.26b/sag1_pronostico.json",
+      "oculto": false,
+      "bytes": 1221,
+      "extension": ".json"
+    },
+    {
+      "archivo": "ce_sag/artifacts/2026.09.26b/sag2_monitoreo.json",
+      "oculto": false,
+      "bytes": 2252,
+      "extension": ".json"
+    },
+    {
+      "archivo": "ce_sag/artifacts/2026.09.26b/sag2_pronostico.json",
+      "oculto": false,
+      "bytes": 1232,
+      "extension": ".json"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/__init__.py",
+      "oculto": false,
+      "bytes": 26,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/api/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/api/blueprint.py",
+      "oculto": false,
+      "bytes": 2815,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/config.py",
+      "oculto": false,
+      "bytes": 2493,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/features.py",
+      "oculto": false,
+      "bytes": 5854,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/io/__init__.py",
+      "oculto": false,
+      "bytes": 107,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/io/base.py",
+      "oculto": false,
+      "bytes": 423,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/io/bolas_recargas.py",
+      "oculto": false,
+      "bytes": 8478,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/io/parquet.py",
+      "oculto": false,
+      "bytes": 2066,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/io/seeq.py",
+      "oculto": false,
+      "bytes": 7376,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/model.py",
+      "oculto": false,
+      "bytes": 10138,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/pipeline/__init__.py",
+      "oculto": false,
+      "bytes": 0,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/pipeline/contador_mt.py",
+      "oculto": false,
+      "bytes": 2288,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/pipeline/deriva.py",
+      "oculto": false,
+      "bytes": 1946,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/pipeline/entrenar.py",
+      "oculto": false,
+      "bytes": 9203,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/pipeline/puntear.py",
+      "oculto": false,
+      "bytes": 7782,
+      "extension": ".py"
+    },
+    {
+      "archivo": "ce_sag/config/config.yaml",
+      "oculto": false,
+      "bytes": 5235,
+      "extension": ".yaml"
+    },
+    {
+      "archivo": "ce_sag/config/tags.yaml",
+      "oculto": false,
+      "bytes": 4666,
+      "extension": ".yaml"
+    },
+    {
+      "archivo": "ce_sag/estado/mt_sag1.json",
+      "oculto": false,
+      "bytes": 80,
+      "extension": ".json"
+    },
+    {
+      "archivo": "ce_sag/estado/mt_sag2.json",
+      "oculto": false,
+      "bytes": 81,
+      "extension": ".json"
+    },
+    {
+      "archivo": "ce_sag/pyproject.toml",
+      "oculto": false,
+      "bytes": 436,
+      "extension": ".toml"
+    },
+    {
+      "archivo": "ce_sag/requirements.txt",
+      "oculto": false,
+      "bytes": 197,
+      "extension": ".txt"
+    },
+    {
+      "archivo": "estado_molino/LEEME.md",
+      "oculto": false,
+      "bytes": 2782,
+      "extension": ".md"
+    },
+    {
+      "archivo": "estado_molino/cal_estado.json",
+      "oculto": false,
+      "bytes": 1852,
+      "extension": ".json"
+    },
+    {
+      "archivo": "estado_molino/calibrar.py",
+      "oculto": false,
+      "bytes": 1892,
+      "extension": ".py"
+    },
+    {
+      "archivo": "estado_molino/estado/ahora.json",
+      "oculto": false,
+      "bytes": 835,
+      "extension": ".json"
+    },
+    {
+      "archivo": "estado_molino/estado/chancado_peb.json",
+      "oculto": false,
+      "bytes": 8442,
+      "extension": ".json"
+    },
+    {
+      "archivo": "estado_molino/estado/gestion_estado.json",
+      "oculto": false,
+      "bytes": 132,
+      "extension": ".json"
+    },
+    {
+      "archivo": "estado_molino/estado/peb_variables.json",
+      "oculto": false,
+      "bytes": 3935,
+      "extension": ".json"
+    },
+    {
+      "archivo": "estado_molino/estado/pronostico.json",
+      "oculto": false,
+      "bytes": 654,
+      "extension": ".json"
+    },
+    {
+      "archivo": "estado_molino/estado/reentreno_apc.json",
+      "oculto": false,
+      "bytes": 1276,
+      "extension": ".json"
+    },
+    {
+      "archivo": "estado_molino/estado/sens_modelos.json",
+      "oculto": false,
+      "bytes": 3298,
+      "extension": ".json"
+    },
+    {
+      "archivo": "estado_molino/estado/seteos_pebbles.json",
+      "oculto": false,
+      "bytes": 3484,
+      "extension": ".json"
+    },
+    {
+      "archivo": "estado_molino/estado_molino.py",
+      "oculto": false,
+      "bytes": 274,
+      "extension": ".py"
+    },
+    {
+      "archivo": "estado_molino/inspecciones.yaml",
+      "oculto": false,
+      "bytes": 4512,
+      "extension": ".yaml"
+    },
+    {
+      "archivo": "estado_molino/llenado_campana.py",
+      "oculto": false,
+      "bytes": 1603,
+      "extension": ".py"
+    },
+    {
+      "archivo": "estado_molino/llenado_hist.py",
+      "oculto": false,
+      "bytes": 1894,
+      "extension": ".py"
+    },
+    {
+      "archivo": "estado_molino/servicio_estado.py",
+      "oculto": false,
+      "bytes": 272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "geometria_sag/deff_model.py",
+      "oculto": false,
+      "bytes": 2736,
+      "extension": ".py"
+    },
+    {
+      "archivo": "geometria_sag/geometria_sag.py",
+      "oculto": false,
+      "bytes": 8267,
+      "extension": ".py"
+    },
+    {
+      "archivo": "geometria_sag/relineos.yaml",
+      "oculto": false,
+      "bytes": 3201,
+      "extension": ".yaml"
+    },
+    {
+      "archivo": "granulometria/banco.py",
+      "oculto": false,
+      "bytes": 5555,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/barrido_anual.py",
+      "oculto": false,
+      "bytes": 12508,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/clases_mineral_axb40.json",
+      "oculto": false,
+      "bytes": 1188,
+      "extension": ".json"
+    },
+    {
+      "archivo": "granulometria/correr_sim.py",
+      "oculto": false,
+      "bytes": 1277,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/criterio_pebbles.py",
+      "oculto": false,
+      "bytes": 7967,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/criterio_pebbles_backtest.csv",
+      "oculto": false,
+      "bytes": 262174,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "granulometria/criterio_pebbles_backtest_apc_dinamico.csv",
+      "oculto": false,
+      "bytes": 362002,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "granulometria/criterio_pebbles_log.csv",
+      "oculto": false,
+      "bytes": 157212,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "granulometria/criterio_pebbles_ultimo.json",
+      "oculto": false,
+      "bytes": 4830,
+      "extension": ".json"
+    },
+    {
+      "archivo": "granulometria/escenarios_axb40.json",
+      "oculto": false,
+      "bytes": 562,
+      "extension": ".json"
+    },
+    {
+      "archivo": "granulometria/eventos_chancadora_fichas.csv",
+      "oculto": false,
+      "bytes": 38250,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "granulometria/filtro_gran.py",
+      "oculto": false,
+      "bytes": 2456,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/hv041_desvios_causa.csv",
+      "oculto": false,
+      "bytes": 15090,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "granulometria/mc_pebbles.py",
+      "oculto": false,
+      "bytes": 5447,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/metricas_modelos.csv",
+      "oculto": false,
+      "bytes": 3174,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "granulometria/peso_v2.py",
+      "oculto": false,
+      "bytes": 9592,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/peso_v2_eval.py",
+      "oculto": false,
+      "bytes": 3736,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/prescr_limites.py",
+      "oculto": false,
+      "bytes": 8280,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/reglas_anual.py",
+      "oculto": false,
+      "bytes": 13927,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/restr_1min.py",
+      "oculto": false,
+      "bytes": 12359,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/restricciones_anual.py",
+      "oculto": false,
+      "bytes": 10018,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/riesgo_1min.py",
+      "oculto": false,
+      "bytes": 9076,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/sim_axb40_sabc.json",
+      "oculto": false,
+      "bytes": 79552,
+      "extension": ".json"
+    },
+    {
+      "archivo": "granulometria/sim_cpy_axb40.json",
+      "oculto": false,
+      "bytes": 64839,
+      "extension": ".json"
+    },
+    {
+      "archivo": "granulometria/sim_css_cpy.csv",
+      "oculto": false,
+      "bytes": 1965,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "granulometria/sim_mineralogia_casos.json",
+      "oculto": false,
+      "bytes": 8179,
+      "extension": ".json"
+    },
+    {
+      "archivo": "granulometria/snapshot_flowsheet.json",
+      "oculto": false,
+      "bytes": 4541,
+      "extension": ".json"
+    },
+    {
+      "archivo": "granulometria/sombra_pebbles.py",
+      "oculto": false,
+      "bytes": 11818,
+      "extension": ".py"
+    },
+    {
+      "archivo": "granulometria/ucs_por_poligono.csv",
+      "oculto": false,
+      "bytes": 3287,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "granulometria/val_ce_potencia.csv",
+      "oculto": false,
+      "bytes": 1780,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "granulometria/val_pebbles.csv",
+      "oculto": false,
+      "bytes": 493,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "granulometria/val_potencia_gbm.csv",
+      "oculto": false,
+      "bytes": 323,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "mineral_local/ahora.json",
+      "oculto": false,
+      "bytes": 2832,
+      "extension": ".json"
+    },
+    {
+      "archivo": "mineral_local/mineral_local.py",
+      "oculto": false,
+      "bytes": 3079,
+      "extension": ".py"
+    },
+    {
+      "archivo": "modelos/k_hol.json",
+      "oculto": false,
+      "bytes": 81,
+      "extension": ".json"
+    },
+    {
+      "archivo": "modelos/k_hol_hist.csv",
+      "oculto": false,
+      "bytes": 993,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "modelos/pebbles_hopper_apc.json",
+      "oculto": false,
+      "bytes": 524,
+      "extension": ".json"
+    },
+    {
+      "archivo": "modelos/potencia_max.json",
+      "oculto": false,
+      "bytes": 89,
+      "extension": ".json"
+    },
+    {
+      "archivo": "modelos/sintonia_log.csv",
+      "oculto": false,
+      "bytes": 96359,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "modelos/tipo_mineral.json",
+      "oculto": false,
+      "bytes": 33146,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_cc/README.md",
+      "oculto": false,
+      "bytes": 18681,
+      "extension": ".md"
+    },
+    {
+      "archivo": "pebbles_cc/cc/__init__.py",
+      "oculto": false,
+      "bytes": 384,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/camara.py",
+      "oculto": false,
+      "bytes": 3937,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/circuito.py",
+      "oculto": false,
+      "bytes": 11519,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/control_tr.py",
+      "oculto": false,
+      "bytes": 1301,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/css_linea.py",
+      "oculto": false,
+      "bytes": 29299,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/datos.py",
+      "oculto": false,
+      "bytes": 2372,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/energia.py",
+      "oculto": false,
+      "bytes": 4201,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/escalones.py",
+      "oculto": false,
+      "bytes": 5924,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/eventos.py",
+      "oculto": false,
+      "bytes": 4840,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/forros.py",
+      "oculto": false,
+      "bytes": 7272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/graficos.py",
+      "oculto": false,
+      "bytes": 77395,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/hopper.py",
+      "oculto": false,
+      "bytes": 721,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/interfaz.py",
+      "oculto": false,
+      "bytes": 50781,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/interfaz2.py",
+      "oculto": false,
+      "bytes": 5949,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/interfaz2_plantilla.html",
+      "oculto": false,
+      "bytes": 42490,
+      "extension": ".html"
+    },
+    {
+      "archivo": "pebbles_cc/cc/interfaz_plantilla.html",
+      "oculto": false,
+      "bytes": 6181,
+      "extension": ".html"
+    },
+    {
+      "archivo": "pebbles_cc/cc/paridad_css.py",
+      "oculto": false,
+      "bytes": 2000,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/plomadas.py",
+      "oculto": false,
+      "bytes": 6027,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/publicar.py",
+      "oculto": false,
+      "bytes": 5321,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/recomendar.py",
+      "oculto": false,
+      "bytes": 4217,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/sensibilidad.py",
+      "oculto": false,
+      "bytes": 3103,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/setting.py",
+      "oculto": false,
+      "bytes": 5091,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/taza.py",
+      "oculto": false,
+      "bytes": 4333,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/cc/tiempo_real.py",
+      "oculto": false,
+      "bytes": 3183,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/config.yaml",
+      "oculto": false,
+      "bytes": 6516,
+      "extension": ".yaml"
+    },
+    {
+      "archivo": "pebbles_cc/entrada/estado_chancadoras.json",
+      "oculto": false,
+      "bytes": 424,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_cc/entrada/plomadas_ioc.csv",
+      "oculto": false,
+      "bytes": 34,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/entrada/whatsapp/altura_bowl_whatsapp.csv",
+      "oculto": false,
+      "bytes": 5023,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/entrada/whatsapp/chat_pebbles_cc_hasta_2026-11-07.txt",
+      "oculto": false,
+      "bytes": 29726,
+      "extension": ".txt"
+    },
+    {
+      "archivo": "pebbles_cc/entrada/whatsapp/chat_sag1_hasta_2026-10-22.txt",
+      "oculto": false,
+      "bytes": 16758,
+      "extension": ".txt"
+    },
+    {
+      "archivo": "pebbles_cc/entrada/whatsapp/chat_sag1_hasta_2026-11-07.txt",
+      "oculto": false,
+      "bytes": 16927,
+      "extension": ".txt"
+    },
+    {
+      "archivo": "pebbles_cc/entrada/whatsapp/plomadas_whatsapp_sag1_jun_sep26.csv",
+      "oculto": false,
+      "bytes": 2791,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/run_pipeline.py",
+      "oculto": false,
+      "bytes": 11003,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cambios_forros.csv",
+      "oculto": false,
+      "bytes": 339,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/css_backtest.csv",
+      "oculto": false,
+      "bytes": 395,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/css_equipo.csv",
+      "oculto": false,
+      "bytes": 27843,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/css_equipo_backtest.csv",
+      "oculto": false,
+      "bytes": 6516,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/css_equipo_backtest.json",
+      "oculto": false,
+      "bytes": 1031,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_cc/salida/css_estado.json",
+      "oculto": false,
+      "bytes": 1008,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_cc/salida/css_soft_sensor.csv",
+      "oculto": false,
+      "bytes": 30855,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/desgaste_por_campana.csv",
+      "oculto": false,
+      "bytes": 561,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/dureza_viva.json",
+      "oculto": false,
+      "bytes": 284,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_cc/salida/escalones.csv",
+      "oculto": false,
+      "bytes": 166396,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/eventos.csv",
+      "oculto": false,
+      "bytes": 69905,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/horas_energia.csv",
+      "oculto": false,
+      "bytes": 84465,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/horas_por_modo.csv",
+      "oculto": false,
+      "bytes": 78490,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/horas_una_chancadora.csv",
+      "oculto": false,
+      "bytes": 53304,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/interfaz.html",
+      "oculto": false,
+      "bytes": 134073,
+      "extension": ".html"
+    },
+    {
+      "archivo": "pebbles_cc/salida/plomadas.csv",
+      "oculto": false,
+      "bytes": 40055,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/plomadas_alineadas.csv",
+      "oculto": false,
+      "bytes": 99413,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/resumen.json",
+      "oculto": false,
+      "bytes": 22050,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_cc/salida/sensibilidad.csv",
+      "oculto": false,
+      "bytes": 1452,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/seteos_30d.csv",
+      "oculto": false,
+      "bytes": 3382,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/tags_usados.csv",
+      "oculto": false,
+      "bytes": 2622,
+      "extension": ".csv"
+    },
+    {
+      "archivo": "pebbles_cc/salida/tiempo_real.json",
+      "oculto": false,
+      "bytes": 116,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_cc/salida/vida_forros.json",
+      "oculto": false,
+      "bytes": 1655,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/DESPLIEGUE.md",
+      "oculto": false,
+      "bytes": 3119,
+      "extension": ".md"
+    },
+    {
+      "archivo": "pebbles_rt/README.md",
+      "oculto": false,
+      "bytes": 8735,
+      "extension": ".md"
+    },
+    {
+      "archivo": "pebbles_rt/_modelo/modelo_pebbles_1min.py",
+      "oculto": false,
+      "bytes": 8996,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/_modelo/v4/LEEME.md",
+      "oculto": false,
+      "bytes": 1402,
+      "extension": ".md"
+    },
+    {
+      "archivo": "pebbles_rt/_modelo/v4/ds.py",
+      "oculto": false,
+      "bytes": 1811,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/_modelo/v4/feat.py",
+      "oculto": false,
+      "bytes": 2992,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/_modelo/v4/final.py",
+      "oculto": false,
+      "bytes": 905,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/_modelo/v4/origen.py",
+      "oculto": false,
+      "bytes": 1105,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/_modelo/v4/pdp.py",
+      "oculto": false,
+      "bytes": 838,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/_modelo/v4/pesos.py",
+      "oculto": false,
+      "bytes": 1313,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/_modelo/v4/train.py",
+      "oculto": false,
+      "bytes": 5379,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/alimentacion.py",
+      "oculto": false,
+      "bytes": 1886,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/autoajuste.py",
+      "oculto": false,
+      "bytes": 9462,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/config.yaml",
+      "oculto": false,
+      "bytes": 10320,
+      "extension": ".yaml"
+    },
+    {
+      "archivo": "pebbles_rt/estado/autoajuste.json",
+      "oculto": false,
+      "bytes": 15742,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/estado/estado_SAG1.json",
+      "oculto": false,
+      "bytes": 11752,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/estado/estado_SAG2.json",
+      "oculto": false,
+      "bytes": 12094,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/ancla.json",
+      "oculto": false,
+      "bytes": 407,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/fisico_SAG1.json",
+      "oculto": false,
+      "bytes": 1868,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/fisico_SAG2.json",
+      "oculto": false,
+      "bytes": 2517,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/fisico_SAG2_v5.json",
+      "oculto": false,
+      "bytes": 1434,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG1_20261026_0138.json",
+      "oculto": false,
+      "bytes": 904,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG1_20261027_0140.json",
+      "oculto": false,
+      "bytes": 1095,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG1_20261028_0141.json",
+      "oculto": false,
+      "bytes": 1248,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG1_20261029_0253.json",
+      "oculto": false,
+      "bytes": 1403,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG1_20261104_2027.json",
+      "oculto": false,
+      "bytes": 1558,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG1_20261127_1933.json",
+      "oculto": false,
+      "bytes": 1713,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG2_20261023_0234.json",
+      "oculto": false,
+      "bytes": 950,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG2_20261023_0236.json",
+      "oculto": false,
+      "bytes": 1107,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG2_20261024_2306.json",
+      "oculto": false,
+      "bytes": 1277,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG2_20261027_0140.json",
+      "oculto": false,
+      "bytes": 1432,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG2_20261028_0141.json",
+      "oculto": false,
+      "bytes": 1587,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG2_20261029_0253.json",
+      "oculto": false,
+      "bytes": 1742,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG2_20261101_1704.json",
+      "oculto": false,
+      "bytes": 1897,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG2_20261105_2031.json",
+      "oculto": false,
+      "bytes": 2050,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG2_20261107_2037.json",
+      "oculto": false,
+      "bytes": 2207,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/respaldo/fisico_SAG2_20261127_1933.json",
+      "oculto": false,
+      "bytes": 2362,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/v3/ancla.json",
+      "oculto": false,
+      "bytes": 282,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/v3/features_v3.json",
+      "oculto": false,
+      "bytes": 3811,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/nucleo.py",
+      "oculto": false,
+      "bytes": 15069,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/peb_bolas_recargas.py",
+      "oculto": false,
+      "bytes": 8478,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/peb_fuente.py",
+      "oculto": false,
+      "bytes": 2367,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/peb_fuente_seeq.py",
+      "oculto": false,
+      "bytes": 8504,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/prueba_equivalencia.py",
+      "oculto": false,
+      "bytes": 3084,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/prueba_equivalencia_v4.py",
+      "oculto": false,
+      "bytes": 2021,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pebbles_rt/requirements.txt",
+      "oculto": false,
+      "bytes": 93,
+      "extension": ".txt"
+    },
+    {
+      "archivo": "pebbles_rt/salida/ahora.json",
+      "oculto": false,
+      "bytes": 1065,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pebbles_rt/servicio_pebbles.py",
+      "oculto": false,
+      "bytes": 7197,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/INSTALAR.md",
+      "oculto": false,
+      "bytes": 5513,
+      "extension": ".md"
+    },
+    {
+      "archivo": "pile_v31/alineamiento.py",
+      "oculto": false,
+      "bytes": 9651,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/ciclo_v31.ipynb",
+      "oculto": false,
+      "bytes": 943,
+      "extension": ".ipynb"
+    },
+    {
+      "archivo": "pile_v31/ciclo_v31.py",
+      "oculto": false,
+      "bytes": 1523,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/config.yaml",
+      "oculto": false,
+      "bytes": 5883,
+      "extension": ".yaml"
+    },
+    {
+      "archivo": "pile_v31/fuente_parquet.py",
+      "oculto": false,
+      "bytes": 762,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/fuente_seeq.py",
+      "oculto": false,
+      "bytes": 3151,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/herramientas/backfill_historico.py",
+      "oculto": false,
+      "bytes": 2639,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/herramientas/correr_historico.py",
+      "oculto": false,
+      "bytes": 3272,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/herramientas/datos_anim.py",
+      "oculto": false,
+      "bytes": 3108,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/herramientas/equivalencia.py",
+      "oculto": false,
+      "bytes": 1406,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/herramientas/metricas_figura.py",
+      "oculto": false,
+      "bytes": 8701,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/herramientas/validar_proyecciones.py",
+      "oculto": false,
+      "bytes": 1371,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/operacion.py",
+      "oculto": false,
+      "bytes": 2326,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/__init__.py",
+      "oculto": false,
+      "bytes": 21,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/artefactos/calibracion_v31.json",
+      "oculto": false,
+      "bytes": 1171,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/artefactos/finos_calibracion.json",
+      "oculto": false,
+      "bytes": 657,
+      "extension": ".json"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/ciclo.py",
+      "oculto": false,
+      "bytes": 4049,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/columnas.py",
+      "oculto": false,
+      "bytes": 1359,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/finos.py",
+      "oculto": false,
+      "bytes": 3896,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/indicadores.py",
+      "oculto": false,
+      "bytes": 2187,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/limpieza.py",
+      "oculto": false,
+      "bytes": 359,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/sensor_pile.py",
+      "oculto": false,
+      "bytes": 6738,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/publicar.py",
+      "oculto": false,
+      "bytes": 2652,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/rellenar_historia.ipynb",
+      "oculto": false,
+      "bytes": 1302,
+      "extension": ".ipynb"
+    },
+    {
+      "archivo": "pile_v31/requirements.txt",
+      "oculto": false,
+      "bytes": 97,
+      "extension": ".txt"
+    },
+    {
+      "archivo": "pile_v31/servicio_v31.py",
+      "oculto": false,
+      "bytes": 3008,
+      "extension": ".py"
+    },
+    {
+      "archivo": "pile_v31/vigilante_v31.ipynb",
+      "oculto": false,
+      "bytes": 172,
+      "extension": ".ipynb"
+    },
+    {
+      "archivo": "potencia_1min/explicativo/explicativo_potencia.py",
+      "oculto": false,
+      "bytes": 5282,
+      "extension": ".py"
+    },
+    {
+      "archivo": "potencia_1min/explicativo/todo_lin.py",
+      "oculto": false,
+      "bytes": 2697,
+      "extension": ".py"
+    },
+    {
+      "archivo": "potencia_1min/hibrido/hibrido_potencia.py",
+      "oculto": false,
+      "bytes": 8434,
+      "extension": ".py"
+    },
+    {
+      "archivo": "potencia_1min/modelo_potencia_1min.py",
+      "oculto": false,
+      "bytes": 10250,
+      "extension": ".py"
+    },
+    {
+      "archivo": "potencia_rt/bolas_recargas.py",
+      "oculto": false,
+      "bytes": 8478,
+      "extension": ".py"
+    },
+    {
+      "archivo": "potencia_rt/config.yaml",
+      "oculto": false,
+      "bytes": 5584,
+      "extension": ".yaml"
+    },
+    {
+      "archivo": "potencia_rt/estado/mt_SAG1.json",
+      "oculto": false,
+      "bytes": 81,
+      "extension": ".json"
+    },
+    {
+      "archivo": "potencia_rt/estado/mt_SAG2.json",
+      "oculto": false,
+      "bytes": 81,
+      "extension": ".json"
+    },
+    {
+      "archivo": "potencia_rt/estado/publicado.json",
+      "oculto": false,
+      "bytes": 33,
+      "extension": ".json"
+    },
+    {
+      "archivo": "potencia_rt/fuente.py",
+      "oculto": false,
+      "bytes": 4426,
+      "extension": ".py"
+    },
+    {
+      "archivo": "potencia_rt/mineral.py",
+      "oculto": false,
+      "bytes": 1828,
+      "extension": ".py"
+    },
+    {
+      "archivo": "potencia_rt/modelos/bandas.json",
+      "oculto": false,
+      "bytes": 60,
+      "extension": ".json"
+    },
+    {
+      "archivo": "potencia_rt/modelos/potencia1m_explicativo_SAG1.json",
+      "oculto": false,
+      "bytes": 2531,
+      "extension": ".json"
+    },
+    {
+      "archivo": "potencia_rt/modelos/potencia1m_explicativo_SAG2.json",
+      "oculto": false,
+      "bytes": 2791,
+      "extension": ".json"
+    },
+    {
+      "archivo": "potencia_rt/salida/ahora.json",
+      "oculto": false,
+      "bytes": 1561,
+      "extension": ".json"
+    },
+    {
+      "archivo": "potencia_rt/salida/latido.json",
+      "oculto": false,
+      "bytes": 75,
+      "extension": ".json"
+    },
+    {
+      "archivo": "potencia_rt/servicio_potencia.py",
+      "oculto": false,
+      "bytes": 10372,
+      "extension": ".py"
+    },
+    {
+      "archivo": "tmp_up5/fix2.py",
+      "oculto": false,
+      "bytes": 1680,
+      "extension": ".py"
+    },
+    {
+      "archivo": "tmp_up5/fix3.py",
+      "oculto": false,
+      "bytes": 677,
+      "extension": ".py"
+    },
+    {
+      "archivo": "tmp_up5/fix_z0.py",
+      "oculto": false,
+      "bytes": 630,
+      "extension": ".py"
+    },
+    {
+      "archivo": "tmp_up5/patch_app.py",
+      "oculto": false,
+      "bytes": 658,
+      "extension": ".py"
+    },
+    {
+      "archivo": "tmp_up5/patch_ui.py",
+      "oculto": false,
+      "bytes": 4594,
+      "extension": ".py"
+    },
+    {
+      "archivo": "tmp_up5/planta.py",
+      "oculto": false,
+      "bytes": 23020,
+      "extension": ".py"
+    },
+    {
+      "archivo": "tmp_up6/apc.py",
+      "oculto": false,
+      "bytes": 13343,
+      "extension": ".py"
+    },
+    {
+      "archivo": "tmp_up6/patch_ui2.py",
+      "oculto": false,
+      "bytes": 4774,
+      "extension": ".py"
+    },
+    {
+      "archivo": "tmp_up7/apc.py",
+      "oculto": false,
+      "bytes": 15738,
+      "extension": ".py"
+    },
+    {
+      "archivo": "tmp_up7/patch_app2.py",
+      "oculto": false,
+      "bytes": 2263,
+      "extension": ".py"
+    },
+    {
+      "archivo": "tmp_up7/pebbles_hopper_apc.json",
+      "oculto": false,
+      "bytes": 542,
+      "extension": ".json"
+    }
+  ],
+  "excluidos": [
+    {
+      "archivo": ".respaldo/app.py.antes_blindaje_20261127_1943",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": ".seeq_token.json",
+      "motivo": "posible secreto/credencial"
+    },
+    {
+      "archivo": "analisis/H_peb_30d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/_peso_rec.b64",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/_peso_rec3.b64",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/_peso_rec4.b64",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/_peso_rec5.b64",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/agua_gran_10min_6m.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/amps_sep-oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anticipa_6m.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20251029.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20251108.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20251118.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20251128.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20251208.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20251218.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20251228.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260107.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260117.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260127.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260206.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260216.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260226.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260308.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260318.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260328.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260407.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260417.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260427.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260507.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260517.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260527.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260606.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260616.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260626.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260706.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260716.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260726.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260805.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260815.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260825.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260904.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260914.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20260924.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20261004.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20261014.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/anual_seq/20261024.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/apc_10min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/apc_5min_240d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/apc_5min_30d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/apc_5min_365d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/apc_potencia_5min_240d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ayer.py.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ayer_9nov_1min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/backfill_presion_descansos.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/backtest_peso2.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/backtest_peso2_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/backtest_peso2_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/backtest_peso_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/backtest_peso_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/backtest_rpm.err",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/backtest_rpm.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/backtest_rpm_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/backtest_rpm_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/bolas_1min_6m.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/bolas_eventos_nov25_mar26_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/bolas_eventos_nov25_mar26_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/bolas_tot_raw.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/bombas_descarga_1min_mar_oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/bt_mc_peb.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/bt_peb_exo.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/bt_peb_exo.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/buscar_cucn.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/buscar_cucn2.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/buscar_pub.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/buscar_pub2.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/camiones_tipo_2024-2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/carga_motor_1h.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_jbjc_tabs.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_prod_reproducido_2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_publicado_10min_2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_raw_1min_2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_raw_1min_2026_completo.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_raw_1min_ago-oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_reentreno_pilecam_res.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_train_derivados_2024.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_train_pile31_2024.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_train_pilecam_2024.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_train_raw_2024.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_walkforward_SAG1_12m.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ce_walkforward_SAG2_12m.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/chancado_camiones_2024-2026.csv.gz",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/chancado_digital_mar_oct.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/chancado_peb_1h.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/chancado_peb_1h_css.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/chancado_presion_1min_mar_oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/circuito_5min_365d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/corriente_apc_1h.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/dispersion_modelos.py.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/dureza_hist_SAG1_1h.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/dureza_hist_SAG2_1h.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ejecutivo_6m.py.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/estado_prueba/bolas_diario_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/estado_prueba/bolas_diario_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/estado_prueba/estado_1min_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/estado_prueba/estado_1min_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/estado_prueba2/bolas_diario_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/estado_prueba2/bolas_diario_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/estado_prueba2/estado_1min_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/estado_prueba2/estado_1min_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/feeders_15min_ago-oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/feeders_15min_eventos.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/feeders_5min_9-21oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/fleet_gb_oct.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/gran_1min_ago-oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/granulometria_1h_feb-oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/guardias_12m_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/guardias_12m_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/hist_10min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/holistico/bloques.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/holistico/hueco_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/holistico/hueco_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/inchancables_css_2026-10-23.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/inchancables_hora_variables_2026-10-23.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/jbjc_controlado.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/jbjc_estado_1min_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/jbjc_estado_1min_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/jbjc_estado_1min_SAG2_completo.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/jbjc_horario.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/jbjc_horario_bombas.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/jbjc_horario_bombas_v2.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/llenado_campana.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/llenado_campana.out",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/llenado_hist.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/llenado_hist_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/llenado_hist_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/modelos_v10_1min_6m.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/morrell_horario_base.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/morrell_residuo_1h.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/oficial_guardia.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/oficial_raw.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/pebbles_5min_mar_oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/pebbles_valvulas_7d.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/peso_v2.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/peso_v2.out",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/peso_v2_eval.out",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/peso_v2_extra_5min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/pile31_local_2024-2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/pile31_local_2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/pilecam_tipo_30d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/piloto_pot.py.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/planta_pile_1min_2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/prescr_extra_1min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/prescr_limites.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/prescr_limites.out",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/prioridad_cr.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/prioridad_cr_2min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/proceso_5min_30d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/pv_once.out",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/r2_modelos.py.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/recursivo_SAG1_1h.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/recursivo_SAG2_1h.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/reentreno_criterio_v3.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/reglas_anual.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/reglas_anual.out",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/reglas_eventos_365d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/reglas_restriccion_5min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/replay_apc_30d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/restr_1min.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/restr_1min.out",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/restr_1min_base.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/restriccion_apc_30d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/restricciones_5min_365d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ret_2120.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/retro_6m/horas.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/riesgo_1min.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/riesgo_1min.out",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/riesgo_1min_365d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/secuencia_1min_30d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/semana_1min_2026-10-29.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/semana_mineral_ce_10min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/solidos_1h.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/stockpile_v31_1h_2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tags_cpe.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tipo_mineral_alineado_1min_2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tipo_mineral_chancado_1min_2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/01_recirculacion.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/02_r_vs_setting.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/03_sensibilidad_axb_granulometria.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/04_balance_hopper.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/05_circuito.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/06_paridad_css_fisico.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/07_camara_f13.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/08_una_chancadora.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/09_modos_operacion.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/10_potencia_capacidad.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/11_taza_potencia.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/12_regimenes.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/13_timeline_css.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/14_cambio_forros.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/camara_plomadas.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/css_instrumento.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/datos_202606.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/datos_202607.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/datos_202608.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/datos_202609.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/datos_202610.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/horas_energia.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/motores_ajuste.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/nivel_taza.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/regimen_5min.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/run_feeder.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/sp_hidroset.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/taza_5min.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/cache/timeline_css.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tmp_planta/salida/interfaz.ver",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_0.56.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_0.66.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_2026.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_2026_10min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_2026_1min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tph_axb_cucn_2026_h.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tph_axb_disp.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tph_axb_peso.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tph_axb_tipo.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tph_oficial_cucn.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tph_oficial_hora.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/tramp_css_2026-10-23.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/trip_1min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/trk_descargas.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/trk_descargas_kusto.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/ucs_prueba_15min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/vj.b64",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "analisis/wqi018x_raw.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "app/__pycache__/apc.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/api_estado.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/app.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/balance_jk.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/chancado_peb.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/correccion_bolas.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/datos_seeq.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/desgaste.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/diagnostico.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/equipos.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/gestion.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/morrell_c.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/morrell_mon.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/peb_variables.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/peso2.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/peso_rec.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/piso.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/pronostico.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/recomendacion.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/recursivo.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/registrar_app.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/secuencia.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/sens_modelos.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/sesion.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/seteos_peb.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/simulador.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/sintonia.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/__pycache__/tipo_mineral.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/b/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/b/__pycache__/zdcd9cb8.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/k/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/k/__pycache__/z15b245d.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/m/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/m/__pycache__/z121b235.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/m/__pycache__/z9432ec7.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/m/__pycache__/zccd99ea.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/x/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/x/__pycache__/zdeb62b4.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/z/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_core/z/__pycache__/z8c69776.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/b/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/b/__pycache__/zf80485d.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/k/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/k/__pycache__/zbd2a382.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/n/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/n/__pycache__/z1fa0b97.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/n/__pycache__/zc8cc56e.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/q/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/q/__pycache__/z4553531.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/z/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/z/__pycache__/z4964f6b.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_io/z/__pycache__/z5f2588a.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_mdl/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_mdl/z/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_mdl/z/__pycache__/z6fcf209.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_rt/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_rt/a/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_rt/a/__pycache__/z3fe4e85.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_rt/a/__pycache__/ze3d266a.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_rt/m/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_rt/m/__pycache__/za117c8a.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_rt/q/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_rt/q/__pycache__/zfa63d60.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_rt/x/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_rt/x/__pycache__/zc298ef2.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_rt/z/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_rt/z/__pycache__/zd09191e.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_svc/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_svc/k/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_svc/k/__pycache__/zae8d0cf.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_svc/k/__pycache__/zb61248f.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_sys/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_sys/k/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_sys/k/__pycache__/z2d16e4e.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_sys/n/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_sys/n/__pycache__/z0d39091.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_sys/q/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_sys/q/__pycache__/zb0a9bba.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_sys/z/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_sys/z/__pycache__/z19e0e36.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/_maze/_sys/z/__pycache__/zdab9a83.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "app/log/app.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "app/log/vivo.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "ce_sag/.gitignore",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "ce_sag/artifacts/2026.09.26b/sag1_monitoreo_ml.joblib",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "ce_sag/artifacts/2026.09.26b/sag2_monitoreo_ml.joblib",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "ce_sag/artifacts/ACTUAL",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/__pycache__/config.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/__pycache__/features.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/__pycache__/model.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/io/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/io/__pycache__/base.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/io/__pycache__/bolas_recargas.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/io/__pycache__/parquet.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/io/__pycache__/seeq.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/pipeline/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/pipeline/__pycache__/contador_mt.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "ce_sag/ce_sag/pipeline/__pycache__/puntear.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "ce_sag/estado/.gitkeep",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "ce_sag/estado/bolas_eventos.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "ce_sag/estado/bolas_eventos.parquet.corrupto",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "ce_sag/estado/buffer_sag1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "ce_sag/estado/buffer_sag2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/__pycache__/estado_molino.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "estado_molino/__pycache__/servicio_estado.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "estado_molino/estado/bolas_diario_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/bolas_diario_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/bolas_historico_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/bolas_historico_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/bolas_local.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/ce_local.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/ciclo.lock",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/circuito_5min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/estado_1min_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/estado_1min_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/faja_pv_5min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/items_seeq.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/llenado_campana_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/llenado_campana_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/morrell_res_1h.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/motor_1h.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/pebbles_local.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/peso_rec_log.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "estado_molino/estado/potencia_local.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "geometria_sag/__pycache__/deff_model.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "geometria_sag/__pycache__/geometria_sag.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "granulometria/H_peb_30d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/__pycache__/criterio_pebbles.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "granulometria/__pycache__/filtro_gran.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "granulometria/__pycache__/mc_pebbles.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "granulometria/__pycache__/sombra_pebbles.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "granulometria/amps_lecturas_2024-2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/barrido_anual.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/barrido_anual_10min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/barrido_episodios.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/base_1min_feb-oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/busqueda_3210.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/busqueda_3220_equipos.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/busqueda_ML_SM.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/busqueda_estados.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/camiones_ucs_jul-oct.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/catalogo_eventos_jun-oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/correr_sim.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/criterio_backtest_alternativas.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/estado_pebbles_12h.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/estados_sag_30d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/estados_sag_hoy.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/eventos_1min_jun-oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/hv041_120d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/modelo_dinamico_pebbles_v1.joblib",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/modelo_dinamico_pebbles_v2.joblib",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/modelo_dinamico_pebbles_v3.joblib",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/pebbles_circuito_1min_may-oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/pile_entrada_may-oct.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/sim_axb40_sabc.LISTO",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/sim_mineral.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/ucs_completo_1h_2024-2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/ucs_completo_lecturas_2024-2026.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "granulometria/unidades_pebbles_120d.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "mineral_local/__pycache__/mineral_local.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "mineral_local/mineral_1min.12821.tmp",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "mineral_local/mineral_1min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "modelos/peso_apc.joblib",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "modelos/peso_v2.joblib",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_6m.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/cc/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_cc/cc/__pycache__/css_linea.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_cc/cc/__pycache__/datos.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_cc/cc/__pycache__/forros.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_cc/cc/__pycache__/interfaz.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_cc/cc/__pycache__/interfaz2.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_cc/cc/__pycache__/plomadas.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_cc/cc/__pycache__/recomendar.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_cc/cc/__pycache__/setting.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_cc/entrada/axb_alineado_horario.csv.gz",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/entrada/css_manual_limpio.csv.gz",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/entrada/css_manual_limpio_hasta_2026-09-24.csv.gz",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/entrada/css_manual_limpio_hasta_2026-09-30.csv.gz",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/01_recirculacion.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/02_r_vs_setting.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/03_sensibilidad_axb_granulometria.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/04_balance_hopper.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/05_circuito.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/06_paridad_css_fisico.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/07_camara_f13.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/08_una_chancadora.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/09_modos_operacion.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/10_potencia_capacidad.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/11_taza_potencia.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/12_regimenes.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/13_timeline_css.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/14_cambio_forros.png",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/camara_plomadas.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/css_instrumento.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/datos_202606.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/datos_202607.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/datos_202608.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/datos_202609.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/datos_202610.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/datos_202611.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/horas_energia.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/motores_ajuste.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/nivel_taza.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/regimen_5min.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/run_feeder.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/sp_hidroset.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/taza_5min.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/cache/timeline_css.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_cc/salida/interfaz.ver",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_rt/__pycache__/alimentacion.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_rt/__pycache__/autoajuste.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_rt/__pycache__/nucleo.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_rt/__pycache__/peb_bolas_recargas.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_rt/__pycache__/peb_fuente_seeq.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_rt/__pycache__/servicio_pebbles.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_rt/_modelo/__pycache__/modelo_pebbles_1min.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pebbles_rt/estado/bolas_eventos.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_rt/estado/bolas_eventos.parquet.corrupto",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/modelo_HIBR_v4_SAG1.joblib",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/modelo_HIBR_v4_SAG2.joblib",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/v3/modelo_HIBR_SAG1.joblib",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pebbles_rt/modelos/v3/modelo_HIBR_SAG2.joblib",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pile_v31/__pycache__/fuente_seeq.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pile_v31/__pycache__/operacion.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pile_v31/__pycache__/publicar.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pile_v31/backfill_2026.log",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pile_v31/cache/balance.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pile_v31/cache/datos_1min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/__pycache__/__init__.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/__pycache__/ciclo.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/__pycache__/columnas.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/__pycache__/finos.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/__pycache__/indicadores.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/__pycache__/limpieza.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/__pycache__/sensor_pile.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "pile_v31/pile_v31/artefactos/finos_gbm.joblib",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pile_v31/salida/historico/pile31_20240101_20261028.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pile_v31/salida/historico/pile31_20260101_20261023.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pile_v31/salida/historico/pile31_20260101_20261028.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pile_v31/salida/historico/pile31_20260818_20260901.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "pile_v31/salida/historico/pile31_ucs_20260501_20261023.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "potencia_1min/__pycache__/modelo_potencia_1min.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "potencia_1min/explicativo/__pycache__/explicativo_potencia.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "potencia_1min/explicativo/__pycache__/todo_lin.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "potencia_1min/hibrido/__pycache__/hibrido_potencia.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "potencia_rt/__pycache__/bolas_recargas.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "potencia_rt/__pycache__/fuente.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "potencia_rt/__pycache__/mineral.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "potencia_rt/__pycache__/servicio_potencia.cpython-311.pyc",
+      "motivo": "directorio excluido"
+    },
+    {
+      "archivo": "potencia_rt/estado/bolas_SAG1.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "potencia_rt/estado/bolas_SAG2.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "potencia_rt/estado/bolas_eventos.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "potencia_rt/estado/cache_1min.parquet",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "potencia_rt/modelos/potencia1m_hibrido_SAG1_geodin.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "potencia_rt/modelos/potencia_hibrido_SAG1_estado.pkl",
+      "motivo": "extensión no incluida"
+    },
+    {
+      "archivo": "potencia_rt/modelos/potencia_hibrido_SAG2_estado.pkl",
+      "motivo": "extensión no incluida"
+    }
+  ],
+  "omitidos_por_tamano": [
+    {
+      "archivo": "estado_molino/estado/ultima_api.json",
+      "bytes": 2078330
+    },
+    {
+      "archivo": "granulometria/ucs_por_camion_sep-oct.csv",
+      "bytes": 3932823
+    },
+    {
+      "archivo": "granulometria/validacion_libre_pebbles_v1.csv",
+      "bytes": 2981335
+    }
+  ],
+  "nota": "Incluye archivos ocultos de código/configuración; excluye tokens, credenciales, entornos, cachés y archivos mayores a 2 MB."
+}

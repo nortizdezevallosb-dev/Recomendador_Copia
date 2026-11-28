@@ -1,0 +1,110 @@
+# =============================================================================
+#  Carga circulante de pebbles — Quellaveco (IOC)
+#  Recirculación r del producto chancado, su relación con el setting (CSS),
+#  balance del hopper y modelo del circuito (capacidad MP1250 / modo 1-2 chancadoras).
+#  Solo lectura en Seeq: este proyecto NO publica señales.
+# =============================================================================
+zona_horaria: America/Lima
+periodo:
+  inicio: "2026-06-01"        # este proyecto: 4+ meses bastan para CSS, forros y capacidad (parámetros calibrados en resumen.json)
+  fin: null                 # null = hoy
+grilla: 2min
+
+# Fuentes preferidas (el mismo tag existe en varias)
+datasources: [QVC-ADX-PHD, QVC-PHD-MES, QVC-ADX-SITE, IOC Modelos]
+
+tags:
+  sp1:   PCS.P.CPE_CHANCADORAS.3220JIC001.PID.SP.VALUE          # setpoint de potencia CR001 (operador)
+  sp2:   PCS.P.CPE_CHANCADORAS.3220JIC002.PID.SP.VALUE          # setpoint de potencia CR002
+  gen_T: PCS.P.CPE_ALIMENTACION.3220WIT018.PV.PV_OUT.VALUE      # generado total (faja a hopper)
+  zv1:   PCS.P.ML1_ALIMENTACION.3220WIT018S1.PV.PV_OUT.VALUE    # over zaranda ZV1
+  zv2:   PCS.P.ML2_ALIMENTACION.3220WIT018S2.PV.PV_OUT.VALUE    # over zaranda ZV2
+  ret_T: PCS.P.CPE_RETORNO.3220WIT148.PV.PV_OUT.VALUE           # retorno total
+  r1:    PCS.P.CPE_RETORNO.3220WIT149.PV.PV_OUT.VALUE           # retorno a SAG1
+  r2:    PCS.P.CPE_RETORNO.3220WIT178.PV.PV_OUT.VALUE           # retorno a SAG2
+  t1:    PCS.P.ML1_ALIMENTACION.3140WIT118.PV.PV_OUT.VALUE      # fresca SAG1
+  t2:    PCS.P.ML2_ALIMENTACION.3140WIT318.PV.PV_OUT.VALUE      # fresca SAG2
+  w1:    PCS.P.ML1_SM.3210WI200.PV.PV_OUT.VALUE                 # peso SAG1
+  w2:    PCS.P.ML2_SM.3210WI363.PV.PV_OUT.VALUE                 # peso SAG2
+  hop:   PCS.P.CPE_CHANCADORAS.3220LIT045.PV.PV_OUT.VALUE       # nivel hopper (%)
+  p1:    PCS.P.CPE_CHANCADORAS.3220JI001.PV.PV_OUT.VALUE        # potencia CR001 (kW)
+  p2:    PCS.P.CPE_CHANCADORAS.3220JI002.PV.PV_OUT.VALUE        # potencia CR002 (kW)
+  # --- solo para la prueba de sensibilidad (no entran al modelo) ---
+  m1_1:  PCS.P.ML1_ALIMENTACION.3140AI124AH20.PV.VALUE          # % -1" faja SAG1
+  c13_1: PCS.P.ML1_ALIMENTACION.3140AI124AH21.PV.VALUE          # % +1" -3" (intermedios) SAG1
+  c36_1: PCS.P.ML1_ALIMENTACION.3140AI124AH22.PV.VALUE          # % +3" -6" SAG1
+  c6_1:  PCS.P.ML1_ALIMENTACION.3140AI124AH23.PV.VALUE          # % +6" SAG1
+  m1_2:  PCS.P.ML2_ALIMENTACION.3140AI341AH20.PV.VALUE
+  c13_2: PCS.P.ML2_ALIMENTACION.3140AI341AH21.PV.VALUE
+  c36_2: PCS.P.ML2_ALIMENTACION.3140AI341AH22.PV.VALUE
+  c6_2:  PCS.P.ML2_ALIMENTACION.3140AI341AH23.PV.VALUE
+
+eventos:
+  on_th: 500          # t/h de retorno: chancado "en marcha"
+  off_th: 100         # t/h de retorno: chancado "parado"
+  pre: [-20, -2]      # ventana previa (min)
+  post: [15, 45]      # ventana posterior (min), el SAG ya estabilizó
+  sep_min: 45         # separación mínima entre eventos
+  min_dret: 400       # salto mínimo del retorno (t/h)
+  fresca_min: 2000    # ambos SAG alimentando (t/h)
+  max_dfresca: 300    # cambio máximo de fresca entre ventanas (t/h)
+  n_boot: 1000
+  en_carga_kw: 450
+  parada_kw: 200            # "una sola chancadora" exige la otra < 200 kW (a 250-350 kW sigue chancando ~100-250 t/h)    # chancadora en carga
+  perfil: [-10, 60]   # minutos para la curva de tránsito
+
+zaranda:              # corte del deck inferior de la zaranda de cada SAG (mm efectivos; 13 mm nominal = 12.7). Correos de inspección.
+  SAG1:
+    - {desde: "2025-01-01", mezcla: {12.7: 0.5, 16.0: 0.5}}   # deck inferior 50 % 16x16 + 50 % 13x13
+    - {desde: "2026-07-08 05:00", mm: 12.7}                    # inspección 08-jul: 100 % 13x13
+    - {desde: "2026-10-05 17:28", mm: 16.0}                    # inicio C8: 100 % 16x16
+  SAG2:
+    - {desde: "2025-01-01", mm: 12.7}                          # 13x13 (cambio integral dic-25)
+
+escalones:            # recirculación por línea con escalones parciales del retorno (cc/escalones.py)
+  min_dret: 300       # t/h de cambio del retorno a la línea
+  n_min: 25           # escalones de la campaña para reemplazar k de paradas totales
+  ventana_dias: 90
+  inicio:             # inicio de campaña (estado de parrillas) por línea; null = solo ventana_dias
+    SAG1: "2026-10-05"   # C8: parrillas 28 x 64 mm + 4 x 72 mm
+    SAG2: null
+
+setting:
+  f13: camara               # "camara" = curva de producto calibrada con 3220AI235 (desde may-26); "literatura" = P80 1.35·CSS
+  archivo_css: entrada/css_manual_limpio.csv.gz   # plomadas por turno (Metalurgia)
+  turno_A: ["07:00", "19:00"]                     # A = día, B = noche (fecha = inicio del turno)
+  carpeta_whatsapp: entrada/whatsapp              # exportes del chat "Seguimiento SAG1" (.zip, .txt o .csv)
+  vigencia_h: 24                                  # una plomada vale hasta la siguiente, máx. 24 h
+  bins: [0, 13.5, 14.5, 16, 18, 21, 40]
+  P0_kw: 115          # potencia en vacío MP1250, medida: chancadora ON y feeder OFF (CR002 1 000 min: mediana 115, IQR 89-139 kW)
+
+periodos:             # para efecto fijo de estado de parrillas / liners
+  - {nombre: "C5 SAG1", desde: "2025-01-19", hasta: "2025-08-22"}
+  - {nombre: "C6 SAG1", desde: "2025-08-25", hasta: "2025-12-11"}
+  - {nombre: "parrillas 72 mm", desde: "2025-12-11", hasta: "2026-03-16"}
+  - {nombre: "C7 SAG1", desde: "2026-03-19", hasta: null}
+
+sensibilidad:
+  axb_historico: entrada/axb_alineado_horario.csv.gz   # Axb alineado horario ene-24 → sep-26 (respaldo)
+  min_d_retorno_linea: 150
+
+hopper:
+  paso: 1h
+
+circuito:
+  G0_ventana_dias: 30        # G0 actual = mediana de (generado − r·retorno) en esta ventana
+  capacidad_tabla: [[10,590,700],[13,770,915],[16,835,1020],[19,900,1125],[25,1145,1510],[32,1455,1875]]
+  trip_faja_pebbles_th: 1450  # trip por capacidad de la faja de alimentación a pebbles
+  capacidad: potencia        # capacidad = (setpoint − P0)/E; "catalogo" = además mín. con la tabla Metso
+  Pmax_kw: setpoint          # techo de potencia = setpoint del operador (mediana en la ventana G0); o un número en kW
+  Pmax_defecto_kw: 850       # si no hay dato de setpoint
+  Pmax_mecanico_kw: 900      # SP_INHILIM de 3220JIC001/002
+  E16_kwh_t: planta          # "planta" = calibrado con plomadas (figura 06); o un número
+  n_ecs: planta
+  E16_catalogo_kwh_t: 0.83   # curva de fabricante, solo como referencia
+  n_catalogo: 0.45
+  tau_min: 5
+  muerto_min: 2
+  umbral_hopper_arranque: 65
+
+salida: salida

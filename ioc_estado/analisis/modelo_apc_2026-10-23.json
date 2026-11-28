@@ -1,0 +1,16 @@
+{
+ "presupuesto_pebbles": {
+  "hopper<=80": 1270,
+  "80-85": 1120,
+  ">85": 1000,
+  "reparto_SAG1": "0.10 + 0.81*fraccion_generacion_SAG1"
+ },
+ "peso_limite_efectivo": {
+  "SAG1": 1064,
+  "SAG2": 895
+ },
+ "capacidad_peso_axb_th_por_unidad": {
+  "SAG1": 16.1,
+  "SAG2": 8.0
+ }
+}

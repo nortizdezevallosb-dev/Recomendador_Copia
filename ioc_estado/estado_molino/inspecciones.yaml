@@ -1,0 +1,36 @@
+# =============================================================================
+#  Mediciones de carga en planta — SAG1 / SAG2 (IOC Quellaveco)
+#  Las lee estado_molino: reinician el inventario de bolas y calibran el desfase de balanza.
+#  tipo:  crash_stop     → Jc y (si se midió) Jb; peso estático leído
+#         grinding_out   → Jb (solo bolas); peso leído con el molino molido en vacío
+#         inicio_campana → Jb tras el relineo, antes de alimentar
+#  t = hora de la lectura de peso reportada (detenido, el peso baja 40–60 t en 3 h al drenar la pulpa).
+#  usar: false → se registra pero no calibra (ver nota).
+# =============================================================================
+SAG1:
+  - {t: "2023-08-01 10:00", tipo: grinding_out, Jb: 0.169, peso_t: 630, fuente: "Inspección línea 1, 01-ago-2023 (corte de parrillas)", usar: false, nota: "antes de la historia de 1 min (2024+): sin Mt confiable; 85 % de parrillas taponadas; tras purgar bolas deformadas 16.5 %"}
+  - {t: "2025-08-22 06:20", tipo: grinding_out, Jb: 0.234, peso_t: 647, fuente: "Historial parada mayor molienda (xlsx)", usar: false, nota: "parrillas 74 % taponadas: el grind out no evacua el mineral, el nivel incluye carga; da desfase +2 t contra −140 del resto"}
+  - {t: "2025-12-11 06:30", tipo: grinding_out, Jb: 0.184, peso_t: 741, fuente: "Historial parada mayor molienda (xlsx)"}
+  - {t: "2025-12-30 10:00", tipo: grinding_out, Jb: 0.162, peso_t: 617, fuente: "R. Enriquez, 31-dic-2025"}
+  - {t: "2026-06-14 11:00", tipo: grinding_out, Jb: 0.191, peso_t: 785, fuente: "C. Achulla, 14-jun-2026", nota: "~21 % taponamiento, slots ~70 mm"}
+  - {t: "2026-07-08 05:00", tipo: crash_stop, Jc: 0.211, peso_t: 820, fuente: "C. Achulla, 10-jul-2026", nota: "sin Jb medido; Jb inferido 0.16–0.18 con Jc + peso parado y drenaje parcial (parrillas ~90 % tapadas)", Jb_rango: [0.16, 0.18], bolas_rango_t: [624, 702]}
+  - {t: "2026-10-05 17:30", tipo: inicio_campana, Jb: 0.178, peso_t: 800, fuente: "J. Berrocal, 06-oct-2026", nota: "C8, liners y parrillas nuevas"}
+SAG2:
+  - {t: "2025-08-22 07:40", tipo: grinding_out, Jb: 0.180, peso_t: 489, fuente: "Historial parada mayor molienda (xlsx)"}
+  - {t: "2025-12-13 10:00", tipo: grinding_out, Jb: 0.195, peso_t: 430, fuente: "C. Achulla, 14-dic-2025", nota: "fin de C5, antes del relineo; reportado como Jc 19.5 % con el molino molido"}
+  - {t: "2025-12-17 10:00", tipo: grinding_out, Jb: 0.17, peso_t: 515, fuente: "R. Enriquez, 17-dic-2025", nota: "el correo dice SAG 1 pero el asunto y el texto son de línea 2 (grind out al SAG 2)"}
+  - {t: "2025-12-30 10:00", tipo: grinding_out, Jb: 0.16, peso_t: 461, fuente: "R. Enriquez, 31-dic-2025"}
+  - {t: "2026-04-01 08:00", tipo: crash_stop, Jb: 0.175, Jc: 0.291, peso_t: 820, fuente: "C. Achulla, 02-abr-2026", nota: "Jb/Jc ~0.6 reportado; presión descansos 11 270 kPa"}
+  - {t: "2026-04-01 12:00", tipo: grinding_out, Jb: 0.171, peso_t: 440, fuente: "C. Achulla, 02-abr-2026", nota: "presión descansos 9 800 kPa"}
+  - {t: "2026-06-19 09:00", tipo: crash_stop, Jb: 0.181, Jc: 0.317, peso_t: 746, fuente: "R. Enriquez, 19-jun-2026"}
+  - {t: "2026-06-19 11:00", tipo: grinding_out, Jb: 0.181, peso_t: 390, fuente: "R. Enriquez, 19-jun-2026"}
+  - {t: "2026-07-01 12:00", tipo: grinding_out, Jb: 0.260, peso_t: 460, fuente: "R. Enriquez, 01-jul-2026", usar: false, nota: "inconsistente: 26 % de Jb exige ~1 040 t de bolas con lectura de 460 t; peso bajado para el escaneo"}
+  - {t: "2026-07-19 09:00", tipo: crash_stop, Jb: 0.173, Jc: 0.322, peso_t: 910, fuente: "R. Enriquez, 19-jul-2026", nota: "C7 recién relineado; paró 40 t bajo el peso de trabajo"}
+  - {t: "2026-07-19 10:30", tipo: grinding_out, Jb: 0.173, peso_t: 550, fuente: "R. Enriquez, 19-jul-2026"}
+
+# Mediciones de revestimiento (perfiles de liners al relinear) para validar geometria_sag (las lee app/desgaste.py).
+# alto/bajo = altura medida en el centro del perfil gastado (mm); offset = diferencia del perfil nuevo medido contra el espesor
+# neto del modelo (alto 400 vs 375, bajo 245 vs 239). acero_t = rampa de peso del relineo (deff_model).
+revestimientos:
+  SAG1:
+    - {t: "2026-03-16", campana: C6, Mt: 17.0, alto_mm: 157, bajo_mm: 103, offset_alto_mm: 25, offset_bajo_mm: 6, acero_t: 284, fuente: "R. Enriquez, 19-mar-2026 (perfiles Bradken nuevo vs gastado)", nota: "bajo = media del perfil dibujado (108 · 103 · 100); la tabla del correo dice 17.5 cm, inconsistente con su propio dibujo. Área perdida 51 % (alto) y 52 % (bajo)"}

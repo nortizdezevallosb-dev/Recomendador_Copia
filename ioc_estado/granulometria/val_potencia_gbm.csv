@@ -1,0 +1,13 @@
+L,var,MAE_h,MAE_h_anc
+SAG1,A crudo,940,382
+SAG1,B limpio,940,382
+SAG1,C ewma15,897,382
+SAG1,C ewma60,873,375
+SAG1,D ewma60+ratio,877,380
+SAG1,D ewma60+ratio+3+top,820,384
+SAG2,A crudo,1059,467
+SAG2,B limpio,1051,464
+SAG2,C ewma15,1014,476
+SAG2,C ewma60,976,490
+SAG2,D ewma60+ratio,943,482
+SAG2,D ewma60+ratio+3+top,943,470

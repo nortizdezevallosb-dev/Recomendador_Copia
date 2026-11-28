@@ -1,0 +1,140 @@
+{
+ "mill": "SAG2",
+ "feats": [
+  "NM",
+  "NM2",
+  "Axb",
+  "P80",
+  "arranque",
+  "pebret",
+  "d1",
+  "d1_2"
+ ],
+ "coef": {
+  "NM": 6397.320539219615,
+  "NM2": -3172.3061910401484,
+  "Axb": -14.999759147544118,
+  "P80": 26.564393593560236,
+  "arranque": 705.2958496082141,
+  "pebret": -0.7457550713367547,
+  "d1": -19.84212811098236,
+  "d1_2": 0.09772961328043865
+ },
+ "b0": -8461.337790451687,
+ "efectos_fijos": {
+  "C3": -7138.570032104937,
+  "C4": -8217.973937438583,
+  "C5": -8467.636399933184,
+  "C6": -8461.337790451687,
+  "C7": -9689.980832658888
+ },
+ "rangos": {
+  "Peso": [
+   735.3837768554688,
+   955.173696899414
+  ],
+  "RPM": [
+   7.412671089172363,
+   9.195816993713379
+  ],
+  "Axb": [
+   34.89584465026856,
+   69.26954193115235
+  ],
+  "P80": [
+   68.86574020385743,
+   116.83233261108398
+  ],
+  "pebret": [
+   7.274377870559694,
+   630.8240295410155
+  ]
+ },
+ "banda_q95_kW": 1322.2082351962163,
+ "ancla": {
+  "ventana": "24h",
+  "rezago": "1h"
+ },
+ "campanas": [
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7"
+ ],
+ "desgaste": "d1 común (no usar en what-if)",
+ "confianza": {
+  "Peso": "cuantitativo",
+  "RPM": "cuantitativo",
+  "arranque": "cuantitativo (SAG2) / direccional (SAG1)",
+  "Axb": "direccional (±55 %)",
+  "P80": "direccional (±40–50 %)",
+  "pebret": "cuantitativo en SAG2 (±40 %)",
+  "d1": "no usar para what-if"
+ },
+ "bolas": {
+  "tau_dias": 30,
+  "desde": "2024-07-13 00:00:00",
+  "recarga_t_dia": 18.02892152177563,
+  "energia_media_kW": 18015.42578125,
+  "B_ss_t": 540.8676456532689,
+  "consumo_g_kWh": 41.6978810924973,
+  "en_modelo": true,
+  "dP_dB_kW_por_t": 2.578430362982049
+ },
+ "estabilidad": {
+  "Peso (kW/t)": {
+   "efecto": 8.592778738632752,
+   "inestabilidad_pct": 19.0,
+   "signo_estable": true,
+   "what-if": "acepta"
+  },
+  "RPM (kW/rpm)": {
+   "efecto": 3142.039615348117,
+   "inestabilidad_pct": 3.0,
+   "signo_estable": true,
+   "what-if": "acepta"
+  },
+  "Axb (kW/u)": {
+   "efecto": -15.803731503593074,
+   "inestabilidad_pct": 28.0,
+   "signo_estable": true,
+   "what-if": "acepta"
+  },
+  "P80 (kW/mm)": {
+   "efecto": 25.69370246578822,
+   "inestabilidad_pct": 18.0,
+   "signo_estable": true,
+   "what-if": "acepta"
+  },
+  "arranque (kW)": {
+   "efecto": 699.3476946417148,
+   "inestabilidad_pct": 16.0,
+   "signo_estable": true,
+   "what-if": "acepta"
+  },
+  "retorno (kW por t/h)": {
+   "efecto": -0.7686870280478816,
+   "inestabilidad_pct": 20.0,
+   "signo_estable": true,
+   "what-if": "acepta"
+  }
+ },
+ "pronostico": {
+  "feats": [
+   "Axb",
+   "BWI"
+  ],
+  "co": {
+   "Axb": -67.91634927637159,
+   "BWI": 159.4741354077919
+  },
+  "b0": 20399.242914533734,
+  "banda_q95_kW": 3686.3500225930075,
+  "ancla": {
+   "ventana": "24h",
+   "rezago": "24h"
+  }
+ },
+ "registro": "relineos.yaml 2026-09 (arranques confirmados con data 1 min)"
+}

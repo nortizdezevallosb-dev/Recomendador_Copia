@@ -1,0 +1,401 @@
+{
+ "SAG1": {
+  "linea": 1,
+  "n": 944031,
+  "cobertura_pct": 66.35493523225925,
+  "campanas": {
+   "C4": 189511,
+   "C5": 243455,
+   "C6": 272721,
+   "C7": 238344
+  },
+  "origen_movil": [
+   {
+    "corte": "2025-09-30",
+    "n_prueba": 81292,
+    "fisico": {
+     "rmse_pct": 6.5371166156569505,
+     "sesgo_pct": 0.4668192715974155,
+     "mape_turno_pct": 2.574949496948478,
+     "mape_dia_pct": 1.7023531154796465,
+     "n": 81292
+    },
+    "hibrido": {
+     "rmse_pct": 6.39572537163125,
+     "sesgo_pct": 0.5245160531686822,
+     "mape_turno_pct": 2.5147500820518003,
+     "mape_dia_pct": 1.7037991462581066,
+     "n": 81292
+    },
+    "pronostico": {
+     "rmse_pct": 13.005077029445633,
+     "sesgo_pct": -0.292497410873395,
+     "mape_turno_pct": 7.622941312602341,
+     "mape_dia_pct": 6.662493146450547,
+     "n": 81292
+    }
+   },
+   {
+    "corte": "2025-12-31",
+    "n_prueba": 82711,
+    "fisico": {
+     "rmse_pct": 9.475628593174143,
+     "sesgo_pct": 0.79487680040084,
+     "mape_turno_pct": 4.249446568094591,
+     "mape_dia_pct": 3.459511906529014,
+     "n": 82711
+    },
+    "hibrido": {
+     "rmse_pct": 9.317551263561215,
+     "sesgo_pct": 0.4237900485376889,
+     "mape_turno_pct": 4.071107924327896,
+     "mape_dia_pct": 3.2306031616334767,
+     "n": 82711
+    },
+    "pronostico": {
+     "rmse_pct": 14.110621601897865,
+     "sesgo_pct": 0.5651212121561272,
+     "mape_turno_pct": 8.392130962407352,
+     "mape_dia_pct": 7.095150710975819,
+     "n": 82711
+    }
+   },
+   {
+    "corte": "2026-03-31",
+    "n_prueba": 81009,
+    "fisico": {
+     "rmse_pct": 6.941618709868227,
+     "sesgo_pct": 0.47631375292438544,
+     "mape_turno_pct": 2.8607284662884815,
+     "mape_dia_pct": 2.179452346940189,
+     "n": 81009
+    },
+    "hibrido": {
+     "rmse_pct": 6.679532151048237,
+     "sesgo_pct": -0.21925920022372128,
+     "mape_turno_pct": 2.788892963507511,
+     "mape_dia_pct": 2.20601206519849,
+     "n": 81009
+    },
+    "pronostico": {
+     "rmse_pct": 12.857972721630329,
+     "sesgo_pct": -0.24252786378800945,
+     "mape_turno_pct": 7.244683169783774,
+     "mape_dia_pct": 6.3511198776011,
+     "n": 81009
+    }
+   },
+   {
+    "corte": "2026-06-30",
+    "n_prueba": 75462,
+    "fisico": {
+     "rmse_pct": 10.327521370326208,
+     "sesgo_pct": 0.8796178330712374,
+     "mape_turno_pct": 4.6790478917891765,
+     "mape_dia_pct": 4.010621735426465,
+     "n": 75462
+    },
+    "hibrido": {
+     "rmse_pct": 10.047966383778805,
+     "sesgo_pct": 0.031867111545216015,
+     "mape_turno_pct": 4.554379043920583,
+     "mape_dia_pct": 3.6903546388779884,
+     "n": 75462
+    },
+    "pronostico": {
+     "rmse_pct": 14.189379299805932,
+     "sesgo_pct": 0.2965765407319474,
+     "mape_turno_pct": 8.378949109518588,
+     "mape_dia_pct": 7.845038230551923,
+     "n": 75462
+    }
+   }
+  ],
+  "ml_gana_ventanas": "4/4",
+  "usa_ml": true,
+  "monitoreo": {
+   "coef": {
+    "ln_Axb": -0.09626,
+    "ln_BWI": 0.05484,
+    "ln_F80": 0.05948,
+    "ln_g_fino": -0.0,
+    "ln_g_grueso": 0.0071,
+    "ln_phi": 1.29947,
+    "ln_W": 0.60692,
+    "ln_nfeed": -0.0803,
+    "ln_sec": -0.03448,
+    "reloj": -0.06384,
+    "breakin": 0.02865,
+    "pila_baja": 0.04946,
+    "edad": 0.01148,
+    "vaiven": 1.76093,
+    "cortes60": 0.27963,
+    "const": -2.10421
+   },
+   "estabilidad_LOCO_pct": {
+    "ln_Axb": 47.0,
+    "ln_BWI": 43.0,
+    "ln_F80": 100.0,
+    "ln_g_fino": "nula",
+    "ln_g_grueso": 191.0,
+    "ln_phi": 6.0,
+    "ln_W": 8.0,
+    "ln_nfeed": 109.0,
+    "ln_sec": 41.0,
+    "reloj": 107.0,
+    "breakin": 339.0,
+    "pila_baja": 42.0,
+    "edad": 18.0,
+    "vaiven": 53.0,
+    "cortes60": 21.0,
+    "mineral (Axb+sec)": 38.0
+   },
+   "banda": [
+    -0.1078966399321569,
+    0.1350817576967907
+   ],
+   "banda_ml": [
+    -0.10807186636326285,
+    0.1222658671585292
+   ],
+   "metricas": {
+    "origen_movil": {
+     "rmse_pct": 8.110193792504877,
+     "mape_turno_pct": 3.4822825034519473,
+     "mape_dia_pct": 2.707692252992015,
+     "sesgo_pct": 0.1902285032569665,
+     "fisico_rmse_pct": 8.320471322256381
+    },
+    "historico_rmse_pct": 7.374944276029371
+   }
+  },
+  "pronostico": {
+   "coef": {
+    "ln_Axb": -0.14635,
+    "ln_BWI": 0.13623,
+    "ln_F80": 0.05957,
+    "ln_g_fino": -0.66192,
+    "ln_g_grueso": 0.01173,
+    "ln_sec": -0.07716,
+    "reloj": 0.08477,
+    "breakin": 0.05563,
+    "const": 3.97095
+   },
+   "banda": [
+    -0.20755640075585835,
+    0.22223794631640026
+   ],
+   "metricas": {
+    "origen_movil": {
+     "rmse_pct": 13.54076266319494,
+     "mape_dia_pct": 6.988450491394847
+    },
+    "historico_rmse_pct": 13.127774322374869
+   }
+  },
+  "compuertas_fallidas": []
+ },
+ "SAG2": {
+  "linea": 2,
+  "n": 908609,
+  "cobertura_pct": 63.865160515330366,
+  "campanas": {
+   "C3": 23006,
+   "C4": 256745,
+   "C5": 268951,
+   "C6": 273051,
+   "C7": 86856
+  },
+  "origen_movil": [
+   {
+    "corte": "2025-09-30",
+    "n_prueba": 76704,
+    "fisico": {
+     "rmse_pct": 9.458407825648196,
+     "sesgo_pct": 0.3257300621119372,
+     "mape_turno_pct": 4.803093958966415,
+     "mape_dia_pct": 3.638327022041595,
+     "n": 76704
+    },
+    "hibrido": {
+     "rmse_pct": 9.020084856540329,
+     "sesgo_pct": 0.12196321338360581,
+     "mape_turno_pct": 4.75336006966634,
+     "mape_dia_pct": 3.516122564819283,
+     "n": 76704
+    },
+    "pronostico": {
+     "rmse_pct": 14.727577845405898,
+     "sesgo_pct": 0.4220615366137912,
+     "mape_turno_pct": 9.323634990864422,
+     "mape_dia_pct": 7.452752888926173,
+     "n": 76704
+    }
+   },
+   {
+    "corte": "2025-12-31",
+    "n_prueba": 81357,
+    "fisico": {
+     "rmse_pct": 8.943570304584684,
+     "sesgo_pct": 0.3785867075000602,
+     "mape_turno_pct": 4.029799052921514,
+     "mape_dia_pct": 2.992585317866125,
+     "n": 81357
+    },
+    "hibrido": {
+     "rmse_pct": 8.663450899360758,
+     "sesgo_pct": -0.28274693698967546,
+     "mape_turno_pct": 3.9031190054219587,
+     "mape_dia_pct": 2.906847868438955,
+     "n": 81357
+    },
+    "pronostico": {
+     "rmse_pct": 14.27685588359611,
+     "sesgo_pct": -0.20747855949325186,
+     "mape_turno_pct": 8.507358415884218,
+     "mape_dia_pct": 7.685192730830274,
+     "n": 81357
+    }
+   },
+   {
+    "corte": "2026-03-31",
+    "n_prueba": 80144,
+    "fisico": {
+     "rmse_pct": 7.596158544030071,
+     "sesgo_pct": 0.24622852383173868,
+     "mape_turno_pct": 3.104476064650997,
+     "mape_dia_pct": 2.3107817102482016,
+     "n": 80144
+    },
+    "hibrido": {
+     "rmse_pct": 7.323748426049649,
+     "sesgo_pct": 1.1639477287724211,
+     "mape_turno_pct": 3.1428206530986547,
+     "mape_dia_pct": 2.4684833497590044,
+     "n": 80144
+    },
+    "pronostico": {
+     "rmse_pct": 11.668828653700247,
+     "sesgo_pct": -0.04058372781154377,
+     "mape_turno_pct": 6.666357685552519,
+     "mape_dia_pct": 5.849697258021414,
+     "n": 80144
+    }
+   },
+   {
+    "corte": "2026-06-30",
+    "n_prueba": 75654,
+    "fisico": {
+     "rmse_pct": 9.215150725041147,
+     "sesgo_pct": 0.4400390452022285,
+     "mape_turno_pct": 3.9374416748738845,
+     "mape_dia_pct": 3.260389895469247,
+     "n": 75654
+    },
+    "hibrido": {
+     "rmse_pct": 8.837007921535871,
+     "sesgo_pct": 2.1325800301583504,
+     "mape_turno_pct": 4.19623197542185,
+     "mape_dia_pct": 3.875585602675455,
+     "n": 75654
+    },
+    "pronostico": {
+     "rmse_pct": 13.670253524830636,
+     "sesgo_pct": 0.4353242116294723,
+     "mape_turno_pct": 8.311775666556844,
+     "mape_dia_pct": 7.254725172005879,
+     "n": 75654
+    }
+   }
+  ],
+  "ml_gana_ventanas": "4/4",
+  "usa_ml": true,
+  "monitoreo": {
+   "coef": {
+    "ln_Axb": -0.06406,
+    "ln_BWI": 0.04234,
+    "ln_F80": 0.0,
+    "ln_g_fino": -0.01282,
+    "ln_g_grueso": 0.03647,
+    "ln_phi": 1.15453,
+    "ln_W": 0.68434,
+    "ln_nfeed": -0.09511,
+    "ln_sec": -0.03964,
+    "reloj": -0.13504,
+    "breakin": 0.06973,
+    "pila_baja": 0.06296,
+    "edad": 0.01118,
+    "vaiven": 3.46077,
+    "cortes60": 0.3663,
+    "const": -2.30287
+   },
+   "estabilidad_LOCO_pct": {
+    "ln_Axb": 51.0,
+    "ln_BWI": 146.0,
+    "ln_F80": "nula",
+    "ln_g_fino": 491.0,
+    "ln_g_grueso": 34.0,
+    "ln_phi": 12.0,
+    "ln_W": 20.0,
+    "ln_nfeed": 31.0,
+    "ln_sec": 25.0,
+    "reloj": 20.0,
+    "breakin": 80.0,
+    "pila_baja": 32.0,
+    "edad": 30.0,
+    "vaiven": 41.0,
+    "cortes60": 8.0,
+    "mineral (Axb+sec)": 34.0
+   },
+   "banda": [
+    -0.11198423775412919,
+    0.13314571402073078
+   ],
+   "banda_ml": [
+    -0.1046534463910115,
+    0.11774379155348637
+   ],
+   "metricas": {
+    "origen_movil": {
+     "rmse_pct": 8.461073025871652,
+     "mape_turno_pct": 3.998882925902201,
+     "mape_dia_pct": 3.1917598464231745,
+     "sesgo_pct": 0.7839360088311755,
+     "fisico_rmse_pct": 8.803321849826025
+    },
+    "historico_rmse_pct": 7.285116045728025
+   }
+  },
+  "pronostico": {
+   "coef": {
+    "ln_Axb": -0.14532,
+    "ln_BWI": 0.09293,
+    "ln_F80": 0.0,
+    "ln_g_fino": -0.0,
+    "ln_g_grueso": 0.07635,
+    "ln_sec": -0.08191,
+    "reloj": 0.00048,
+    "breakin": 0.12931,
+    "const": 1.92669
+   },
+   "banda": [
+    -0.20434392440495694,
+    0.21344541219339183
+   ],
+   "metricas": {
+    "origen_movil": {
+     "rmse_pct": 13.585878976883222,
+     "mape_dia_pct": 7.060592012445936
+    },
+    "historico_rmse_pct": 12.900591279307882
+   }
+  },
+  "compuertas_fallidas": []
+ },
+ "_meta": {
+  "version": "2026.09.26b",
+  "entrenado": "2026-09-25T10:18:04",
+  "datos_hasta": "2026-09-15 07:00:00",
+  "rapido": false
+ }
+}

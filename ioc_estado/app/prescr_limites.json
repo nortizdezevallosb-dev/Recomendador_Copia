@@ -1,0 +1,478 @@
+{
+ "generado": "2026-11-05 22:39",
+ "periodo": "01-Jan-2024 – 05-Nov-2026",
+ "metodo": "diferencia en diferencias",
+ "cobertura_por_mes": {
+  "2024-01": 1.0,
+  "2024-02": 1.0,
+  "2024-03": 1.0,
+  "2024-04": 0.94,
+  "2024-05": 1.0,
+  "2024-06": 1.0,
+  "2024-07": 0.91,
+  "2024-08": 1.0,
+  "2024-09": 1.0,
+  "2024-10": 1.0,
+  "2024-11": 1.0,
+  "2024-12": 1.0,
+  "2025-01": 0.93,
+  "2025-02": 1.0,
+  "2025-03": 1.0,
+  "2025-04": 1.0,
+  "2025-05": 0.98,
+  "2025-06": 1.0,
+  "2025-07": 1.0,
+  "2025-08": 0.94,
+  "2025-09": 1.0,
+  "2025-10": 1.0,
+  "2025-11": 1.0,
+  "2025-12": 0.94,
+  "2026-01": 1.0,
+  "2026-02": 1.0,
+  "2026-03": 0.96,
+  "2026-04": 1.0,
+  "2026-05": 1.0,
+  "2026-06": 1.0,
+  "2026-07": 0.97,
+  "2026-08": 1.0,
+  "2026-09": 1.0,
+  "2026-10": 1.0,
+  "2026-11": 1.0
+ },
+ "lineas": {
+  "SAG1": {
+   "velocidad": {
+    "n": 44,
+    "desde": "Jan-2024",
+    "hasta": "Nov-2026",
+    "unidad": "rpm",
+    "todos": {
+     "n": 44,
+     "dTPH_evento": 8.0,
+     "dTPH_control": 4.0,
+     "efecto_tph": 4.0,
+     "ic90": [
+      -24.0,
+      35.0
+     ],
+     "cambio_mediano": 0.5,
+     "efecto_por_paso": 1.0,
+     "paso": 0.1,
+     "pct_tph_sube": 55.0,
+     "riesgo_evento": {
+      "peso_dcs": 31.8,
+      "pebbles": 20.5,
+      "faja": 0.0,
+      "caida_tph": 6.8
+     },
+     "riesgo_control": {
+      "peso_dcs": 18.5,
+      "pebbles": 17.3,
+      "faja": 0.3,
+      "caida_tph": 5.5
+     }
+    },
+    "con_restriccion": {
+     "n": 10,
+     "dTPH_evento": 26.0,
+     "dTPH_control": 3.0,
+     "efecto_tph": 23.0,
+     "ic90": [
+      -25.0,
+      84.0
+     ],
+     "cambio_mediano": 0.15,
+     "efecto_por_paso": 15.0,
+     "paso": 0.1,
+     "pct_tph_sube": 60.0,
+     "riesgo_evento": {
+      "peso_dcs": 50.0,
+      "pebbles": 30.0,
+      "faja": 0.0,
+      "caida_tph": 0.0
+     },
+     "riesgo_control": {
+      "peso_dcs": 23.7,
+      "pebbles": 22.9,
+      "faja": 0.7,
+      "caida_tph": 9.1
+     }
+    },
+    "sin_cambio_target": {
+     "n": 30,
+     "dTPH_evento": 12.0,
+     "dTPH_control": 4.0,
+     "efecto_tph": 8.0,
+     "ic90": [
+      -22.0,
+      40.0
+     ],
+     "cambio_mediano": 0.4,
+     "efecto_por_paso": 2.0,
+     "paso": 0.1,
+     "pct_tph_sube": 57.0,
+     "riesgo_evento": {
+      "peso_dcs": 30.0,
+      "pebbles": 16.7,
+      "faja": 0.0,
+      "caida_tph": 6.7
+     },
+     "riesgo_control": {
+      "peso_dcs": 18.5,
+      "pebbles": 17.3,
+      "faja": 0.3,
+      "caida_tph": 5.5
+     }
+    },
+    "segmentos": {
+     "pebbles_holgura_>=50": {
+      "n": 42,
+      "dTPH_evento": 18.0,
+      "riesgo_peso_dcs": 28.6,
+      "riesgo_caida": 2.4
+     },
+     "faja_holgura_>=100": {
+      "n": 44,
+      "dTPH_evento": 8.0,
+      "riesgo_peso_dcs": 31.8,
+      "riesgo_caida": 6.8
+     }
+    },
+    "por_anio": {
+     "2024": 25,
+     "2025": 12,
+     "2026": 7
+    }
+   },
+   "peso": {
+    "n": 116,
+    "desde": "Jan-2024",
+    "hasta": "Nov-2026",
+    "unidad": "t",
+    "todos": {
+     "n": 116,
+     "dTPH_evento": 45.0,
+     "dTPH_control": 4.0,
+     "efecto_tph": 41.0,
+     "ic90": [
+      16.0,
+      67.0
+     ],
+     "cambio_mediano": 18.0,
+     "efecto_por_paso": 23.0,
+     "paso": 10.0,
+     "pct_tph_sube": 56.0,
+     "riesgo_evento": {
+      "peso_dcs": 23.3,
+      "pebbles": 22.4,
+      "faja": 0.0,
+      "caida_tph": 7.8
+     },
+     "riesgo_control": {
+      "peso_dcs": 18.5,
+      "pebbles": 17.3,
+      "faja": 0.3,
+      "caida_tph": 5.5
+     }
+    },
+    "con_restriccion": {
+     "n": 52,
+     "dTPH_evento": 107.0,
+     "dTPH_control": 4.0,
+     "efecto_tph": 103.0,
+     "ic90": [
+      57.0,
+      147.0
+     ],
+     "cambio_mediano": 10.0,
+     "efecto_por_paso": 103.0,
+     "paso": 10.0,
+     "pct_tph_sube": 71.0,
+     "riesgo_evento": {
+      "peso_dcs": 17.3,
+      "pebbles": 21.2,
+      "faja": 0.0,
+      "caida_tph": 9.6
+     },
+     "riesgo_control": {
+      "peso_dcs": 18.5,
+      "pebbles": 17.3,
+      "faja": 0.3,
+      "caida_tph": 5.5
+     }
+    },
+    "sin_cambio_target": {
+     "n": 90,
+     "dTPH_evento": 60.0,
+     "dTPH_control": 4.0,
+     "efecto_tph": 56.0,
+     "ic90": [
+      30.0,
+      85.0
+     ],
+     "cambio_mediano": 15.0,
+     "efecto_por_paso": 37.0,
+     "paso": 10.0,
+     "pct_tph_sube": 57.0,
+     "riesgo_evento": {
+      "peso_dcs": 22.2,
+      "pebbles": 24.4,
+      "faja": 0.0,
+      "caida_tph": 6.7
+     },
+     "riesgo_control": {
+      "peso_dcs": 18.5,
+      "pebbles": 17.3,
+      "faja": 0.3,
+      "caida_tph": 5.5
+     }
+    },
+    "segmentos": {
+     "pebbles_holgura_>=50": {
+      "n": 102,
+      "dTPH_evento": 53.0,
+      "riesgo_peso_dcs": 24.5,
+      "riesgo_caida": 6.9
+     },
+     "pebbles_holgura_<50": {
+      "n": 14,
+      "dTPH_evento": -12.0,
+      "riesgo_peso_dcs": 14.3,
+      "riesgo_caida": 14.3
+     },
+     "faja_holgura_>=100": {
+      "n": 116,
+      "dTPH_evento": 45.0,
+      "riesgo_peso_dcs": 23.3,
+      "riesgo_caida": 7.8
+     }
+    },
+    "por_anio": {
+     "2024": 2,
+     "2025": 63,
+     "2026": 51
+    }
+   }
+  },
+  "SAG2": {
+   "velocidad": {
+    "n": 34,
+    "desde": "Jan-2024",
+    "hasta": "Nov-2026",
+    "unidad": "rpm",
+    "todos": {
+     "n": 34,
+     "dTPH_evento": 27.0,
+     "dTPH_control": 5.0,
+     "efecto_tph": 22.0,
+     "ic90": [
+      -15.0,
+      58.0
+     ],
+     "cambio_mediano": 0.2,
+     "efecto_por_paso": 11.0,
+     "paso": 0.1,
+     "pct_tph_sube": 71.0,
+     "riesgo_evento": {
+      "peso_dcs": 29.4,
+      "pebbles": 35.3,
+      "faja": 0.0,
+      "caida_tph": 14.7
+     },
+     "riesgo_control": {
+      "peso_dcs": 31.1,
+      "pebbles": 15.4,
+      "faja": 0.5,
+      "caida_tph": 4.5
+     }
+    },
+    "con_restriccion": {
+     "n": 16,
+     "dTPH_evento": 66.0,
+     "dTPH_control": 4.0,
+     "efecto_tph": 62.0,
+     "ic90": [
+      -2.0,
+      124.0
+     ],
+     "cambio_mediano": 0.15,
+     "efecto_por_paso": 41.0,
+     "paso": 0.1,
+     "pct_tph_sube": 75.0,
+     "riesgo_evento": {
+      "peso_dcs": 37.5,
+      "pebbles": 37.5,
+      "faja": 0.0,
+      "caida_tph": 18.8
+     },
+     "riesgo_control": {
+      "peso_dcs": 27.9,
+      "pebbles": 26.2,
+      "faja": 0.7,
+      "caida_tph": 7.5
+     }
+    },
+    "sin_cambio_target": {
+     "n": 25,
+     "dTPH_evento": 4.0,
+     "dTPH_control": 5.0,
+     "efecto_tph": -1.0,
+     "ic90": [
+      -40.0,
+      33.0
+     ],
+     "cambio_mediano": 0.2,
+     "efecto_por_paso": -1.0,
+     "paso": 0.1,
+     "pct_tph_sube": 72.0,
+     "riesgo_evento": {
+      "peso_dcs": 32.0,
+      "pebbles": 32.0,
+      "faja": 0.0,
+      "caida_tph": 16.0
+     },
+     "riesgo_control": {
+      "peso_dcs": 31.1,
+      "pebbles": 15.4,
+      "faja": 0.5,
+      "caida_tph": 4.5
+     }
+    },
+    "segmentos": {
+     "pebbles_holgura_>=50": {
+      "n": 28,
+      "dTPH_evento": 25.0,
+      "riesgo_peso_dcs": 28.6,
+      "riesgo_caida": 17.9
+     },
+     "pebbles_holgura_<50": {
+      "n": 5,
+      "dTPH_evento": 27.0,
+      "riesgo_peso_dcs": 40.0,
+      "riesgo_caida": 0.0
+     },
+     "faja_holgura_>=100": {
+      "n": 34,
+      "dTPH_evento": 27.0,
+      "riesgo_peso_dcs": 29.4,
+      "riesgo_caida": 14.7
+     }
+    },
+    "por_anio": {
+     "2024": 15,
+     "2025": 12,
+     "2026": 7
+    }
+   },
+   "peso": {
+    "n": 131,
+    "desde": "Jan-2024",
+    "hasta": "Nov-2026",
+    "unidad": "t",
+    "todos": {
+     "n": 131,
+     "dTPH_evento": 22.0,
+     "dTPH_control": 5.0,
+     "efecto_tph": 17.0,
+     "ic90": [
+      -2.0,
+      38.0
+     ],
+     "cambio_mediano": 10.0,
+     "efecto_por_paso": 17.0,
+     "paso": 10.0,
+     "pct_tph_sube": 53.0,
+     "riesgo_evento": {
+      "peso_dcs": 35.9,
+      "pebbles": 29.8,
+      "faja": 0.0,
+      "caida_tph": 8.4
+     },
+     "riesgo_control": {
+      "peso_dcs": 31.1,
+      "pebbles": 15.4,
+      "faja": 0.5,
+      "caida_tph": 4.5
+     }
+    },
+    "con_restriccion": {
+     "n": 35,
+     "dTPH_evento": 25.0,
+     "dTPH_control": 4.0,
+     "efecto_tph": 21.0,
+     "ic90": [
+      -29.0,
+      73.0
+     ],
+     "cambio_mediano": 10.0,
+     "efecto_por_paso": 21.0,
+     "paso": 10.0,
+     "pct_tph_sube": 57.0,
+     "riesgo_evento": {
+      "peso_dcs": 31.4,
+      "pebbles": 37.1,
+      "faja": 0.0,
+      "caida_tph": 17.1
+     },
+     "riesgo_control": {
+      "peso_dcs": 27.9,
+      "pebbles": 26.2,
+      "faja": 0.7,
+      "caida_tph": 7.5
+     }
+    },
+    "sin_cambio_target": {
+     "n": 109,
+     "dTPH_evento": 20.0,
+     "dTPH_control": 5.0,
+     "efecto_tph": 14.0,
+     "ic90": [
+      -5.0,
+      34.0
+     ],
+     "cambio_mediano": 10.0,
+     "efecto_por_paso": 14.0,
+     "paso": 10.0,
+     "pct_tph_sube": 52.0,
+     "riesgo_evento": {
+      "peso_dcs": 35.8,
+      "pebbles": 25.7,
+      "faja": 0.0,
+      "caida_tph": 8.3
+     },
+     "riesgo_control": {
+      "peso_dcs": 31.1,
+      "pebbles": 15.4,
+      "faja": 0.5,
+      "caida_tph": 4.5
+     }
+    },
+    "segmentos": {
+     "pebbles_holgura_>=50": {
+      "n": 114,
+      "dTPH_evento": 20.0,
+      "riesgo_peso_dcs": 34.2,
+      "riesgo_caida": 7.9
+     },
+     "pebbles_holgura_<50": {
+      "n": 17,
+      "dTPH_evento": 34.0,
+      "riesgo_peso_dcs": 47.1,
+      "riesgo_caida": 11.8
+     },
+     "faja_holgura_>=100": {
+      "n": 131,
+      "dTPH_evento": 22.0,
+      "riesgo_peso_dcs": 35.9,
+      "riesgo_caida": 8.4
+     }
+    },
+    "por_anio": {
+     "2024": 5,
+     "2025": 54,
+     "2026": 72
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+axb,gran,err,sin_total,sin_S1,sin_S2,sin_manda,hop,S1_opt,S2_opt,tot,manda,S1_E,S2_E,S1_peb,S2_peb,S1_ce,S2_ce
+34,Fina,,6650.0,3125.0,3525.0,faja (límite APC),,3250.0,3300.0,6550.0,límite operador SAG2,3401.0,3732.0,742.0,633.0,4.82,5.39
+34,Base,,6650.0,3075.0,3575.0,peso SAG1 (APC),,3075.0,3300.0,6375.0,límite operador SAG2,3112.0,3541.0,696.0,580.0,5.26,5.68
+34,Gruesa,,6275.0,2900.0,3375.0,peso SAG1 (APC),,2900.0,3300.0,6200.0,límite operador SAG2,2935.0,3292.0,643.0,512.0,5.58,6.02
+38,Fina,,6600.0,3275.0,3325.0,faja (límite APC),,3275.0,3300.0,6575.0,límite operador SAG2,3446.0,3671.0,734.0,630.0,4.75,5.4
+38,Base,,6750.0,3150.0,3600.0,peso SAG1 (APC),,3150.0,3300.0,6450.0,límite operador SAG2,3150.0,3484.0,688.0,578.0,5.2,5.69
+38,Gruesa,,6375.0,2975.0,3400.0,peso SAG1 (APC),,2975.0,3300.0,6275.0,límite operador SAG2,2963.0,3292.0,633.0,510.0,5.53,6.02

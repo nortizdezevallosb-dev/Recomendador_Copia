@@ -1,0 +1,66 @@
+{
+ "1": {
+  "persistencia": {
+   "n": 32,
+   "mediana_abs": 0.2,
+   "dentro_1mm": 0.84,
+   "dentro_2mm": 0.91
+  },
+  "sp": {
+   "n": 15,
+   "mediana_abs": 0.2,
+   "dentro_1mm": 1.0,
+   "dentro_2mm": 1.0
+  },
+  "sp_cambiado": {
+   "n": 5,
+   "mediana_abs": 0.2,
+   "dentro_1mm": 1.0,
+   "dentro_2mm": 1.0
+  },
+  "equipo": {
+   "n": 5,
+   "mediana_abs": 0.2,
+   "dentro_1mm": 1.0,
+   "dentro_2mm": 1.0
+  },
+  "pv_contador": {
+   "n": 15,
+   "mediana_abs": 7.44,
+   "dentro_1mm": 0.07,
+   "dentro_2mm": 0.13
+  }
+ },
+ "2": {
+  "persistencia": {
+   "n": 53,
+   "mediana_abs": 0.5,
+   "dentro_1mm": 0.72,
+   "dentro_2mm": 0.81
+  },
+  "sp": {
+   "n": 53,
+   "mediana_abs": 0.1,
+   "dentro_1mm": 0.91,
+   "dentro_2mm": 0.98
+  },
+  "sp_cambiado": {
+   "n": 21,
+   "mediana_abs": 0.1,
+   "dentro_1mm": 0.86,
+   "dentro_2mm": 1.0
+  },
+  "equipo": {
+   "n": 53,
+   "mediana_abs": 0.1,
+   "dentro_1mm": 0.91,
+   "dentro_2mm": 0.98
+  },
+  "pv_contador": {
+   "n": 53,
+   "mediana_abs": 2.45,
+   "dentro_1mm": 0.08,
+   "dentro_2mm": 0.36
+  }
+ }
+}

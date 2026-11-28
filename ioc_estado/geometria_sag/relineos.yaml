@@ -1,0 +1,34 @@
+# =============================================================================
+#  Registro ÚNICO de relineos — SAG1 / SAG2 (IOC Quellaveco)
+#  Lo leen: geometria_sag (Mt, D efectivo, acero), ce_sag, potencia, pebbles, consola.
+#
+#  Regla:  Mt y d1 cuentan desde ARRANQUE. Entre PARADA y ARRANQUE no hay campaña.
+#          parada   = minuto siguiente a la última alimentación (TPH > 500 t/h) antes del relineo
+#          arranque = primer minuto con alimentación (TPH > 500 t/h) después del relineo
+#  Criterio de relineo (data 1 min, ene-2024 → sep-2026): parada ≥ 24 h con RPM ≤ 1 y salto del peso
+#  operando (mediana −10/−1 d vs +3/+12 d) de +60 t o más. Las paradas largas sin salto no son relineo.
+#  Numeración canónica = la de Johan (SAG1 actual = C7). bradken = la de sus informes (SAG1: Johan − 1).
+#  estado:  confirmado_datos | atipico | declarado (antes de la data)
+# =============================================================================
+
+SAG1:
+  C2: {parada: null, arranque: "2023-06-13 07:00", bradken: "C1", estado: "declarado", dpeso_t: null}
+  C3: {parada: "2024-01-15 06:16", arranque: "2024-01-19 13:16", bradken: "C2", estado: "confirmado_datos", dpeso_t: 145}
+  C4: {parada: "2024-07-09 05:08", arranque: "2024-07-13 05:37", bradken: "C3", estado: "atipico", dpeso_t: 13, nota: "parada de 4 días en la fecha declarada, pero el peso casi no sube (+13 t contra +117 a +213 t en los otros): confirmar si fue relineo completo"}
+  C5: {parada: "2025-01-16 06:04", arranque: "2025-01-19 16:06", bradken: "C4", estado: "confirmado_datos", dpeso_t: 117}
+  C6: {parada: "2025-08-22 05:43", arranque: "2025-08-25 03:22", bradken: "C5", estado: "confirmado_datos", dpeso_t: 176}
+  C7: {parada: "2026-03-16 10:41", arranque: "2026-03-19 13:07", bradken: "C6", estado: "confirmado_datos", dpeso_t: 213}
+  C8: {parada: "2026-10-02 04:01", arranque: "2026-10-05 17:28", bradken: "C7", estado: "confirmado_datos", dpeso_t: 170, nota: "cambio total de liners Bradken y parrillas (correo J. Berrocal 06-oct-2026); fin de C7 con 28.3 % de taponamiento; registrado 21-oct"}
+
+SAG2:
+  C2: {parada: null, arranque: "2023-10-03 07:00", bradken: null, estado: "declarado", dpeso_t: null}
+  C3: {parada: "2024-04-02 10:43", arranque: "2024-04-06 07:36", bradken: null, estado: "confirmado_datos", dpeso_t: 89, nota: "potencia usaba 22-jul-2024: no hay parada ese día; la del 09-jul-2024 no tiene salto de peso (+4 t)"}
+  C4: {parada: "2024-10-04 07:03", arranque: "2024-10-07 04:46", bradken: null, estado: "confirmado_datos", dpeso_t: 62}
+  C5: {parada: "2025-05-09 04:01", arranque: "2025-05-12 11:17", bradken: null, estado: "confirmado_datos", dpeso_t: 143}
+  C6: {parada: "2025-12-11 04:10", arranque: "2025-12-14 01:52", bradken: null, estado: "confirmado_datos", dpeso_t: 142}
+  C7: {parada: "2026-07-08 06:58", arranque: "2026-07-11 22:35", bradken: null, estado: "confirmado_datos", dpeso_t: 196}
+
+
+# Paradas ≥ 24 h que NO son relineo (sin salto de peso): SAG1 2024-04-05, 2024-10-04, 2025-05-09, 2025-12-11,
+# 2026-07-08 (escaneo Bradken) · SAG2 2024-01-15, 2024-07-09, 2025-01-16, 2025-05-20, 2025-08-22, 2026-01-17,
+# 2026-03-17 (−46 t, molino vaciado).

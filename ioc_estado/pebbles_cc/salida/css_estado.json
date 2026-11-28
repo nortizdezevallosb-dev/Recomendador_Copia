@@ -1,0 +1,37 @@
+[
+ {
+  "cr": "CR001",
+  "css": 22.0,
+  "plomada": "2026-11-27 20:45:00-05:00",
+  "fuente": "equipo",
+  "edad_h": 19.4,
+  "banda_mm": 1.0,
+  "estado": "envejecida",
+  "avisos": [
+   "seteo a las 27-Nov 20:35 sin plomada: CSS tomado del setpoint del hidroset (22.0 mm, SP del hidroset (sp cambiado)); confirmar con plomada",
+   "1 maniobra(s) de taza después de la plomada (-6 pulsos ≈ -2.5 mm en el contador), sin plomada que la confirme",
+   "chancadora sin carga en la última hora"
+  ],
+  "ultimo_cambio_forros": "2026-09-04 12:38:00-05:00",
+  "hora_plomada": "SP del hidroset (sp cambiado)",
+  "plomada_registro": "2026-11-27 20:35:00-05:00",
+  "sp_hidroset": 22.0,
+  "sp_hidroset_desde": "2026-11-27 20:33",
+  "modo": "equipo"
+ },
+ {
+  "cr": "CR002",
+  "css": 28.0,
+  "plomada": "2026-11-07 20:53:08-05:00",
+  "fuente": "whatsapp",
+  "edad_h": 499.2,
+  "banda_mm": 4.0,
+  "estado": "vencida",
+  "avisos": [
+   "chancadora sin carga en la última hora"
+  ],
+  "ultimo_cambio_forros": "2026-10-08 11:56:00-05:00",
+  "hora_plomada": "mensaje WhatsApp",
+  "plomada_registro": "2026-11-07 20:53:08-05:00"
+ }
+]

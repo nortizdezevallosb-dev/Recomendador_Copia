@@ -1,0 +1,62 @@
+# ============================================================================
+#  Mapeo nombre canónico -> ítem de Seeq (completado 2026-09 con el catálogo de 0_Exportar_Data_Mina_v4).
+#  Formatos aceptados:  nombre exacto del tag (se busca solo en QVC-PHD-MES) · "Ruta >> Nombre" · ID de Seeq (36 car.)
+#  DERIVADO = lo calcula el adaptador (ver sección derivados de config.yaml). OPCIONAL = no se lee.
+# ============================================================================
+
+# --- SAG1 ----------------------------------------------------------------------
+"SAG1_TPH":                              PCS.P.ML1_ALIMENTACION.3140WIT118.PV.PV_OUT.VALUE
+"SAG1_Potencia":                         PCS.P.ML1_SM.3210MI001.MILLDRIVE.POWER.VALUE
+"SAG1_RPM":                              PCS.P.ML1_SM.3210MI001.MILLDRIVE.RBKOUT.VALUE
+"SAG1_Peso":                             PCS.P.ML1_SM.3210WI200.PV.PV_OUT.VALUE
+"SAG1_P80":                              PCS.P.ML1_ALIMENTACION.3140AI124AH24.PV.VALUE
+"Fracción pasante acumulada -1 SAG 1":   PCS.P.ML1_ALIMENTACION.3140AI124AH20.PV.VALUE
+"Fracción pasante acumulada +6 SAG 1":   PCS.P.ML1_ALIMENTACION.3140AI124AH23.PV.VALUE
+"SAG1_Intermedio_1":                     PCS.P.ML1_ALIMENTACION.3140AI124AH21.PV.VALUE
+"SAG1_Intermedio_2":                     PCS.P.ML1_ALIMENTACION.3140AI124AH22.PV.VALUE
+"Top Size SAG 1":                        PCS.P.ML1_ALIMENTACION.3140AI124AH25.PV.VALUE
+"SAG1_Pebbles":                          PCS.P.CPE_RETORNO.3220WIT149.PV.PV_OUT.VALUE      # retorno a la línea (Mt = fresco + retorno)
+"ZV1_Pebbles":                           PCS.P.ML1_ALIMENTACION.3220WIT018S1.PV.PV_OUT.VALUE
+"SAG1_Intensidad_Impactos":              PCS.P.ML1_SM.3210AI078F.PV.PV_OUT.VALUE
+"SAG1_kg_ult_24h":                       DERIVADO
+"n_feeders_efectivos_SAG1":              DERIVADO
+
+# --- SAG2 ----------------------------------------------------------------------
+"SAG2_TPH":                              PCS.P.ML2_ALIMENTACION.3140WIT318.PV.PV_OUT.VALUE
+"SAG2_Potencia":                         PCS.P.ML2_SM.3210MI002.MILLDRIVE.POWER.VALUE
+"SAG2_RPM":                              PCS.P.ML2_SM.3210MI002.MILLDRIVE.RBKOUT.VALUE
+"SAG2_Peso":                             PCS.P.ML2_SM.3210WI363.PV.PV_OUT.VALUE
+"SAG2_P80":                              PCS.P.ML2_ALIMENTACION.3140AI341AH24.PV.VALUE
+"Fracción pasante acumulada -1 SAG 2":   PCS.P.ML2_ALIMENTACION.3140AI341AH20.PV.VALUE
+"Fracción pasante acumulada +6 SAG 2":   PCS.P.ML2_ALIMENTACION.3140AI341AH23.PV.VALUE
+"SAG2_Intermedio_1":                     PCS.P.ML2_ALIMENTACION.3140AI341AH21.PV.VALUE
+"SAG2_Intermedio_2":                     PCS.P.ML2_ALIMENTACION.3140AI341AH22.PV.VALUE
+"Top Size SAG 2":                        PCS.P.ML2_ALIMENTACION.3140AI341AH25.PV.VALUE
+"SAG2_Pebbles":                          PCS.P.CPE_RETORNO.3220WIT178.PV.PV_OUT.VALUE
+"ZV2_Pebbles":                           PCS.P.ML2_ALIMENTACION.3220WIT018S2.PV.PV_OUT.VALUE
+"SAG2_Intensidad_Impactos":              PCS.P.ML2_SM.3210AI178F.PV.PV_OUT.VALUE
+"SAG2_kg_ult_24h":                       DERIVADO
+"n_feeders_efectivos_SAG2":              DERIVADO
+
+# --- Planta --------------------------------------------------------------------
+"TPH Pebbles generado":                  PCS.P.CPE_ALIMENTACION.3220WIT018.PV.PV_OUT.VALUE
+"Nivel Stock Pile":                      PCS.P.CHP_FAJASTRANSP.2730LIT447B.PV.PV_OUT.VALUE
+"Nivel Hopper Pebbles":                  PCS.P.CPE_CHANCADORAS.3220LIT045.PV.PV_OUT.VALUE
+
+# --- Mineral alineado (stockpile v3.1; IOC.PILE31 mientras esté en shadow, luego IOC.PILE) ---
+"Axb alineado":                          IOC.PILE31.AXB_ALINEADO
+"BWI alineado":                          IOC.PILE31.BWI_ALINEADO
+"Cu alineado":                           IOC.PILE31.CU_ALINEADO
+"Cao alineado":                          IOC.PILE31.CAO_ALINEADO
+"Cpy alineado":                          IOC.PILE31.CPY_ALINEADO
+"Cc alineado":                           IOC.PILE31.CC_ALINEADO      # 2026.09.25: sulfuros secundarios
+"Bn alineado":                           IOC.PILE31.BN_ALINEADO
+"Cv alineado":                           IOC.PILE31.CV_ALINEADO
+"edad salida SAG1 p50 (min)":            IOC.PILE31.EDAD_SALIDA_SAG1_P50   # 2026.09.26: edad del mineral hacia cada línea
+"edad salida SAG2 p50 (min)":            IOC.PILE31.EDAD_SALIDA_SAG2_P50
+"publicable":                            IOC.PILE31.PUBLICABLE
+
+# --- Estratos de evaluación (no filtran) ----------------------------------------
+"FULL":                                  OPCIONAL
+"PLANTA_OK":                             OPCIONAL
+"CHANCADO_OK":                           OPCIONAL

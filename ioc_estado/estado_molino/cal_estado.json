@@ -1,0 +1,87 @@
+{
+ "SAG1": {
+  "P0": 1500.0,
+  "K": 0.7839,
+  "desfase_t": -142.9,
+  "mediciones": [
+   {
+    "t": "2026-06-14 11:00:00",
+    "tipo": "grinding_out",
+    "masa_real_t": 742,
+    "lectura_t": 785,
+    "desfase_t": -152,
+    "usar": true
+   },
+   {
+    "t": "2026-07-08 05:00:00",
+    "tipo": "crash_stop",
+    "masa_real_t": 886,
+    "lectura_t": 820,
+    "desfase_t": -76,
+    "usar": true
+   },
+   {
+    "t": "2026-10-05 17:30:00",
+    "tipo": "inicio_campana",
+    "masa_real_t": 680,
+    "lectura_t": 800,
+    "desfase_t": -120,
+    "usar": true
+   }
+  ],
+  "provisional": false,
+  "n": 170113
+ },
+ "SAG2": {
+  "P0": 1500.0,
+  "K": 0.865,
+  "desfase_t": 103.2,
+  "mediciones": [
+   {
+    "t": "2026-06-19 09:00:00",
+    "tipo": "crash_stop",
+    "masa_real_t": 1113,
+    "lectura_t": 746,
+    "desfase_t": 118,
+    "usar": true
+   },
+   {
+    "t": "2026-06-19 11:00:00",
+    "tipo": "grinding_out",
+    "masa_real_t": 718,
+    "lectura_t": 390,
+    "desfase_t": 79,
+    "usar": true
+   },
+   {
+    "t": "2026-07-01 12:00:00",
+    "tipo": "grinding_out",
+    "masa_real_t": 1036,
+    "lectura_t": 460,
+    "desfase_t": 304,
+    "usar": false
+   },
+   {
+    "t": "2026-07-19 09:00:00",
+    "tipo": "crash_stop",
+    "masa_real_t": 1062,
+    "lectura_t": 910,
+    "desfase_t": 145,
+    "usar": true
+   },
+   {
+    "t": "2026-07-19 10:30:00",
+    "tipo": "grinding_out",
+    "masa_real_t": 661,
+    "lectura_t": 550,
+    "desfase_t": 104,
+    "usar": true
+   }
+  ],
+  "provisional": false,
+  "n": 167450,
+  "tau_bolas_dias": 35,
+  "nota_bolas": "tau 35 d calibrado con 3 pares de grinding out en C6 (dic-2025 → jun-2026): error 88 → 36 t frente a tau 30"
+ },
+ "nota": "desfase = media de las mediciones usables de inspecciones.yaml (22-oct-2026, correos + historial de paradas): SAG2 10 mediciones 103 ± 27 t; SAG1 4, -143 ± 14 t. K sin cambio."
+}

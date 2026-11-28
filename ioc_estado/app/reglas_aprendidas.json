@@ -1,0 +1,447 @@
+{
+ "fuente": "historia 20-Jul – 17-Nov-2026 (aprendizaje automático)",
+ "n_contingencias": 85,
+ "por_semana": 5.0,
+ "parada_min_p50": 17.0,
+ "parada_min_p90": 70.99999999999999,
+ "perdida_t_p50": 541.0,
+ "R1_otra_toma_carga_pct": 29,
+ "R1_perdida_p50_si": 291.0,
+ "R1_perdida_p50_no": 580.0,
+ "R2_bypass_pct": 87,
+ "R2_bypass_min_p50": 21.0,
+ "R3_peso_sube_t_p50": {
+  "SAG1": 64.0,
+  "SAG2": 37.0
+ },
+ "R4_peb_reducido_n": 5,
+ "R4_valor": 400.0,
+ "R4_SAG1_despues_min_p50": 45.0,
+ "R5_sin_max_pct": 68,
+ "R5_sin_max_min_p50": 32.0,
+ "R6_apc_fuera_pct": 34,
+ "modelo_perdida_R2": 0.19,
+ "nota": "magnitudes indicativas: la pérdida incluye variación no atribuible al evento",
+ "R6_tph_10min_apc_fuera": 344,
+ "R6_tph_10min_apc_on": -53,
+ "R6_tph_10min_apc_on_lim_peb_reducido": -179,
+ "R6_pct_sube_fuera": 77,
+ "R6_nota": "El operador saca el APC para rampear o estabilizar a mano tras la parada: con el APC fuera el TPH sube. Si el APC se reconecta con límites de contingencia (pebbles 400, maximización apagada) recorta el TPH. El APC fuera se asocia a eventos más severos, no es la causa de la pérdida.",
+ "aprendido": "2026-11-17 01:00:00",
+ "catalogo": {
+  "APC fuera prolongado": {
+   "n": 175,
+   "por_semana": 10.2,
+   "dur_min_p50": 84.0,
+   "dur_min_p90": 433.5999999999999,
+   "perdida_t_p50": 141.0
+  },
+  "corte de alimentación": {
+   "n": 43,
+   "por_semana": 2.5,
+   "dur_min_p50": 7.0,
+   "dur_min_p90": 8.0,
+   "perdida_t_p50": 1870.0
+  },
+  "corte de alimentación (ambas líneas)": {
+   "n": 13,
+   "por_semana": 0.8,
+   "dur_min_p50": 8.0,
+   "dur_min_p90": 8.8,
+   "perdida_t_p50": 5492.0
+  },
+  "hopper alto (≥ 88 %)": {
+   "n": 12,
+   "por_semana": 0.7,
+   "dur_min_p50": 7.5,
+   "dur_min_p90": 26.8,
+   "perdida_t_p50": 296.0
+  },
+  "límite de pebbles reducido": {
+   "n": 33,
+   "por_semana": 1.9,
+   "dur_min_p50": 410.0,
+   "dur_min_p90": 1495.2000000000003,
+   "perdida_t_p50": 438.0
+  },
+  "maximización apagada prolongada": {
+   "n": 91,
+   "por_semana": 5.3,
+   "dur_min_p50": 39.0,
+   "dur_min_p90": 94.0,
+   "perdida_t_p50": 385.0
+  },
+  "parada chancadora": {
+   "n": 324,
+   "por_semana": 18.9,
+   "dur_min_p50": 16.0,
+   "dur_min_p90": 74.09999999999997,
+   "perdida_t_p50": 126.0
+  },
+  "peso sobre límite DCS": {
+   "n": 690,
+   "por_semana": 40.2,
+   "dur_min_p50": 7.0,
+   "dur_min_p90": 26.0,
+   "perdida_t_p50": 261.0
+  },
+  "recirculación sin chancar": {
+   "n": 122,
+   "por_semana": 7.1,
+   "dur_min_p50": 16.0,
+   "dur_min_p90": 42.900000000000006,
+   "perdida_t_p50": 160.0
+  }
+ },
+ "respuestas_sala": {
+  "APC fuera prolongado": [
+   {
+    "accion": "conectar APC",
+    "pct_eventos": 76,
+    "min_desde_inicio_p50": 76
+   },
+   {
+    "accion": "desconectar APC",
+    "pct_eventos": 62,
+    "min_desde_inicio_p50": 0
+   },
+   {
+    "accion": "apagar maximización",
+    "pct_eventos": 35,
+    "min_desde_inicio_p50": 10
+   },
+   {
+    "accion": "activar maximización",
+    "pct_eventos": 34,
+    "min_desde_inicio_p50": 32
+   },
+   {
+    "accion": "target de TPH del DCS ↓",
+    "pct_eventos": 10,
+    "min_desde_inicio_p50": 64
+   }
+  ],
+  "corte de alimentación": [
+   {
+    "accion": "desconectar APC",
+    "pct_eventos": 88,
+    "min_desde_inicio_p50": 0
+   },
+   {
+    "accion": "activar maximización",
+    "pct_eventos": 37,
+    "min_desde_inicio_p50": 6
+   },
+   {
+    "accion": "conectar APC",
+    "pct_eventos": 35,
+    "min_desde_inicio_p50": 20
+   },
+   {
+    "accion": "apagar maximización",
+    "pct_eventos": 30,
+    "min_desde_inicio_p50": 7
+   },
+   {
+    "accion": "target de TPH del DCS ↓",
+    "pct_eventos": 19,
+    "min_desde_inicio_p50": -2
+   }
+  ],
+  "corte de alimentación (ambas líneas)": [
+   {
+    "accion": "desconectar APC",
+    "pct_eventos": 100,
+    "min_desde_inicio_p50": 0
+   },
+   {
+    "accion": "conectar APC",
+    "pct_eventos": 31,
+    "min_desde_inicio_p50": 29
+   },
+   {
+    "accion": "activar maximización",
+    "pct_eventos": 23,
+    "min_desde_inicio_p50": -1
+   },
+   {
+    "accion": "apagar maximización",
+    "pct_eventos": 23,
+    "min_desde_inicio_p50": 5
+   },
+   {
+    "accion": "target de TPH del DCS ↓",
+    "pct_eventos": 15,
+    "min_desde_inicio_p50": -2
+   }
+  ],
+  "hopper alto (≥ 88 %)": [
+   {
+    "accion": "desconectar APC",
+    "pct_eventos": 67,
+    "min_desde_inicio_p50": 24
+   },
+   {
+    "accion": "activar maximización",
+    "pct_eventos": 58,
+    "min_desde_inicio_p50": 12
+   },
+   {
+    "accion": "apagar maximización",
+    "pct_eventos": 58,
+    "min_desde_inicio_p50": 8
+   },
+   {
+    "accion": "conectar APC",
+    "pct_eventos": 50,
+    "min_desde_inicio_p50": 19
+   },
+   {
+    "accion": "target de TPH del DCS ↓",
+    "pct_eventos": 8,
+    "min_desde_inicio_p50": -2
+   }
+  ],
+  "límite de pebbles reducido": [
+   {
+    "accion": "límite de pebbles ↑",
+    "pct_eventos": 100,
+    "min_desde_inicio_p50": 89
+   },
+   {
+    "accion": "límite de pebbles ↓",
+    "pct_eventos": 100,
+    "min_desde_inicio_p50": 0
+   },
+   {
+    "accion": "target de TPH del DCS ↑",
+    "pct_eventos": 64,
+    "min_desde_inicio_p50": 101
+   },
+   {
+    "accion": "apagar maximización",
+    "pct_eventos": 52,
+    "min_desde_inicio_p50": 23
+   },
+   {
+    "accion": "conectar APC",
+    "pct_eventos": 48,
+    "min_desde_inicio_p50": 216
+   }
+  ],
+  "maximización apagada prolongada": [
+   {
+    "accion": "apagar maximización",
+    "pct_eventos": 97,
+    "min_desde_inicio_p50": 40
+   },
+   {
+    "accion": "activar maximización",
+    "pct_eventos": 95,
+    "min_desde_inicio_p50": 0
+   },
+   {
+    "accion": "conectar APC",
+    "pct_eventos": 18,
+    "min_desde_inicio_p50": 46
+   },
+   {
+    "accion": "desconectar APC",
+    "pct_eventos": 16,
+    "min_desde_inicio_p50": 46
+   },
+   {
+    "accion": "target de TPH del DCS ↑",
+    "pct_eventos": 4,
+    "min_desde_inicio_p50": 52
+   }
+  ],
+  "parada chancadora": [
+   {
+    "accion": "activar maximización",
+    "pct_eventos": 37,
+    "min_desde_inicio_p50": 16
+   },
+   {
+    "accion": "apagar maximización",
+    "pct_eventos": 34,
+    "min_desde_inicio_p50": 22
+   },
+   {
+    "accion": "conectar APC",
+    "pct_eventos": 25,
+    "min_desde_inicio_p50": 30
+   },
+   {
+    "accion": "desconectar APC",
+    "pct_eventos": 24,
+    "min_desde_inicio_p50": 21
+   },
+   {
+    "accion": "target de TPH del DCS ↑",
+    "pct_eventos": 21,
+    "min_desde_inicio_p50": 19
+   }
+  ],
+  "peso sobre límite DCS": [
+   {
+    "accion": "apagar maximización",
+    "pct_eventos": 49,
+    "min_desde_inicio_p50": 8
+   },
+   {
+    "accion": "activar maximización",
+    "pct_eventos": 43,
+    "min_desde_inicio_p50": 2
+   },
+   {
+    "accion": "desconectar APC",
+    "pct_eventos": 21,
+    "min_desde_inicio_p50": 9
+   },
+   {
+    "accion": "conectar APC",
+    "pct_eventos": 20,
+    "min_desde_inicio_p50": 18
+   },
+   {
+    "accion": "target de TPH del DCS ↑",
+    "pct_eventos": 8,
+    "min_desde_inicio_p50": 4
+   }
+  ],
+  "recirculación sin chancar": [
+   {
+    "accion": "apagar maximización",
+    "pct_eventos": 36,
+    "min_desde_inicio_p50": 23
+   },
+   {
+    "accion": "activar maximización",
+    "pct_eventos": 35,
+    "min_desde_inicio_p50": 12
+   },
+   {
+    "accion": "conectar APC",
+    "pct_eventos": 26,
+    "min_desde_inicio_p50": 22
+   },
+   {
+    "accion": "desconectar APC",
+    "pct_eventos": 24,
+    "min_desde_inicio_p50": 20
+   },
+   {
+    "accion": "target de TPH del DCS ↑",
+    "pct_eventos": 24,
+    "min_desde_inicio_p50": 12
+   }
+  ]
+ },
+ "cadenas": [
+  {
+   "antecede": "peso sobre límite DCS",
+   "tipo": "peso sobre límite DCS",
+   "n": 175
+  },
+  {
+   "antecede": "peso sobre límite DCS",
+   "tipo": "APC fuera prolongado",
+   "n": 46
+  },
+  {
+   "antecede": "parada chancadora",
+   "tipo": "parada chancadora",
+   "n": 30
+  },
+  {
+   "antecede": "parada chancadora",
+   "tipo": "peso sobre límite DCS",
+   "n": 25
+  },
+  {
+   "antecede": "parada chancadora, recirculación sin chancar",
+   "tipo": "peso sobre límite DCS",
+   "n": 23
+  },
+  {
+   "antecede": "recirculación sin chancar",
+   "tipo": "parada chancadora",
+   "n": 23
+  },
+  {
+   "antecede": "peso sobre límite DCS",
+   "tipo": "parada chancadora",
+   "n": 23
+  },
+  {
+   "antecede": "parada chancadora",
+   "tipo": "recirculación sin chancar",
+   "n": 22
+  },
+  {
+   "antecede": "recirculación sin chancar",
+   "tipo": "recirculación sin chancar",
+   "n": 20
+  },
+  {
+   "antecede": "APC fuera prolongado",
+   "tipo": "APC fuera prolongado",
+   "n": 18
+  },
+  {
+   "antecede": "APC fuera prolongado",
+   "tipo": "peso sobre límite DCS",
+   "n": 17
+  },
+  {
+   "antecede": "APC fuera prolongado, peso sobre límite DCS",
+   "tipo": "APC fuera prolongado",
+   "n": 12
+  }
+ ],
+ "recirculacion": {
+  "n": 94,
+  "dur_min_p50": 17.0,
+  "dur_min_p90": 43.0,
+  "peso_t_min_p50": {
+   "SAG1": 1.8,
+   "SAG2": 0.53
+  },
+  "peso_t_min_p75": {
+   "SAG1": 3.67,
+   "SAG2": 1.99
+  }
+ },
+ "HV041": {
+  "que_es": "compuerta de entrada al hopper; cerrada = la faja va directo al retorno SIN chancar (recirculación)",
+  "cierres_120d": 245,
+  "pct_tiempo_cerrada": 8.1,
+  "lazo_nivel_1258": {
+   "n": 192,
+   "hopper_cierra_p25_p50_p75": [
+    71.0,
+    80.8,
+    84.4
+   ],
+   "hopper_abre_p25_p50_p75": [
+    59.0,
+    69.5,
+    76.4
+   ],
+   "dur_min_p50": 15,
+   "nota": "SP del LIC045 = 80 %"
+  },
+  "enclavamiento_1265": {
+   "n": 44,
+   "hopper_cierra_p50": 60.8,
+   "dur_min_p50": 32,
+   "con_chancadora_parada_pct": 52,
+   "ejemplo": "2026-10-24 15:12"
+  },
+  "faja3_WIT148_trip": 1375,
+  "retorno_por_linea_trip": 1325,
+  "faja3_p50": 1003,
+  "faja3_p99": 1313
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "fecha": "2026-10-28",
+ "fuente": "IOC.PILECAM.SAG{1,2}.* (IOC Stockpile Camiones - PROD), historia 2024-01 -> 28-oct",
+ "ce": {
+  "metodo": "mismo pipeline ce_sag (entrenar.origen_movil), cortes 2025-09-30, 2025-12-31, 2026-03-31, 2026-06-30, 2026-08-28; 60 dias de prueba",
+  "SAG1": {
+   "A_actual": {
+    "hib": 7.98,
+    "pro": 13.01,
+    "ult_hib": 4.21,
+    "ult_pro": 8.03
+   },
+   "B_camiones": {
+    "hib": 7.9,
+    "pro": 12.83,
+    "ult_hib": 4.36,
+    "ult_pro": 8.3
+   },
+   "C_camiones_tipo": {
+    "hib": 7.91,
+    "pro": 12.83,
+    "ult_hib": 4.42,
+    "ult_pro": 8.3
+   }
+  },
+  "SAG2": {
+   "A_actual": {
+    "hib": 8.25,
+    "pro": 13.19,
+    "ult_hib": 8.38,
+    "ult_pro": 10.62
+   },
+   "B_camiones": {
+    "hib": 8.15,
+    "pro": 12.94,
+    "ult_hib": 8.46,
+    "ult_pro": 10.34
+   },
+   "C_camiones_tipo": {
+    "hib": 8.15,
+    "pro": 12.94,
+    "ult_hib": 8.36,
+    "ult_pro": 10.34
+   }
+  }
+ },
+ "pebbles": "desvio horario: sin mejora (SAG1 15.69->15.65 %, SAG2 14.59->14.46 %)",
+ "decision": "no cambiar produccion: mejora promedio 1-2 % y no mejora 20-27 oct; tipo no agrega",
+ "detalle": "analisis/ce_reentreno_pilecam_res.pkl"
+}

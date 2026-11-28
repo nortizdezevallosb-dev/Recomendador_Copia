@@ -1,0 +1,1742 @@
+{
+ "periodo": "25-Oct-2025 – 26-Oct-2026",
+ "resolucion": "5 min",
+ "nombres": {
+  "parada": "Línea detenida",
+  "apc_fuera": "APC fuera de línea",
+  "cr_una": "Hopper subiendo con una sola chancadora cargada",
+  "hopper": "Hopper de pebbles en su límite APC",
+  "faja": "Faja CV-001 cerca de su HI (1,400 t/h)",
+  "f3": "Faja de retorno CV-014 cerca de 1,350 t/h",
+  "retorno": "Retorno a la línea cerca de su HH (1,325 t/h)",
+  "harnero": "Corriente del harnero en su límite",
+  "peso": "Peso del SAG en su límite APC",
+  "pebbles": "Pebbles de la línea en su límite APC",
+  "potencia": "Potencia del motor al máximo",
+  "velocidad": "Velocidad al máximo (rpm HI)",
+  "pila": "Stockpile bajo (< 20 %)",
+  "duro": "Mineral duro (Axb tercil bajo) sin otra restricción",
+  "optimizador": "Optimizador de planta fija el TPH",
+  "target": "Target del operador bajo sin restricción física",
+  "sin_regla": "Brecha sin regla identificada"
+ },
+ "orden": [
+  "parada",
+  "apc_fuera",
+  "cr_una",
+  "hopper",
+  "faja",
+  "f3",
+  "retorno",
+  "harnero",
+  "peso",
+  "pebbles",
+  "potencia",
+  "velocidad",
+  "pila",
+  "optimizador",
+  "duro",
+  "target",
+  "sin_regla"
+ ],
+ "metodo": "ref = P90 mensual del TPH con APC en línea; brecha = ref − TPH asignada a la primera regla activa según jerarquía física",
+ "lineas": {
+  "SAG1": {
+   "kt_brecha_total": 3884,
+   "kt_mes": 322.6,
+   "ref_p90_mes": {
+    "2025-10": 3422,
+    "2025-11": 3461,
+    "2025-12": 3429,
+    "2026-01": 3442,
+    "2026-02": 3485,
+    "2026-03": 3477,
+    "2026-04": 3507,
+    "2026-05": 3507,
+    "2026-06": 3482,
+    "2026-07": 3489,
+    "2026-08": 3481,
+    "2026-09": 3479,
+    "2026-10": 3428
+   },
+   "reglas": {
+    "parada": {
+     "pct_tiempo_activa": 4.8,
+     "pct_tiempo_causa": 4.8,
+     "kt_perdidas": 1469.2,
+     "pct_perdida": 37.8,
+     "eventos": 35,
+     "kt_eventos_2h": 5.2
+    },
+    "apc_fuera": {
+     "pct_tiempo_activa": 12.3,
+     "pct_tiempo_causa": 12.3,
+     "kt_perdidas": 468.0,
+     "pct_perdida": 12.0,
+     "eventos": 491,
+     "kt_eventos_2h": 222.0
+    },
+    "cr_una": {
+     "pct_tiempo_activa": 3.6,
+     "pct_tiempo_causa": 2.8,
+     "kt_perdidas": 73.0,
+     "pct_perdida": 1.9,
+     "eventos": 251,
+     "kt_eventos_2h": 110.6
+    },
+    "hopper": {
+     "pct_tiempo_activa": 8.1,
+     "pct_tiempo_causa": 6.4,
+     "kt_perdidas": 220.3,
+     "pct_perdida": 5.7,
+     "eventos": 338,
+     "kt_eventos_2h": 116.3
+    },
+    "faja": {
+     "pct_tiempo_activa": 0.4,
+     "pct_tiempo_causa": 0.2,
+     "kt_perdidas": 4.7,
+     "pct_perdida": 0.1,
+     "eventos": 12,
+     "kt_eventos_2h": 2.9
+    },
+    "f3": {
+     "pct_tiempo_activa": 2.0,
+     "pct_tiempo_causa": 1.6,
+     "kt_perdidas": 30.3,
+     "pct_perdida": 0.8,
+     "eventos": 45,
+     "kt_eventos_2h": 19.4
+    },
+    "retorno": {
+     "pct_tiempo_activa": 0.0,
+     "pct_tiempo_causa": 0.0,
+     "kt_perdidas": 0.0,
+     "pct_perdida": 0.0,
+     "eventos": 0,
+     "kt_eventos_2h": 0.0
+    },
+    "harnero": {
+     "pct_tiempo_activa": 2.0,
+     "pct_tiempo_causa": 0.6,
+     "kt_perdidas": 12.9,
+     "pct_perdida": 0.3,
+     "eventos": 29,
+     "kt_eventos_2h": 14.2
+    },
+    "peso": {
+     "pct_tiempo_activa": 52.1,
+     "pct_tiempo_causa": 39.2,
+     "kt_perdidas": 1006.5,
+     "pct_perdida": 25.9,
+     "eventos": 1574,
+     "kt_eventos_2h": 602.7
+    },
+    "pebbles": {
+     "pct_tiempo_activa": 7.5,
+     "pct_tiempo_causa": 1.1,
+     "kt_perdidas": 33.7,
+     "pct_perdida": 0.9,
+     "eventos": 7,
+     "kt_eventos_2h": 1.4
+    },
+    "potencia": {
+     "pct_tiempo_activa": 9.7,
+     "pct_tiempo_causa": 1.6,
+     "kt_perdidas": 52.6,
+     "pct_perdida": 1.4,
+     "eventos": 9,
+     "kt_eventos_2h": 3.0
+    },
+    "velocidad": {
+     "pct_tiempo_activa": 20.4,
+     "pct_tiempo_causa": 2.9,
+     "kt_perdidas": 90.2,
+     "pct_perdida": 2.3,
+     "eventos": 7,
+     "kt_eventos_2h": 2.5
+    },
+    "pila": {
+     "pct_tiempo_activa": 0.9,
+     "pct_tiempo_causa": 0.0,
+     "kt_perdidas": 1.0,
+     "pct_perdida": 0.0,
+     "eventos": 0,
+     "kt_eventos_2h": 0.0
+    },
+    "optimizador": {
+     "pct_tiempo_activa": 7.7,
+     "pct_tiempo_causa": 3.5,
+     "kt_perdidas": 52.2,
+     "pct_perdida": 1.3,
+     "eventos": 16,
+     "kt_eventos_2h": 12.6
+    },
+    "duro": {
+     "pct_tiempo_activa": 26.0,
+     "pct_tiempo_causa": 4.0,
+     "kt_perdidas": 72.4,
+     "pct_perdida": 1.9,
+     "eventos": 17,
+     "kt_eventos_2h": 9.9
+    },
+    "target": {
+     "pct_tiempo_activa": 33.9,
+     "pct_tiempo_causa": 11.6,
+     "kt_perdidas": 141.7,
+     "pct_perdida": 3.6,
+     "eventos": 38,
+     "kt_eventos_2h": 8.7
+    },
+    "sin_regla": {
+     "pct_tiempo_activa": null,
+     "pct_tiempo_causa": 7.3,
+     "kt_perdidas": 155.3,
+     "pct_perdida": 4.0,
+     "eventos": 53,
+     "kt_eventos_2h": 14.8
+    }
+   },
+   "kt_por_mes": {
+    "2025-10": {
+     "apc_fuera": 4.5,
+     "cr_una": 0.0,
+     "duro": 0.0,
+     "f3": 0.0,
+     "faja": 0.0,
+     "harnero": 3.2,
+     "hopper": 7.4,
+     "optimizador": 0.0,
+     "parada": 0.3,
+     "pebbles": 3.7,
+     "peso": 12.5,
+     "pila": 0.0,
+     "potencia": 0.2,
+     "sin_regla": 5.9,
+     "target": 0.6,
+     "velocidad": 0.7
+    },
+    "2025-11": {
+     "apc_fuera": 14.1,
+     "cr_una": 0.0,
+     "duro": 0.0,
+     "f3": 0.1,
+     "faja": 0.0,
+     "harnero": 0.7,
+     "hopper": 19.3,
+     "optimizador": 0.0,
+     "parada": 32.3,
+     "pebbles": 5.3,
+     "peso": 69.4,
+     "pila": 0.0,
+     "potencia": 0.2,
+     "sin_regla": 35.2,
+     "target": 11.7,
+     "velocidad": 1.6
+    },
+    "2025-12": {
+     "apc_fuera": 23.4,
+     "cr_una": 0.0,
+     "duro": 0.0,
+     "f3": 0.0,
+     "faja": 0.1,
+     "harnero": 2.5,
+     "hopper": 34.4,
+     "optimizador": 2.6,
+     "parada": 234.9,
+     "pebbles": 1.1,
+     "peso": 117.1,
+     "pila": 0.0,
+     "potencia": 3.2,
+     "sin_regla": 19.7,
+     "target": 9.7,
+     "velocidad": 6.8
+    },
+    "2026-01": {
+     "apc_fuera": 34.5,
+     "cr_una": 0.0,
+     "duro": 5.8,
+     "f3": 0.0,
+     "faja": 0.0,
+     "harnero": 0.1,
+     "hopper": 71.8,
+     "optimizador": 6.7,
+     "parada": 11.8,
+     "pebbles": 2.3,
+     "peso": 82.1,
+     "pila": 0.0,
+     "potencia": 5.4,
+     "sin_regla": 13.5,
+     "target": 4.5,
+     "velocidad": 2.9
+    },
+    "2026-02": {
+     "apc_fuera": 124.5,
+     "cr_una": 0.0,
+     "duro": 0.1,
+     "f3": 0.0,
+     "faja": 0.1,
+     "harnero": 0.2,
+     "hopper": 6.4,
+     "optimizador": 0.7,
+     "parada": 78.4,
+     "pebbles": 0.1,
+     "peso": 34.7,
+     "pila": 0.0,
+     "potencia": 0.9,
+     "sin_regla": 11.7,
+     "target": 9.4,
+     "velocidad": 0.4
+    },
+    "2026-03": {
+     "apc_fuera": 49.6,
+     "cr_una": 0.0,
+     "duro": 1.7,
+     "f3": 0.0,
+     "faja": 0.0,
+     "harnero": 0.1,
+     "hopper": 25.0,
+     "optimizador": 1.6,
+     "parada": 305.1,
+     "pebbles": 2.3,
+     "peso": 95.3,
+     "pila": 0.7,
+     "potencia": 10.5,
+     "sin_regla": 19.2,
+     "target": 6.9,
+     "velocidad": 11.4
+    },
+    "2026-04": {
+     "apc_fuera": 27.6,
+     "cr_una": 1.4,
+     "duro": 5.7,
+     "f3": 0.0,
+     "faja": 0.0,
+     "harnero": 1.4,
+     "hopper": 18.4,
+     "optimizador": 14.1,
+     "parada": 29.8,
+     "pebbles": 8.7,
+     "peso": 86.6,
+     "pila": 0.0,
+     "potencia": 3.6,
+     "sin_regla": 24.3,
+     "target": 10.0,
+     "velocidad": 1.8
+    },
+    "2026-05": {
+     "apc_fuera": 8.8,
+     "cr_una": 2.3,
+     "duro": 2.0,
+     "f3": 0.1,
+     "faja": 0.3,
+     "harnero": 1.0,
+     "hopper": 0.5,
+     "optimizador": 13.1,
+     "parada": 42.7,
+     "pebbles": 0.2,
+     "peso": 34.7,
+     "pila": 0.0,
+     "potencia": 8.2,
+     "sin_regla": 5.4,
+     "target": 6.8,
+     "velocidad": 1.9
+    },
+    "2026-06": {
+     "apc_fuera": 21.8,
+     "cr_una": 4.6,
+     "duro": 6.3,
+     "f3": 0.0,
+     "faja": 0.1,
+     "harnero": 1.2,
+     "hopper": 0.9,
+     "optimizador": 9.5,
+     "parada": 23.5,
+     "pebbles": 0.3,
+     "peso": 116.3,
+     "pila": 0.2,
+     "potencia": 9.6,
+     "sin_regla": 7.2,
+     "target": 9.5,
+     "velocidad": 13.5
+    },
+    "2026-07": {
+     "apc_fuera": 40.4,
+     "cr_una": 15.8,
+     "duro": 2.3,
+     "f3": 0.1,
+     "faja": 0.0,
+     "harnero": 0.0,
+     "hopper": 5.0,
+     "optimizador": 0.3,
+     "parada": 221.9,
+     "pebbles": 0.4,
+     "peso": 159.7,
+     "pila": 0.0,
+     "potencia": 3.5,
+     "sin_regla": 1.0,
+     "target": 3.4,
+     "velocidad": 33.6
+    },
+    "2026-08": {
+     "apc_fuera": 55.7,
+     "cr_una": 22.7,
+     "duro": 20.2,
+     "f3": 1.4,
+     "faja": 0.5,
+     "harnero": 0.3,
+     "hopper": 5.1,
+     "optimizador": 2.7,
+     "parada": 121.2,
+     "pebbles": 5.6,
+     "peso": 105.5,
+     "pila": 0.0,
+     "potencia": 3.0,
+     "sin_regla": 6.3,
+     "target": 22.1,
+     "velocidad": 12.0
+    },
+    "2026-09": {
+     "apc_fuera": 53.1,
+     "cr_una": 13.1,
+     "duro": 7.1,
+     "f3": 0.8,
+     "faja": 0.2,
+     "harnero": 0.0,
+     "hopper": 23.8,
+     "optimizador": 0.3,
+     "parada": 13.0,
+     "pebbles": 2.6,
+     "peso": 60.1,
+     "pila": 0.0,
+     "potencia": 4.2,
+     "sin_regla": 4.6,
+     "target": 44.9,
+     "velocidad": 2.3
+    },
+    "2026-10": {
+     "apc_fuera": 10.0,
+     "cr_una": 13.1,
+     "duro": 21.3,
+     "f3": 27.8,
+     "faja": 3.5,
+     "harnero": 2.3,
+     "hopper": 2.5,
+     "optimizador": 0.5,
+     "parada": 354.3,
+     "pebbles": 1.0,
+     "peso": 32.5,
+     "pila": 0.0,
+     "potencia": 0.0,
+     "sin_regla": 1.2,
+     "target": 2.3,
+     "velocidad": 1.3
+    }
+   },
+   "eventos_top": [
+    {
+     "linea": "SAG1",
+     "t": "2026-06-14T10:05:00.000",
+     "tipo": "caída TPH",
+     "causa": "duro",
+     "activas": "duro,target",
+     "tph_antes": 3442,
+     "tph_min": 0,
+     "t_perdidas_2h": 7075
+    },
+    {
+     "linea": "SAG1",
+     "t": "2026-10-02T04:00:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,velocidad,optimizador,duro,target",
+     "tph_antes": 3455,
+     "tph_min": 0,
+     "t_perdidas_2h": 7033
+    },
+    {
+     "linea": "SAG1",
+     "t": "2026-10-06T11:20:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,optimizador",
+     "tph_antes": 2864,
+     "tph_min": 0,
+     "t_perdidas_2h": 5546
+    },
+    {
+     "linea": "SAG1",
+     "t": "2026-09-16T13:05:00.000",
+     "tipo": "caída TPH",
+     "causa": "apc_fuera",
+     "activas": "apc_fuera,peso,target",
+     "tph_antes": 2914,
+     "tph_min": 0,
+     "t_perdidas_2h": 5544
+    },
+    {
+     "linea": "SAG1",
+     "t": "2026-10-13T09:05:00.000",
+     "tipo": "bajada target",
+     "causa": "cr_una",
+     "activas": "cr_una,f3,peso,duro",
+     "tph_antes": 2895,
+     "tph_min": 0,
+     "t_perdidas_2h": 5294
+    },
+    {
+     "linea": "SAG1",
+     "t": "2026-06-19T09:50:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,velocidad,duro,target",
+     "tph_antes": 2947,
+     "tph_min": 0,
+     "t_perdidas_2h": 5129
+    },
+    {
+     "linea": "SAG1",
+     "t": "2026-07-08T03:30:00.000",
+     "tipo": "caída TPH",
+     "causa": "apc_fuera",
+     "activas": "apc_fuera,peso,velocidad",
+     "tph_antes": 3081,
+     "tph_min": 0,
+     "t_perdidas_2h": 4869
+    },
+    {
+     "linea": "SAG1",
+     "t": "2026-08-04T02:10:00.000",
+     "tipo": "caída TPH",
+     "causa": "cr_una",
+     "activas": "cr_una,peso,velocidad",
+     "tph_antes": 3047,
+     "tph_min": 0,
+     "t_perdidas_2h": 4802
+    },
+    {
+     "linea": "SAG1",
+     "t": "2026-05-17T11:00:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,potencia,velocidad,duro",
+     "tph_antes": 3268,
+     "tph_min": 0,
+     "t_perdidas_2h": 4754
+    },
+    {
+     "linea": "SAG1",
+     "t": "2025-12-11T05:50:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,target",
+     "tph_antes": 3271,
+     "tph_min": 0,
+     "t_perdidas_2h": 4564
+    },
+    {
+     "linea": "SAG1",
+     "t": "2025-11-21T07:25:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,target",
+     "tph_antes": 3209,
+     "tph_min": 11,
+     "t_perdidas_2h": 4500
+    },
+    {
+     "linea": "SAG1",
+     "t": "2025-11-21T07:25:00.000",
+     "tipo": "bajada target",
+     "causa": "peso",
+     "activas": "peso,target",
+     "tph_antes": 3209,
+     "tph_min": 11,
+     "t_perdidas_2h": 4500
+    },
+    {
+     "linea": "SAG1",
+     "t": "2026-03-01T07:55:00.000",
+     "tipo": "caída TPH",
+     "causa": "apc_fuera",
+     "activas": "apc_fuera,duro",
+     "tph_antes": 2688,
+     "tph_min": 64,
+     "t_perdidas_2h": 4489
+    },
+    {
+     "linea": "SAG1",
+     "t": "2026-03-15T13:50:00.000",
+     "tipo": "caída TPH",
+     "causa": "apc_fuera",
+     "activas": "apc_fuera,peso,pebbles,potencia,velocidad,pila,target",
+     "tph_antes": 2936,
+     "tph_min": 2,
+     "t_perdidas_2h": 4327
+    },
+    {
+     "linea": "SAG1",
+     "t": "2026-03-16T06:40:00.000",
+     "tipo": "caída TPH",
+     "causa": "apc_fuera",
+     "activas": "apc_fuera,peso,potencia,pila",
+     "tph_antes": 2268,
+     "tph_min": 2,
+     "t_perdidas_2h": 4260
+    }
+   ]
+  },
+  "SAG2": {
+   "kt_brecha_total": 4026,
+   "kt_mes": 334.4,
+   "ref_p90_mes": {
+    "2025-10": 3335,
+    "2025-11": 3400,
+    "2025-12": 3382,
+    "2026-01": 3405,
+    "2026-02": 3435,
+    "2026-03": 3431,
+    "2026-04": 3483,
+    "2026-05": 3503,
+    "2026-06": 3509,
+    "2026-07": 3518,
+    "2026-08": 3498,
+    "2026-09": 3480,
+    "2026-10": 3421
+   },
+   "reglas": {
+    "parada": {
+     "pct_tiempo_activa": 6.5,
+     "pct_tiempo_causa": 6.5,
+     "kt_perdidas": 1980.6,
+     "pct_perdida": 49.2,
+     "eventos": 43,
+     "kt_eventos_2h": 10.4
+    },
+    "apc_fuera": {
+     "pct_tiempo_activa": 12.3,
+     "pct_tiempo_causa": 12.3,
+     "kt_perdidas": 411.7,
+     "pct_perdida": 10.2,
+     "eventos": 362,
+     "kt_eventos_2h": 156.0
+    },
+    "cr_una": {
+     "pct_tiempo_activa": 3.6,
+     "pct_tiempo_causa": 2.9,
+     "kt_perdidas": 66.1,
+     "pct_perdida": 1.6,
+     "eventos": 221,
+     "kt_eventos_2h": 77.7
+    },
+    "hopper": {
+     "pct_tiempo_activa": 8.1,
+     "pct_tiempo_causa": 6.2,
+     "kt_perdidas": 232.1,
+     "pct_perdida": 5.8,
+     "eventos": 327,
+     "kt_eventos_2h": 122.0
+    },
+    "faja": {
+     "pct_tiempo_activa": 0.4,
+     "pct_tiempo_causa": 0.2,
+     "kt_perdidas": 3.8,
+     "pct_perdida": 0.1,
+     "eventos": 8,
+     "kt_eventos_2h": 1.3
+    },
+    "f3": {
+     "pct_tiempo_activa": 2.0,
+     "pct_tiempo_causa": 1.6,
+     "kt_perdidas": 23.6,
+     "pct_perdida": 0.6,
+     "eventos": 25,
+     "kt_eventos_2h": 7.6
+    },
+    "retorno": {
+     "pct_tiempo_activa": 0.0,
+     "pct_tiempo_causa": 0.0,
+     "kt_perdidas": 0.2,
+     "pct_perdida": 0.0,
+     "eventos": 0,
+     "kt_eventos_2h": 0.0
+    },
+    "harnero": {
+     "pct_tiempo_activa": 2.2,
+     "pct_tiempo_causa": 0.8,
+     "kt_perdidas": 13.8,
+     "pct_perdida": 0.3,
+     "eventos": 28,
+     "kt_eventos_2h": 6.4
+    },
+    "peso": {
+     "pct_tiempo_activa": 51.3,
+     "pct_tiempo_causa": 38.6,
+     "kt_perdidas": 826.3,
+     "pct_perdida": 20.5,
+     "eventos": 1022,
+     "kt_eventos_2h": 435.1
+    },
+    "pebbles": {
+     "pct_tiempo_activa": 12.5,
+     "pct_tiempo_causa": 2.0,
+     "kt_perdidas": 53.3,
+     "pct_perdida": 1.3,
+     "eventos": 5,
+     "kt_eventos_2h": 2.8
+    },
+    "potencia": {
+     "pct_tiempo_activa": 6.7,
+     "pct_tiempo_causa": 1.0,
+     "kt_perdidas": 22.7,
+     "pct_perdida": 0.6,
+     "eventos": 5,
+     "kt_eventos_2h": 1.8
+    },
+    "velocidad": {
+     "pct_tiempo_activa": 9.1,
+     "pct_tiempo_causa": 1.1,
+     "kt_perdidas": 32.4,
+     "pct_perdida": 0.8,
+     "eventos": 1,
+     "kt_eventos_2h": 0.2
+    },
+    "pila": {
+     "pct_tiempo_activa": 0.9,
+     "pct_tiempo_causa": 0.0,
+     "kt_perdidas": 1.9,
+     "pct_perdida": 0.0,
+     "eventos": 0,
+     "kt_eventos_2h": 0.0
+    },
+    "optimizador": {
+     "pct_tiempo_activa": 8.8,
+     "pct_tiempo_causa": 4.7,
+     "kt_perdidas": 69.9,
+     "pct_perdida": 1.7,
+     "eventos": 23,
+     "kt_eventos_2h": 18.4
+    },
+    "duro": {
+     "pct_tiempo_activa": 26.0,
+     "pct_tiempo_causa": 4.7,
+     "kt_perdidas": 71.4,
+     "pct_perdida": 1.8,
+     "eventos": 18,
+     "kt_eventos_2h": 6.9
+    },
+    "target": {
+     "pct_tiempo_activa": 43.9,
+     "pct_tiempo_causa": 14.1,
+     "kt_perdidas": 142.7,
+     "pct_perdida": 3.5,
+     "eventos": 31,
+     "kt_eventos_2h": 12.8
+    },
+    "sin_regla": {
+     "pct_tiempo_activa": null,
+     "pct_tiempo_causa": 3.2,
+     "kt_perdidas": 73.6,
+     "pct_perdida": 1.8,
+     "eventos": 18,
+     "kt_eventos_2h": 7.7
+    }
+   },
+   "kt_por_mes": {
+    "2025-10": {
+     "apc_fuera": 9.2,
+     "cr_una": 0.0,
+     "duro": 0.0,
+     "f3": 0.0,
+     "faja": 0.0,
+     "harnero": 0.0,
+     "hopper": 8.8,
+     "optimizador": 0.0,
+     "parada": 1.9,
+     "pebbles": 2.0,
+     "peso": 44.5,
+     "pila": 0.0,
+     "potencia": 0.5,
+     "retorno": 0.0,
+     "sin_regla": 1.9,
+     "target": 0.2,
+     "velocidad": 1.2
+    },
+    "2025-11": {
+     "apc_fuera": 42.0,
+     "cr_una": 0.0,
+     "duro": 0.0,
+     "f3": 0.0,
+     "faja": 0.0,
+     "harnero": 0.0,
+     "hopper": 16.3,
+     "optimizador": 0.0,
+     "parada": 98.9,
+     "pebbles": 1.9,
+     "peso": 66.9,
+     "pila": 0.0,
+     "potencia": 6.5,
+     "retorno": 0.0,
+     "sin_regla": 15.5,
+     "target": 8.4,
+     "velocidad": 2.0
+    },
+    "2025-12": {
+     "apc_fuera": 28.0,
+     "cr_una": 0.0,
+     "duro": 0.0,
+     "f3": 0.0,
+     "faja": 0.0,
+     "harnero": 0.0,
+     "hopper": 47.2,
+     "optimizador": 3.6,
+     "parada": 265.5,
+     "pebbles": 7.1,
+     "peso": 173.1,
+     "pila": 0.0,
+     "potencia": 1.7,
+     "retorno": 0.0,
+     "sin_regla": 5.7,
+     "target": 13.8,
+     "velocidad": 12.3
+    },
+    "2026-01": {
+     "apc_fuera": 18.0,
+     "cr_una": 0.0,
+     "duro": 2.4,
+     "f3": 0.0,
+     "faja": 0.0,
+     "harnero": 0.1,
+     "hopper": 64.0,
+     "optimizador": 7.3,
+     "parada": 156.4,
+     "pebbles": 3.9,
+     "peso": 50.2,
+     "pila": 0.0,
+     "potencia": 0.4,
+     "retorno": 0.0,
+     "sin_regla": 3.0,
+     "target": 6.1,
+     "velocidad": 0.1
+    },
+    "2026-02": {
+     "apc_fuera": 84.6,
+     "cr_una": 0.0,
+     "duro": 0.2,
+     "f3": 0.0,
+     "faja": 0.0,
+     "harnero": 0.1,
+     "hopper": 5.8,
+     "optimizador": 0.4,
+     "parada": 33.8,
+     "pebbles": 0.1,
+     "peso": 21.0,
+     "pila": 0.0,
+     "potencia": 0.4,
+     "retorno": 0.0,
+     "sin_regla": 8.2,
+     "target": 10.1,
+     "velocidad": 0.0
+    },
+    "2026-03": {
+     "apc_fuera": 35.8,
+     "cr_una": 0.0,
+     "duro": 2.3,
+     "f3": 0.0,
+     "faja": 0.0,
+     "harnero": 1.3,
+     "hopper": 26.7,
+     "optimizador": 2.2,
+     "parada": 269.3,
+     "pebbles": 2.7,
+     "peso": 58.8,
+     "pila": 1.9,
+     "potencia": 5.2,
+     "retorno": 0.0,
+     "sin_regla": 9.0,
+     "target": 7.2,
+     "velocidad": 1.0
+    },
+    "2026-04": {
+     "apc_fuera": 35.6,
+     "cr_una": 0.9,
+     "duro": 3.2,
+     "f3": 0.0,
+     "faja": 0.0,
+     "harnero": 1.0,
+     "hopper": 24.1,
+     "optimizador": 25.0,
+     "parada": 146.0,
+     "pebbles": 10.2,
+     "peso": 84.8,
+     "pila": 0.0,
+     "potencia": 0.0,
+     "retorno": 0.0,
+     "sin_regla": 5.0,
+     "target": 2.9,
+     "velocidad": 0.4
+    },
+    "2026-05": {
+     "apc_fuera": 8.9,
+     "cr_una": 2.8,
+     "duro": 1.8,
+     "f3": 0.2,
+     "faja": 0.2,
+     "harnero": 2.1,
+     "hopper": 0.5,
+     "optimizador": 15.9,
+     "parada": 33.0,
+     "pebbles": 0.6,
+     "peso": 50.5,
+     "pila": 0.0,
+     "potencia": 2.5,
+     "retorno": 0.0,
+     "sin_regla": 4.4,
+     "target": 11.2,
+     "velocidad": 5.5
+    },
+    "2026-06": {
+     "apc_fuera": 10.5,
+     "cr_una": 3.4,
+     "duro": 3.2,
+     "f3": 0.0,
+     "faja": 0.0,
+     "harnero": 1.6,
+     "hopper": 1.1,
+     "optimizador": 11.0,
+     "parada": 90.3,
+     "pebbles": 0.8,
+     "peso": 51.9,
+     "pila": 0.0,
+     "potencia": 3.7,
+     "retorno": 0.0,
+     "sin_regla": 4.3,
+     "target": 5.7,
+     "velocidad": 2.4
+    },
+    "2026-07": {
+     "apc_fuera": 31.7,
+     "cr_una": 8.9,
+     "duro": 6.5,
+     "f3": 0.2,
+     "faja": 0.0,
+     "harnero": 3.2,
+     "hopper": 4.6,
+     "optimizador": 0.4,
+     "parada": 359.4,
+     "pebbles": 2.8,
+     "peso": 55.0,
+     "pila": 0.0,
+     "potencia": 0.7,
+     "retorno": 0.0,
+     "sin_regla": 1.3,
+     "target": 5.6,
+     "velocidad": 7.6
+    },
+    "2026-08": {
+     "apc_fuera": 44.4,
+     "cr_una": 22.6,
+     "duro": 17.6,
+     "f3": 0.6,
+     "faja": 0.6,
+     "harnero": 2.8,
+     "hopper": 3.8,
+     "optimizador": 2.7,
+     "parada": 92.7,
+     "pebbles": 12.0,
+     "peso": 96.3,
+     "pila": 0.0,
+     "potencia": 0.2,
+     "retorno": 0.0,
+     "sin_regla": 5.0,
+     "target": 20.1,
+     "velocidad": 0.0
+    },
+    "2026-09": {
+     "apc_fuera": 52.7,
+     "cr_una": 16.7,
+     "duro": 9.1,
+     "f3": 0.9,
+     "faja": 0.2,
+     "harnero": 0.6,
+     "hopper": 25.6,
+     "optimizador": 1.1,
+     "parada": 41.5,
+     "pebbles": 6.2,
+     "peso": 52.7,
+     "pila": 0.0,
+     "potencia": 0.6,
+     "retorno": 0.0,
+     "sin_regla": 9.3,
+     "target": 47.1,
+     "velocidad": 0.0
+    },
+    "2026-10": {
+     "apc_fuera": 10.5,
+     "cr_una": 10.9,
+     "duro": 25.2,
+     "f3": 21.7,
+     "faja": 2.6,
+     "harnero": 1.1,
+     "hopper": 3.5,
+     "optimizador": 0.2,
+     "parada": 392.0,
+     "pebbles": 2.9,
+     "peso": 20.7,
+     "pila": 0.0,
+     "potencia": 0.2,
+     "retorno": 0.1,
+     "sin_regla": 1.0,
+     "target": 4.3,
+     "velocidad": 0.0
+    }
+   },
+   "eventos_top": [
+    {
+     "linea": "SAG2",
+     "t": "2026-07-01T09:40:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,duro,target",
+     "tph_antes": 3474,
+     "tph_min": -4,
+     "t_perdidas_2h": 6992
+    },
+    {
+     "linea": "SAG2",
+     "t": "2026-04-01T08:00:00.000",
+     "tipo": "caída TPH",
+     "causa": "apc_fuera",
+     "activas": "apc_fuera,peso,velocidad,target",
+     "tph_antes": 3376,
+     "tph_min": 0,
+     "t_perdidas_2h": 6833
+    },
+    {
+     "linea": "SAG2",
+     "t": "2026-04-01T07:55:00.000",
+     "tipo": "bajada target",
+     "causa": "peso",
+     "activas": "peso,velocidad,target",
+     "tph_antes": 3407,
+     "tph_min": 0,
+     "t_perdidas_2h": 6639
+    },
+    {
+     "linea": "SAG2",
+     "t": "2025-12-11T04:05:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,optimizador",
+     "tph_antes": 3166,
+     "tph_min": -2,
+     "t_perdidas_2h": 6443
+    },
+    {
+     "linea": "SAG2",
+     "t": "2026-07-08T06:35:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,velocidad,target",
+     "tph_antes": 3460,
+     "tph_min": -2,
+     "t_perdidas_2h": 5973
+    },
+    {
+     "linea": "SAG2",
+     "t": "2025-11-04T07:50:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,velocidad",
+     "tph_antes": 3346,
+     "tph_min": -9,
+     "t_perdidas_2h": 5813
+    },
+    {
+     "linea": "SAG2",
+     "t": "2026-09-05T11:35:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,target",
+     "tph_antes": 3305,
+     "tph_min": -6,
+     "t_perdidas_2h": 5520
+    },
+    {
+     "linea": "SAG2",
+     "t": "2026-04-30T07:05:00.000",
+     "tipo": "caída TPH",
+     "causa": "apc_fuera",
+     "activas": "apc_fuera,peso",
+     "tph_antes": 3363,
+     "tph_min": 0,
+     "t_perdidas_2h": 5496
+    },
+    {
+     "linea": "SAG2",
+     "t": "2026-06-19T08:40:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,potencia,velocidad,duro",
+     "tph_antes": 3084,
+     "tph_min": -8,
+     "t_perdidas_2h": 5010
+    },
+    {
+     "linea": "SAG2",
+     "t": "2026-04-03T14:05:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,optimizador",
+     "tph_antes": 3121,
+     "tph_min": 0,
+     "t_perdidas_2h": 4953
+    },
+    {
+     "linea": "SAG2",
+     "t": "2026-08-21T09:30:00.000",
+     "tipo": "caída TPH",
+     "causa": "peso",
+     "activas": "peso,pebbles,optimizador,duro",
+     "tph_antes": 3256,
+     "tph_min": 0,
+     "t_perdidas_2h": 4589
+    },
+    {
+     "linea": "SAG2",
+     "t": "2026-09-04T08:40:00.000",
+     "tipo": "caída TPH",
+     "causa": "hopper",
+     "activas": "hopper,peso,pebbles,potencia,optimizador,duro",
+     "tph_antes": 2612,
+     "tph_min": 0,
+     "t_perdidas_2h": 4576
+    },
+    {
+     "linea": "SAG2",
+     "t": "2025-11-13T01:35:00.000",
+     "tipo": "caída TPH",
+     "causa": "apc_fuera",
+     "activas": "apc_fuera,hopper,peso,potencia,velocidad",
+     "tph_antes": 3338,
+     "tph_min": -4,
+     "t_perdidas_2h": 3760
+    },
+    {
+     "linea": "SAG2",
+     "t": "2025-11-13T01:40:00.000",
+     "tipo": "bajada target",
+     "causa": "apc_fuera",
+     "activas": "apc_fuera,hopper,peso,potencia,velocidad",
+     "tph_antes": 3209,
+     "tph_min": -5,
+     "t_perdidas_2h": 3704
+    },
+    {
+     "linea": "SAG2",
+     "t": "2026-06-16T13:05:00.000",
+     "tipo": "caída TPH",
+     "causa": "optimizador",
+     "activas": "optimizador",
+     "tph_antes": 2420,
+     "tph_min": -12,
+     "t_perdidas_2h": 3515
+    }
+   ]
+  }
+ },
+ "umbrales": {
+  "retorno_SAG1": {
+   "(0, 900]": [
+    6617,
+    89520
+   ]
+  },
+  "retorno_SAG2": {
+   "(0, 900]": [
+    6617,
+    89500
+   ]
+  },
+  "faja_retorno_CV014": {
+   "(0, 900]": [
+    6660,
+    51364
+   ],
+   "(900, 1000]": [
+    6552,
+    17510
+   ],
+   "(1000, 1100]": [
+    6550,
+    5621
+   ],
+   "(1100, 1200]": [
+    6569,
+    9216
+   ],
+   "(1200, 1250]": [
+    6557,
+    3305
+   ],
+   "(1250, 1300]": [
+    6602,
+    1458
+   ],
+   "(1300, 1350]": [
+    6513,
+    553
+   ]
+  },
+  "chancadoras_cargadas": {
+   "0": {
+    "tph_p50": 6596,
+    "hopper_p50": 53.1,
+    "pct_tiempo": 10.5
+   },
+   "1": {
+    "tph_p50": 6614,
+    "hopper_p50": 59.3,
+    "pct_tiempo": 86.3
+   },
+   "2": {
+    "tph_p50": 6731,
+    "hopper_p50": 58.0,
+    "pct_tiempo": 3.2
+   }
+  }
+ },
+ "lift": {
+  "SAG1": {
+   "apc_fuera": {
+    "p_caida_30min": 15.78,
+    "lift": 1.2,
+    "n": 13002
+   },
+   "cr_una": {
+    "p_caida_30min": 19.51,
+    "lift": 1.49,
+    "n": 3737
+   },
+   "hopper": {
+    "p_caida_30min": 19.81,
+    "lift": 1.51,
+    "n": 8462
+   },
+   "faja": {
+    "p_caida_30min": 18.38,
+    "lift": 1.4,
+    "n": 370
+   },
+   "f3": {
+    "p_caida_30min": 13.81,
+    "lift": 1.05,
+    "n": 2086
+   },
+   "harnero": {
+    "p_caida_30min": 15.29,
+    "lift": 1.17,
+    "n": 1445
+   },
+   "peso": {
+    "p_caida_30min": 17.18,
+    "lift": 1.31,
+    "n": 53919
+   },
+   "pebbles": {
+    "p_caida_30min": 18.82,
+    "lift": 1.44,
+    "n": 7848
+   },
+   "potencia": {
+    "p_caida_30min": 21.9,
+    "lift": 1.67,
+    "n": 10055
+   },
+   "velocidad": {
+    "p_caida_30min": 18.54,
+    "lift": 1.41,
+    "n": 21423
+   },
+   "pila": {
+    "p_caida_30min": 37.37,
+    "lift": 2.85,
+    "n": 297
+   },
+   "optimizador": {
+    "p_caida_30min": 9.26,
+    "lift": 0.71,
+    "n": 8160
+   },
+   "duro": {
+    "p_caida_30min": 15.82,
+    "lift": 1.21,
+    "n": 26814
+   },
+   "target": {
+    "p_caida_30min": 9.13,
+    "lift": 0.7,
+    "n": 35701
+   },
+   "_base_pct": 13.11
+  },
+  "SAG2": {
+   "apc_fuera": {
+    "p_caida_30min": 11.39,
+    "lift": 1.28,
+    "n": 12951
+   },
+   "cr_una": {
+    "p_caida_30min": 16.81,
+    "lift": 1.89,
+    "n": 3759
+   },
+   "hopper": {
+    "p_caida_30min": 19.22,
+    "lift": 2.16,
+    "n": 8464
+   },
+   "faja": {
+    "p_caida_30min": 14.32,
+    "lift": 1.61,
+    "n": 370
+   },
+   "f3": {
+    "p_caida_30min": 9.08,
+    "lift": 1.02,
+    "n": 2082
+   },
+   "harnero": {
+    "p_caida_30min": 11.55,
+    "lift": 1.3,
+    "n": 1368
+   },
+   "peso": {
+    "p_caida_30min": 11.54,
+    "lift": 1.29,
+    "n": 53416
+   },
+   "pebbles": {
+    "p_caida_30min": 14.33,
+    "lift": 1.61,
+    "n": 13187
+   },
+   "potencia": {
+    "p_caida_30min": 16.7,
+    "lift": 1.87,
+    "n": 6870
+   },
+   "velocidad": {
+    "p_caida_30min": 18.6,
+    "lift": 2.09,
+    "n": 9625
+   },
+   "pila": {
+    "p_caida_30min": 38.52,
+    "lift": 4.32,
+    "n": 270
+   },
+   "optimizador": {
+    "p_caida_30min": 6.75,
+    "lift": 0.76,
+    "n": 9306
+   },
+   "duro": {
+    "p_caida_30min": 10.96,
+    "lift": 1.23,
+    "n": 25989
+   },
+   "target": {
+    "p_caida_30min": 5.57,
+    "lift": 0.62,
+    "n": 46239
+   },
+   "_base_pct": 8.91
+  }
+ },
+ "arbol": {
+  "SAG1": {
+   "n": 75905,
+   "reglas": "|--- hol_peso <= 0.1\n|   |--- hol_peb <= 224.8\n|   |   |--- f3 <= 951.6\n|   |   |   |--- hol_peso <= -129.8\n|   |   |   |   |--- class: True\n|   |   |   |--- hol_peso >  -129.8\n|   |   |   |   |--- class: True\n|   |   |--- f3 >  951.6\n|   |   |   |--- hopper <= 64.6\n|   |   |   |   |--- class: True\n|   |   |   |--- hopper >  64.6\n|   |   |   |   |--- class: True\n|   |--- hol_peb >  224.8\n|   |   |--- rpm_margen <= 0.2\n|   |   |   |--- f3 <= 677.7\n|   |   |   |   |--- class: True\n|   |   |   |--- f3 >  677.7\n|   |   |   |   |--- class: True\n|   |   |--- rpm_margen >  0.2\n|   |   |   |--- hopper <= 41.3\n|   |   |   |   |--- class: False\n|   |   |   |--- hopper >  41.3\n|   |   |   |   |--- class: False\n|--- hol_peso >  0.1\n|   |--- rpm_margen <= 0.1\n|   |   |--- chancadoras_cargadas <= 0.5\n|   |   |   |--- axb <= 43.1\n|   |   |   |   |--- class: True\n|   |   |   |--- axb >  43.1\n|   |   |   |   |--- class: True\n|   |   |--- chancadoras_cargadas >  0.5\n|   |   |   |--- hopper <= 48.3\n|   |   |   |   |--- class: False\n|   |   |   |--- hopper >  48.3\n|   |   |   |   |--- class: True\n|   |--- rpm_margen >  0.1\n|   |   |--- hol_peb <= 233.1\n|   |   |   |--- hol_peso <= 130.6\n|   |   |   |   |--- class: True\n|   |   |   |--- hol_peso >  130.6\n|   |   |   |   |--- class: False\n|   |   |--- hol_peb >  233.1\n|   |   |   |--- chancadoras_cargadas <= 0.5\n|   |   |   |   |--- class: False\n|   |   |   |--- chancadoras_cargadas >  0.5\n|   |   |   |   |--- class: False\n",
+   "importancia": {
+    "hopper": 0.026,
+    "hol_peso": 0.405,
+    "hol_peb": 0.21,
+    "rpm_margen": 0.261,
+    "chancadoras_cargadas": 0.077,
+    "f3": 0.02
+   }
+  },
+  "SAG2": {
+   "n": 74611,
+   "reglas": "|--- hol_peb <= 251.5\n|   |--- hopper <= 70.7\n|   |   |--- hol_peso <= 61.3\n|   |   |   |--- rpm_margen <= 0.2\n|   |   |   |   |--- class: True\n|   |   |   |--- rpm_margen >  0.2\n|   |   |   |   |--- class: True\n|   |   |--- hol_peso >  61.3\n|   |   |   |--- rpm_margen <= 0.1\n|   |   |   |   |--- class: True\n|   |   |   |--- rpm_margen >  0.1\n|   |   |   |   |--- class: False\n|   |--- hopper >  70.7\n|   |   |--- hol_peso <= 232.6\n|   |   |   |--- hopper <= 81.0\n|   |   |   |   |--- class: True\n|   |   |   |--- hopper >  81.0\n|   |   |   |   |--- class: True\n|   |   |--- hol_peso >  232.6\n|   |   |   |--- hopper <= 77.1\n|   |   |   |   |--- class: False\n|   |   |   |--- hopper >  77.1\n|   |   |   |   |--- class: True\n|--- hol_peb >  251.5\n|   |--- rpm_margen <= 0.1\n|   |   |--- axb <= 51.4\n|   |   |   |--- rpm_margen <= 0.0\n|   |   |   |   |--- class: True\n|   |   |   |--- rpm_margen >  0.0\n|   |   |   |   |--- class: True\n|   |   |--- axb >  51.4\n|   |   |   |--- class: False\n|   |--- rpm_margen >  0.1\n|   |   |--- hopper <= 73.1\n|   |   |   |--- rpm_margen <= 1.3\n|   |   |   |   |--- class: False\n|   |   |   |--- rpm_margen >  1.3\n|   |   |   |   |--- class: False\n|   |   |--- hopper >  73.1\n|   |   |   |--- hopper <= 79.5\n|   |   |   |   |--- class: False\n|   |   |   |--- hopper >  79.5\n|   |   |   |   |--- class: True\n",
+   "importancia": {
+    "hopper": 0.259,
+    "hol_peso": 0.079,
+    "hol_peb": 0.42,
+    "rpm_margen": 0.23,
+    "axb": 0.012
+   }
+  }
+ },
+ "generado": "2026-11-05 08:56",
+ "eventos_resumen": [
+  {
+   "linea": "SAG1",
+   "tipo": "bajada target",
+   "causa": "apc_fuera",
+   "size": 65,
+   "sum": 23648
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "bajada target",
+   "causa": "cr_una",
+   "size": 67,
+   "sum": 31059
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "bajada target",
+   "causa": "duro",
+   "size": 9,
+   "sum": 1821
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "bajada target",
+   "causa": "f3",
+   "size": 11,
+   "sum": 2052
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "bajada target",
+   "causa": "harnero",
+   "size": 4,
+   "sum": 1315
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "bajada target",
+   "causa": "hopper",
+   "size": 57,
+   "sum": 18752
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "bajada target",
+   "causa": "optimizador",
+   "size": 4,
+   "sum": 4975
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "bajada target",
+   "causa": "pebbles",
+   "size": 1,
+   "sum": 534
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "bajada target",
+   "causa": "peso",
+   "size": 291,
+   "sum": 104281
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "bajada target",
+   "causa": "potencia",
+   "size": 1,
+   "sum": 116
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "bajada target",
+   "causa": "target",
+   "size": 38,
+   "sum": 8676
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "bajada target",
+   "causa": "velocidad",
+   "size": 4,
+   "sum": 1377
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "apc_fuera",
+   "size": 426,
+   "sum": 198341
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "cr_una",
+   "size": 184,
+   "sum": 79534
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "duro",
+   "size": 8,
+   "sum": 8060
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "f3",
+   "size": 34,
+   "sum": 17349
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "faja",
+   "size": 12,
+   "sum": 2925
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "harnero",
+   "size": 25,
+   "sum": 12844
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "hopper",
+   "size": 281,
+   "sum": 97521
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "optimizador",
+   "size": 12,
+   "sum": 7669
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "parada",
+   "size": 35,
+   "sum": 5193
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "pebbles",
+   "size": 6,
+   "sum": 905
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "peso",
+   "size": 1283,
+   "sum": 498399
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "potencia",
+   "size": 8,
+   "sum": 2842
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "sin_regla",
+   "size": 53,
+   "sum": 14833
+  },
+  {
+   "linea": "SAG1",
+   "tipo": "caída TPH",
+   "causa": "velocidad",
+   "size": 3,
+   "sum": 1121
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "bajada target",
+   "causa": "apc_fuera",
+   "size": 48,
+   "sum": 18880
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "bajada target",
+   "causa": "cr_una",
+   "size": 65,
+   "sum": 22875
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "bajada target",
+   "causa": "duro",
+   "size": 13,
+   "sum": 4024
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "bajada target",
+   "causa": "f3",
+   "size": 8,
+   "sum": 1513
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "bajada target",
+   "causa": "harnero",
+   "size": 3,
+   "sum": 280
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "bajada target",
+   "causa": "hopper",
+   "size": 62,
+   "sum": 19687
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "bajada target",
+   "causa": "optimizador",
+   "size": 3,
+   "sum": 3161
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "bajada target",
+   "causa": "parada",
+   "size": 1,
+   "sum": 0
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "bajada target",
+   "causa": "pebbles",
+   "size": 3,
+   "sum": 1516
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "bajada target",
+   "causa": "peso",
+   "size": 228,
+   "sum": 81787
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "bajada target",
+   "causa": "target",
+   "size": 31,
+   "sum": 12832
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "apc_fuera",
+   "size": 314,
+   "sum": 137136
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "cr_una",
+   "size": 156,
+   "sum": 54828
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "duro",
+   "size": 5,
+   "sum": 2920
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "f3",
+   "size": 17,
+   "sum": 6040
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "faja",
+   "size": 8,
+   "sum": 1312
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "harnero",
+   "size": 25,
+   "sum": 6123
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "hopper",
+   "size": 265,
+   "sum": 102315
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "optimizador",
+   "size": 20,
+   "sum": 15272
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "parada",
+   "size": 42,
+   "sum": 10401
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "pebbles",
+   "size": 2,
+   "sum": 1258
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "peso",
+   "size": 794,
+   "sum": 353295
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "potencia",
+   "size": 5,
+   "sum": 1782
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "sin_regla",
+   "size": 18,
+   "sum": 7682
+  },
+  {
+   "linea": "SAG2",
+   "tipo": "caída TPH",
+   "causa": "velocidad",
+   "size": 1,
+   "sum": 187
+  }
+ ]
+}

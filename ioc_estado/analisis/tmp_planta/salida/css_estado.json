@@ -1,0 +1,52 @@
+[
+ {
+  "cr": "CR001",
+  "css": 15.0,
+  "plomada": "2026-10-22 09:06:00-05:00",
+  "fuente": "equipo",
+  "edad_h": 13.6,
+  "banda_mm": 1.0,
+  "estado": "envejecida",
+  "avisos": [
+   "seteo a las 22-Oct 08:56 sin plomada: CSS tomado del setpoint del hidroset (15.0 mm, SP del hidroset (automático)); confirmar con plomada",
+   "1 maniobra(s) de taza después de la plomada (+6 pulsos ≈ +2.5 mm en el contador), sin plomada que la confirme",
+   "chancadora sin carga en la última hora",
+   "1 seteo(s) después de la plomada: 20:26 (sin SP, firma: sin carga). La magnitud no es medible con las señales actuales: ingresar la plomada"
+  ],
+  "ultimo_cambio_forros": "2026-09-04 12:38:00-05:00",
+  "hora_plomada": "SP del hidroset (automático)",
+  "plomada_registro": "2026-10-22 08:56:00-05:00",
+  "seteo_sin_plomada": "2026-10-22 20:26",
+  "seteos_sin_plomada": [
+   {
+    "t": "2026-10-22 20:26",
+    "firma": "sin carga",
+    "dPf": null,
+    "d_feeder": null,
+    "d_P80": null,
+    "sp": null
+   }
+  ],
+  "sp_hidroset": 15.0,
+  "sp_hidroset_desde": "2026-10-20 20:02",
+  "modo": "equipo"
+ },
+ {
+  "cr": "CR002",
+  "css": 15.0,
+  "plomada": "2026-10-22 20:49:00-05:00",
+  "fuente": "equipo",
+  "edad_h": 1.9,
+  "banda_mm": 1.0,
+  "estado": "vigente",
+  "avisos": [
+   "seteo a las 22-Oct 20:39 sin plomada: CSS tomado del setpoint del hidroset (15.0 mm, SP del hidroset (sp vigente)); confirmar con plomada"
+  ],
+  "ultimo_cambio_forros": "2026-10-08 11:56:00-05:00",
+  "hora_plomada": "SP del hidroset (sp vigente)",
+  "plomada_registro": "2026-10-22 20:39:00-05:00",
+  "sp_hidroset": 15.0,
+  "sp_hidroset_desde": "2026-10-22 09:06",
+  "modo": "equipo"
+ }
+]

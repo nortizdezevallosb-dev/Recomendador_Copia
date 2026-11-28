@@ -1,0 +1,469 @@
+{
+ "evento": "2026-10-24 parada CR002 (chute atorado de la faja de alimentación)",
+ "resumen": {
+  "cr": "CR002",
+  "ini": "2026-10-24 15:07",
+  "min_parada": 21,
+  "otra_cargada_pct": 24.0,
+  "hopper_max": 90.8,
+  "hopper_ini": 81.2,
+  "bypass_min": 28,
+  "peso_sube_SAG1": 162.0,
+  "perdida_t_SAG1": 802.0,
+  "tph_min_SAG1": 0.0,
+  "peso_sube_SAG2": 130.0,
+  "perdida_t_SAG2": 596.0,
+  "tph_min_SAG2": 1605.0,
+  "peb_reducido_SAG1": {
+   "a": 400.0,
+   "min_desde_inicio": 8,
+   "vuelve_min_desde_fin_parada": 55
+  },
+  "peb_reducido_SAG2": {
+   "a": 400.0,
+   "min_desde_inicio": 8,
+   "vuelve_min_desde_fin_parada": 23
+  },
+  "sin_max_min_SAG1": 40,
+  "apc_fuera_recup_SAG1": 3,
+  "sin_max_min_SAG2": 44,
+  "apc_fuera_recup_SAG2": 1
+ },
+ "acciones_sala": [
+  {
+   "hora": "15:05",
+   "min": -2,
+   "linea": "SAG2",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": -1.0,
+   "a": 0.0
+  },
+  {
+   "hora": "15:05",
+   "min": -2,
+   "linea": "SAG1",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": -1.0,
+   "a": 0.0
+  },
+  {
+   "hora": "15:15",
+   "min": 8,
+   "linea": "SAG1",
+   "accion": "límite de pebbles",
+   "de": 750.0,
+   "a": 400.0
+  },
+  {
+   "hora": "15:15",
+   "min": 8,
+   "linea": "SAG2",
+   "accion": "límite de pebbles",
+   "de": 750.0,
+   "a": 400.0
+  },
+  {
+   "hora": "15:18",
+   "min": 11,
+   "linea": "SAG1",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": 0.0,
+   "a": -1.0
+  },
+  {
+   "hora": "15:18",
+   "min": 11,
+   "linea": "SAG2",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": 0.0,
+   "a": -1.0
+  },
+  {
+   "hora": "15:23",
+   "min": 16,
+   "linea": "SAG1",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": -1.0,
+   "a": 0.0
+  },
+  {
+   "hora": "15:24",
+   "min": 17,
+   "linea": "SAG2",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": -1.0,
+   "a": 0.0
+  },
+  {
+   "hora": "15:33",
+   "min": 26,
+   "linea": "SAG1",
+   "accion": "modo del APC",
+   "de": 1.0,
+   "a": 11.0
+  },
+  {
+   "hora": "15:34",
+   "min": 27,
+   "linea": "SAG1",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": 0.0,
+   "a": -1.0
+  },
+  {
+   "hora": "15:39",
+   "min": 32,
+   "linea": "SAG1",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": -1.0,
+   "a": 0.0
+  },
+  {
+   "hora": "15:47",
+   "min": 40,
+   "linea": "SAG1",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": 0.0,
+   "a": -1.0
+  },
+  {
+   "hora": "15:47",
+   "min": 40,
+   "linea": "SAG2",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": 0.0,
+   "a": -1.0
+  },
+  {
+   "hora": "15:49",
+   "min": 42,
+   "linea": "SAG2",
+   "accion": "modo del APC",
+   "de": 1.0,
+   "a": 11.0
+  },
+  {
+   "hora": "15:50",
+   "min": 43,
+   "linea": "SAG2",
+   "accion": "límite de pebbles",
+   "de": 400.0,
+   "a": 700.0
+  },
+  {
+   "hora": "15:51",
+   "min": 44,
+   "linea": "SAG2",
+   "accion": "modo del APC",
+   "de": 11.0,
+   "a": 1.0
+  },
+  {
+   "hora": "16:02",
+   "min": 55,
+   "linea": "SAG1",
+   "accion": "modo del APC",
+   "de": 11.0,
+   "a": 1.0
+  },
+  {
+   "hora": "16:14",
+   "min": 67,
+   "linea": "SAG1",
+   "accion": "modo del APC",
+   "de": 1.0,
+   "a": 11.0
+  },
+  {
+   "hora": "16:22",
+   "min": 75,
+   "linea": "SAG1",
+   "accion": "límite de pebbles",
+   "de": 400.0,
+   "a": 750.0
+  },
+  {
+   "hora": "16:22",
+   "min": 75,
+   "linea": "SAG1",
+   "accion": "modo del APC",
+   "de": 11.0,
+   "a": 1.0
+  },
+  {
+   "hora": "16:33",
+   "min": 86,
+   "linea": "SAG1",
+   "accion": "modo del APC",
+   "de": 1.0,
+   "a": 11.0
+  },
+  {
+   "hora": "16:36",
+   "min": 89,
+   "linea": "SAG1",
+   "accion": "modo del APC",
+   "de": 11.0,
+   "a": 1.0
+  },
+  {
+   "hora": "16:37",
+   "min": 90,
+   "linea": "SAG1",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": -1.0,
+   "a": 0.0
+  },
+  {
+   "hora": "16:37",
+   "min": 90,
+   "linea": "SAG2",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": -1.0,
+   "a": 0.0
+  },
+  {
+   "hora": "16:45",
+   "min": 98,
+   "linea": "SAG2",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": 0.0,
+   "a": -1.0
+  },
+  {
+   "hora": "16:45",
+   "min": 98,
+   "linea": "SAG1",
+   "accion": "maximización del TPH (coef. lineal)",
+   "de": 0.0,
+   "a": -1.0
+  }
+ ],
+ "reproduccion_motor": [
+  {
+   "hora": "14:55",
+   "modo": "normal",
+   "hopper": 80,
+   "cr001_kw": 180,
+   "cr002_kw": 861,
+   "acciones": [
+    "2·Chancadora sin tomar carga"
+   ]
+  },
+  {
+   "hora": "15:00",
+   "modo": "normal",
+   "hopper": 81,
+   "cr001_kw": 204,
+   "cr002_kw": 879,
+   "acciones": [
+    "2·Chancadora sin tomar carga"
+   ]
+  },
+  {
+   "hora": "15:05",
+   "modo": "contingencia",
+   "hopper": 87,
+   "cr001_kw": 203,
+   "cr002_kw": 106,
+   "acciones": [
+    "1·Cargar CR001",
+    "1·Pebbles volviendo sin chancar",
+    "2·Vigilar peso",
+    "2·Chancadora sin tomar carga"
+   ]
+  },
+  {
+   "hora": "15:10",
+   "modo": "contingencia",
+   "hopper": 90,
+   "cr001_kw": 692,
+   "cr002_kw": 119,
+   "acciones": [
+    "2·Vigilar peso"
+   ]
+  },
+  {
+   "hora": "15:15",
+   "modo": "contingencia",
+   "hopper": 91,
+   "cr001_kw": 146,
+   "cr002_kw": 0,
+   "acciones": [
+    "1·Pebbles volviendo sin chancar",
+    "2·Vigilar peso",
+    "2·Chancadora sin tomar carga"
+   ]
+  },
+  {
+   "hora": "15:20",
+   "modo": "contingencia",
+   "hopper": 88,
+   "cr001_kw": 194,
+   "cr002_kw": 0,
+   "acciones": [
+    "1·Cargar CR001",
+    "1·Pebbles volviendo sin chancar",
+    "2·Vigilar peso",
+    "2·Chancadora sin tomar carga"
+   ]
+  },
+  {
+   "hora": "15:25",
+   "modo": "contingencia",
+   "hopper": 88,
+   "cr001_kw": 178,
+   "cr002_kw": 0,
+   "acciones": [
+    "1·Cargar CR001",
+    "1·Pebbles volviendo sin chancar",
+    "2·Vigilar peso",
+    "2·Chancadora sin tomar carga"
+   ]
+  },
+  {
+   "hora": "15:30",
+   "modo": "contingencia",
+   "hopper": 88,
+   "cr001_kw": 173,
+   "cr002_kw": 155,
+   "acciones": [
+    "1·Cargar CR001",
+    "1·Cargar CR002",
+    "1·Pebbles volviendo sin chancar",
+    "2·Vigilar peso"
+   ]
+  },
+  {
+   "hora": "15:35",
+   "modo": "contingencia",
+   "hopper": 88,
+   "cr001_kw": 191,
+   "cr002_kw": 128,
+   "acciones": [
+    "1·Cargar CR001",
+    "1·Pebbles volviendo sin chancar",
+    "1·Conectar APC SAG1",
+    "2·Vigilar peso"
+   ]
+  },
+  {
+   "hora": "15:40",
+   "modo": "recuperación",
+   "hopper": 83,
+   "cr001_kw": 173,
+   "cr002_kw": 519,
+   "acciones": [
+    "1·Devolver límite de pebbles SAG1",
+    "1·Reactivar maximización SAG1",
+    "1·Conectar APC SAG1",
+    "1·Devolver límite de pebbles SAG2"
+   ]
+  },
+  {
+   "hora": "15:45",
+   "modo": "recuperación",
+   "hopper": 80,
+   "cr001_kw": 198,
+   "cr002_kw": 743,
+   "acciones": [
+    "1·Devolver límite de pebbles SAG1",
+    "1·Reactivar maximización SAG1",
+    "1·Conectar APC SAG1",
+    "1·Devolver límite de pebbles SAG2"
+   ]
+  },
+  {
+   "hora": "15:50",
+   "modo": "recuperación",
+   "hopper": 74,
+   "cr001_kw": 200,
+   "cr002_kw": 806,
+   "acciones": [
+    "1·Devolver límite de pebbles SAG1",
+    "1·Conectar APC SAG1",
+    "1·Conectar APC SAG2"
+   ]
+  },
+  {
+   "hora": "15:55",
+   "modo": "recuperación",
+   "hopper": 70,
+   "cr001_kw": 210,
+   "cr002_kw": 856,
+   "acciones": [
+    "1·Devolver límite de pebbles SAG1",
+    "1·Conectar APC SAG1"
+   ]
+  },
+  {
+   "hora": "16:00",
+   "modo": "recuperación",
+   "hopper": 68,
+   "cr001_kw": 205,
+   "cr002_kw": 863,
+   "acciones": [
+    "1·Devolver límite de pebbles SAG1",
+    "1·Conectar APC SAG1"
+   ]
+  },
+  {
+   "hora": "16:05",
+   "modo": "recuperación",
+   "hopper": 67,
+   "cr001_kw": 204,
+   "cr002_kw": 516,
+   "acciones": [
+    "1·Devolver límite de pebbles SAG1"
+   ]
+  },
+  {
+   "hora": "16:10",
+   "modo": "recuperación",
+   "hopper": 67,
+   "cr001_kw": 193,
+   "cr002_kw": 749,
+   "acciones": [
+    "1·Devolver límite de pebbles SAG1"
+   ]
+  },
+  {
+   "hora": "16:15",
+   "modo": "recuperación",
+   "hopper": 66,
+   "cr001_kw": 188,
+   "cr002_kw": 771,
+   "acciones": [
+    "1·Devolver límite de pebbles SAG1",
+    "1·Conectar APC SAG1"
+   ]
+  },
+  {
+   "hora": "16:20",
+   "modo": "recuperación",
+   "hopper": 65,
+   "cr001_kw": 196,
+   "cr002_kw": 808,
+   "acciones": [
+    "1·Devolver límite de pebbles SAG1",
+    "1·Conectar APC SAG1"
+   ]
+  },
+  {
+   "hora": "16:25",
+   "modo": "normal",
+   "hopper": 64,
+   "cr001_kw": 195,
+   "cr002_kw": 867,
+   "acciones": []
+  },
+  {
+   "hora": "16:30",
+   "modo": "normal",
+   "hopper": 65,
+   "cr001_kw": 210,
+   "cr002_kw": 838,
+   "acciones": []
+  }
+ ]
+}

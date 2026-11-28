@@ -1,0 +1,1309 @@
+{
+ "resolucion": "1 min",
+ "periodo": "01-Jul-2024 – 27-Oct-2026",
+ "nombres": {
+  "parada": "Línea detenida",
+  "apc_fuera": "APC fuera de línea",
+  "cr_una": "Hopper subiendo con una sola chancadora cargada",
+  "hopper": "Hopper en su límite APC",
+  "faja": "Faja CV-001 ≥ 1,300 t/h",
+  "f3": "Faja de retorno CV-014 ≥ 1,250 t/h",
+  "retorno": "Retorno a la línea ≥ 1,225 t/h",
+  "harnero": "Corriente del harnero ≥ p98",
+  "peso_dcs": "Peso en el HI del DCS (metalurgia)",
+  "peso_apc": "Peso en el límite del APC (bajo el HI del DCS)",
+  "pebbles": "Pebbles de la línea en su límite APC",
+  "potencia": "Potencia del motor al máximo",
+  "velocidad": "Velocidad al máximo",
+  "optimizador": "Optimizador de planta",
+  "duro": "Mineral duro (Axb alineado, tercio bajo)",
+  "target": "Target del operador sin restricción física",
+  "sin_regla": "Sin regla identificada"
+ },
+ "orden": [
+  "parada",
+  "apc_fuera",
+  "cr_una",
+  "hopper",
+  "faja",
+  "f3",
+  "retorno",
+  "harnero",
+  "peso_dcs",
+  "peso_apc",
+  "pebbles",
+  "potencia",
+  "velocidad",
+  "optimizador",
+  "duro",
+  "target",
+  "sin_regla"
+ ],
+ "axb_tercio_bajo": 43.8,
+ "cobertura": {
+  "axb_alineado": {
+   "2024-S2": 0.66,
+   "2025": 0.87,
+   "2026": 0.95
+  },
+  "tags": {
+   "hopper": {
+    "2024-S2": 1.0,
+    "2025": 1.0,
+    "2026": 1.0
+   },
+   "faja": {
+    "2024-S2": 0.99,
+    "2025": 0.99,
+    "2026": 0.99
+   },
+   "SAG1.tph": {
+    "2024-S2": 0.99,
+    "2025": 0.98,
+    "2026": 0.99
+   },
+   "SAG1.peso": {
+    "2024-S2": 0.99,
+    "2025": 0.98,
+    "2026": 1.0
+   },
+   "SAG1.peso_tg": {
+    "2024-S2": 0.93,
+    "2025": 0.48,
+    "2026": 0.64
+   },
+   "SAG1.peso_hi_dcs": {
+    "2024-S2": 0.16,
+    "2025": 0.11,
+    "2026": 0.14
+   },
+   "SAG1.peso_lo_dcs": {
+    "2024-S2": 0.15,
+    "2025": 0.11,
+    "2026": 0.13
+   },
+   "SAG1.lim_oper": {
+    "2024-S2": 0.98,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG1.status": {
+    "2024-S2": 1.0,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG1.modo": {
+    "2024-S2": 0.98,
+    "2025": 0.93,
+    "2026": 0.94
+   },
+   "SAG1.opt": {
+    "2024-S2": 1.0,
+    "2025": 0.75,
+    "2026": 0.89
+   },
+   "SAG1.rpm": {
+    "2024-S2": 1.0,
+    "2025": 1.0,
+    "2026": 0.94
+   },
+   "SAG1.rpm_hi": {
+    "2024-S2": 0.95,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG1.w_ss": {
+    "2024-S2": 1.0,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG1.w_slot": {
+    "2024-S2": 0.96,
+    "2025": 0.93,
+    "2026": 0.94
+   },
+   "SAG1.w_delta": {
+    "2024-S2": 0.93,
+    "2025": 0.93,
+    "2026": 0.94
+   },
+   "SAG1.w_tau": {
+    "2024-S2": 0.93,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG1.p_pv": {
+    "2024-S2": 1.0,
+    "2025": 1.0,
+    "2026": 0.94
+   },
+   "SAG1.p_slot": {
+    "2024-S2": 0.99,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG1.p_delta": {
+    "2024-S2": 0.97,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG1.k_pv": {
+    "2024-S2": 1.0,
+    "2025": 1.0,
+    "2026": 0.94
+   },
+   "SAG1.k_slot": {
+    "2024-S2": 0.93,
+    "2025": 0.93,
+    "2026": 0.94
+   },
+   "SAG1.k_delta": {
+    "2024-S2": 0.93,
+    "2025": 0.93,
+    "2026": 0.94
+   },
+   "SAG1.g0_tph": {
+    "2024-S2": 0.93,
+    "2025": 0.93,
+    "2026": 0.94
+   },
+   "SAG1.gm_tph": {
+    "2024-S2": 0.96,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG2.tph": {
+    "2024-S2": 1.0,
+    "2025": 0.99,
+    "2026": 0.99
+   },
+   "SAG2.peso": {
+    "2024-S2": 1.0,
+    "2025": 0.99,
+    "2026": 1.0
+   },
+   "SAG2.peso_tg": {
+    "2024-S2": 0.93,
+    "2025": 0.42,
+    "2026": 0.65
+   },
+   "SAG2.peso_hi_dcs": {
+    "2024-S2": 0.1,
+    "2025": 0.09,
+    "2026": 0.14
+   },
+   "SAG2.peso_lo_dcs": {
+    "2024-S2": 0.1,
+    "2025": 0.09,
+    "2026": 0.14
+   },
+   "SAG2.lim_oper": {
+    "2024-S2": 0.99,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG2.status": {
+    "2024-S2": 1.0,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG2.modo": {
+    "2024-S2": 0.99,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG2.opt": {
+    "2024-S2": 1.0,
+    "2025": 0.75,
+    "2026": 0.89
+   },
+   "SAG2.rpm": {
+    "2024-S2": 1.0,
+    "2025": 1.0,
+    "2026": 0.94
+   },
+   "SAG2.rpm_hi": {
+    "2024-S2": 0.94,
+    "2025": 0.93,
+    "2026": 0.94
+   },
+   "SAG2.w_ss": {
+    "2024-S2": 1.0,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG2.w_slot": {
+    "2024-S2": 0.94,
+    "2025": 0.93,
+    "2026": 0.94
+   },
+   "SAG2.w_delta": {
+    "2024-S2": 0.93,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG2.w_tau": {
+    "2024-S2": 0.93,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG2.p_pv": {
+    "2024-S2": 1.0,
+    "2025": 0.96,
+    "2026": 0.94
+   },
+   "SAG2.p_slot": {
+    "2024-S2": 0.99,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG2.p_delta": {
+    "2024-S2": 0.97,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "SAG2.k_pv": {
+    "2024-S2": 1.0,
+    "2025": 1.0,
+    "2026": 0.94
+   },
+   "SAG2.k_slot": {
+    "2024-S2": 0.93,
+    "2025": 0.93,
+    "2026": 0.94
+   },
+   "SAG2.k_delta": {
+    "2024-S2": 0.93,
+    "2025": 0.93,
+    "2026": 0.94
+   },
+   "SAG2.g0_tph": {
+    "2024-S2": 0.93,
+    "2025": 0.93,
+    "2026": 0.94
+   },
+   "SAG2.gm_tph": {
+    "2024-S2": 0.98,
+    "2025": 0.94,
+    "2026": 0.94
+   },
+   "cr1": {
+    "2024-S2": 0.99,
+    "2025": 0.98,
+    "2026": 0.97
+   },
+   "cr2": {
+    "2024-S2": 0.0,
+    "2025": 0.0,
+    "2026": 0.58
+   },
+   "hop_hi": {
+    "2024-S2": 0.08,
+    "2025": 0.08,
+    "2026": 0.17
+   },
+   "ret1": {
+    "2024-S2": 0.99,
+    "2025": 0.98,
+    "2026": 0.99
+   },
+   "ret2": {
+    "2024-S2": 0.98,
+    "2025": 0.99,
+    "2026": 0.98
+   },
+   "f3": {
+    "2024-S2": 0.99,
+    "2025": 0.99,
+    "2026": 1.0
+   },
+   "har1": {
+    "2024-S2": 0.97,
+    "2025": 0.97,
+    "2026": 0.97
+   },
+   "har2": {
+    "2024-S2": 0.97,
+    "2025": 0.96,
+    "2026": 0.96
+   }
+  }
+ },
+ "atribucion": {
+  "SAG1": {
+   "2024-S2": {
+    "dias": 184,
+    "kt_dia": {
+     "parada": 3.4,
+     "apc_fuera": 1.48,
+     "cr_una": 0.0,
+     "hopper": 0.64,
+     "faja": 0.0,
+     "f3": 0.0,
+     "retorno": 0.0,
+     "harnero": 0.0,
+     "peso_dcs": 0.13,
+     "peso_apc": 0.43,
+     "pebbles": 0.43,
+     "potencia": 0.28,
+     "velocidad": 0.16,
+     "optimizador": 0.08,
+     "duro": 0.51,
+     "target": 1.65,
+     "sin_regla": 0.55
+    },
+    "pct_perdida_operando": {
+     "apc_fuera": 23.3,
+     "cr_una": 0.0,
+     "hopper": 10.2,
+     "faja": 0.0,
+     "f3": 0.0,
+     "retorno": 0.0,
+     "harnero": 0.0,
+     "peso_dcs": 2.1,
+     "peso_apc": 6.8,
+     "pebbles": 6.7,
+     "potencia": 4.5,
+     "velocidad": 2.5,
+     "optimizador": 1.3,
+     "duro": 8.0,
+     "target": 26.0,
+     "sin_regla": 8.7
+    },
+    "pct_tiempo_activa": {
+     "parada": 4.2,
+     "apc_fuera": 13.1,
+     "cr_una": 0.0,
+     "hopper": 10.9,
+     "faja": 0.0,
+     "f3": 0.4,
+     "retorno": 0.0,
+     "harnero": 0.7,
+     "peso_dcs": 3.1,
+     "peso_apc": 11.3,
+     "pebbles": 16.3,
+     "potencia": 12.0,
+     "velocidad": 6.8,
+     "optimizador": 6.5,
+     "duro": 22.1,
+     "target": 57.7
+    }
+   },
+   "2025": {
+    "dias": 365,
+    "kt_dia": {
+     "parada": 3.14,
+     "apc_fuera": 1.63,
+     "cr_una": 0.0,
+     "hopper": 0.34,
+     "faja": 0.0,
+     "f3": 0.0,
+     "retorno": 0.0,
+     "harnero": 0.06,
+     "peso_dcs": 0.25,
+     "peso_apc": 1.63,
+     "pebbles": 0.05,
+     "potencia": 0.22,
+     "velocidad": 0.16,
+     "optimizador": 0.02,
+     "duro": 0.39,
+     "target": 0.74,
+     "sin_regla": 0.3
+    },
+    "pct_perdida_operando": {
+     "apc_fuera": 28.0,
+     "cr_una": 0.0,
+     "hopper": 5.9,
+     "faja": 0.0,
+     "f3": 0.0,
+     "retorno": 0.0,
+     "harnero": 1.1,
+     "peso_dcs": 4.3,
+     "peso_apc": 28.2,
+     "pebbles": 0.9,
+     "potencia": 3.7,
+     "velocidad": 2.7,
+     "optimizador": 0.4,
+     "duro": 6.6,
+     "target": 12.8,
+     "sin_regla": 5.1
+    },
+    "pct_tiempo_activa": {
+     "parada": 3.9,
+     "apc_fuera": 15.5,
+     "cr_una": 0.0,
+     "hopper": 6.0,
+     "faja": 0.0,
+     "f3": 0.0,
+     "retorno": 0.0,
+     "harnero": 1.7,
+     "peso_dcs": 6.0,
+     "peso_apc": 40.2,
+     "pebbles": 6.3,
+     "potencia": 12.5,
+     "velocidad": 16.9,
+     "optimizador": 7.7,
+     "duro": 28.7,
+     "target": 49.8
+    }
+   },
+   "2026": {
+    "dias": 299,
+    "kt_dia": {
+     "parada": 4.03,
+     "apc_fuera": 1.44,
+     "cr_una": 0.25,
+     "hopper": 0.53,
+     "faja": 0.02,
+     "f3": 0.1,
+     "retorno": 0.0,
+     "harnero": 0.05,
+     "peso_dcs": 0.27,
+     "peso_apc": 2.36,
+     "pebbles": 0.04,
+     "potencia": 0.19,
+     "velocidad": 0.26,
+     "optimizador": 0.3,
+     "duro": 0.25,
+     "target": 0.47,
+     "sin_regla": 0.18
+    },
+    "pct_perdida_operando": {
+     "apc_fuera": 21.5,
+     "cr_una": 3.7,
+     "hopper": 7.9,
+     "faja": 0.3,
+     "f3": 1.5,
+     "retorno": 0.0,
+     "harnero": 0.7,
+     "peso_dcs": 4.0,
+     "peso_apc": 35.2,
+     "pebbles": 0.6,
+     "potencia": 2.8,
+     "velocidad": 3.8,
+     "optimizador": 4.4,
+     "duro": 3.7,
+     "target": 7.1,
+     "sin_regla": 2.7
+    },
+    "pct_tiempo_activa": {
+     "parada": 4.8,
+     "apc_fuera": 14.4,
+     "cr_una": 4.4,
+     "hopper": 7.6,
+     "faja": 0.4,
+     "f3": 2.4,
+     "retorno": 0.0,
+     "harnero": 3.1,
+     "peso_dcs": 3.8,
+     "peso_apc": 46.3,
+     "pebbles": 7.2,
+     "potencia": 8.5,
+     "velocidad": 22.2,
+     "optimizador": 27.9,
+     "duro": 32.0,
+     "target": 39.6
+    }
+   },
+   "margen_apc": {
+    "delta_t_p50": 33.2,
+    "pct_tiempo_peso_en_banda_apc_dcs": 21.0,
+    "pct_tiempo_peso_en_hi_dcs": 4.4,
+    "kt_brecha_en_banda": 1196,
+    "tph_brecha_p50_en_banda": 208
+   }
+  },
+  "SAG2": {
+   "2024-S2": {
+    "dias": 184,
+    "kt_dia": {
+     "parada": 3.56,
+     "apc_fuera": 1.26,
+     "cr_una": 0.0,
+     "hopper": 0.82,
+     "faja": 0.0,
+     "f3": 0.0,
+     "retorno": 0.0,
+     "harnero": 0.0,
+     "peso_dcs": 0.39,
+     "peso_apc": 1.04,
+     "pebbles": 0.57,
+     "potencia": 0.45,
+     "velocidad": 0.11,
+     "optimizador": 0.07,
+     "duro": 0.3,
+     "target": 1.19,
+     "sin_regla": 0.2
+    },
+    "pct_perdida_operando": {
+     "apc_fuera": 19.6,
+     "cr_una": 0.0,
+     "hopper": 12.7,
+     "faja": 0.0,
+     "f3": 0.0,
+     "retorno": 0.0,
+     "harnero": 0.0,
+     "peso_dcs": 6.1,
+     "peso_apc": 16.2,
+     "pebbles": 8.9,
+     "potencia": 7.1,
+     "velocidad": 1.8,
+     "optimizador": 1.1,
+     "duro": 4.7,
+     "target": 18.6,
+     "sin_regla": 3.1
+    },
+    "pct_tiempo_activa": {
+     "parada": 4.4,
+     "apc_fuera": 14.2,
+     "cr_una": 0.0,
+     "hopper": 10.9,
+     "faja": 0.0,
+     "f3": 0.4,
+     "retorno": 0.0,
+     "harnero": 0.4,
+     "peso_dcs": 8.2,
+     "peso_apc": 26.6,
+     "pebbles": 26.3,
+     "potencia": 15.2,
+     "velocidad": 9.3,
+     "optimizador": 11.7,
+     "duro": 22.1,
+     "target": 58.6
+    }
+   },
+   "2025": {
+    "dias": 365,
+    "kt_dia": {
+     "parada": 4.29,
+     "apc_fuera": 0.83,
+     "cr_una": 0.0,
+     "hopper": 0.38,
+     "faja": 0.0,
+     "f3": 0.0,
+     "retorno": 0.0,
+     "harnero": 0.01,
+     "peso_dcs": 0.32,
+     "peso_apc": 1.83,
+     "pebbles": 0.07,
+     "potencia": 0.14,
+     "velocidad": 0.09,
+     "optimizador": 0.03,
+     "duro": 0.27,
+     "target": 0.93,
+     "sin_regla": 0.1
+    },
+    "pct_perdida_operando": {
+     "apc_fuera": 16.5,
+     "cr_una": 0.0,
+     "hopper": 7.6,
+     "faja": 0.0,
+     "f3": 0.0,
+     "retorno": 0.0,
+     "harnero": 0.2,
+     "peso_dcs": 6.4,
+     "peso_apc": 36.5,
+     "pebbles": 1.5,
+     "potencia": 2.9,
+     "velocidad": 1.8,
+     "optimizador": 0.7,
+     "duro": 5.3,
+     "target": 18.7,
+     "sin_regla": 2.0
+    },
+    "pct_tiempo_activa": {
+     "parada": 5.3,
+     "apc_fuera": 10.9,
+     "cr_una": 0.0,
+     "hopper": 6.0,
+     "faja": 0.0,
+     "f3": 0.0,
+     "retorno": 0.1,
+     "harnero": 0.7,
+     "peso_dcs": 5.9,
+     "peso_apc": 45.9,
+     "pebbles": 6.2,
+     "potencia": 11.6,
+     "velocidad": 11.5,
+     "optimizador": 5.3,
+     "duro": 28.7,
+     "target": 62.8
+    }
+   },
+   "2026": {
+    "dias": 299,
+    "kt_dia": {
+     "parada": 5.4,
+     "apc_fuera": 1.2,
+     "cr_una": 0.22,
+     "hopper": 0.53,
+     "faja": 0.01,
+     "f3": 0.08,
+     "retorno": 0.0,
+     "harnero": 0.14,
+     "peso_dcs": 0.17,
+     "peso_apc": 1.51,
+     "pebbles": 0.08,
+     "potencia": 0.05,
+     "velocidad": 0.05,
+     "optimizador": 0.31,
+     "duro": 0.25,
+     "target": 0.41,
+     "sin_regla": 0.11
+    },
+    "pct_perdida_operando": {
+     "apc_fuera": 23.4,
+     "cr_una": 4.3,
+     "hopper": 10.3,
+     "faja": 0.3,
+     "f3": 1.5,
+     "retorno": 0.0,
+     "harnero": 2.7,
+     "peso_dcs": 3.4,
+     "peso_apc": 29.5,
+     "pebbles": 1.5,
+     "potencia": 1.0,
+     "velocidad": 1.0,
+     "optimizador": 6.1,
+     "duro": 4.8,
+     "target": 8.0,
+     "sin_regla": 2.1
+    },
+    "pct_tiempo_activa": {
+     "parada": 6.5,
+     "apc_fuera": 13.6,
+     "cr_una": 4.4,
+     "hopper": 7.6,
+     "faja": 0.4,
+     "f3": 2.4,
+     "retorno": 0.0,
+     "harnero": 5.8,
+     "peso_dcs": 4.4,
+     "peso_apc": 45.2,
+     "pebbles": 13.4,
+     "potencia": 4.0,
+     "velocidad": 6.5,
+     "optimizador": 28.3,
+     "duro": 32.0,
+     "target": 47.2
+    }
+   },
+   "margen_apc": {
+    "delta_t_p50": 32.5,
+    "pct_tiempo_peso_en_banda_apc_dcs": 26.2,
+    "pct_tiempo_peso_en_hi_dcs": 5.8,
+    "kt_brecha_en_banda": 1202,
+    "tph_brecha_p50_en_banda": 133
+   }
+  }
+ },
+ "riesgo": {
+  "SAG1": {
+   "todo": {
+    "base": 7.62,
+    "min": 1162368,
+    "reglas": {
+     "R1": {
+      "pct_tiempo": 5.2,
+      "prob": 16.6,
+      "veces_base": 2.17,
+      "cubre": 11.4
+     },
+     "R2": {
+      "pct_tiempo": 8.5,
+      "prob": 19.6,
+      "veces_base": 2.57,
+      "cubre": 21.8
+     },
+     "R3": {
+      "pct_tiempo": 13.4,
+      "prob": 15.4,
+      "veces_base": 2.03,
+      "cubre": 27.1
+     },
+     "R4": {
+      "pct_tiempo": 5.1,
+      "prob": 9.8,
+      "veces_base": 1.28,
+      "cubre": 6.5
+     }
+    },
+    "niveles": {
+     "BAJO": {
+      "pct_tiempo": 75.6,
+      "prob": 5.4,
+      "veces_base": 0.71,
+      "cubre": 53.4
+     },
+     "MEDIO": {
+      "pct_tiempo": 17.7,
+      "prob": 12.6,
+      "veces_base": 1.65,
+      "cubre": 29.2
+     },
+     "ALTO": {
+      "pct_tiempo": 6.7,
+      "prob": 19.8,
+      "veces_base": 2.6,
+      "cubre": 17.4
+     }
+    },
+    "SAG1_sin_R4": {
+     "pct_tiempo": 5.8,
+     "prob": 21.0,
+     "veces_base": 2.75,
+     "cubre": 15.9
+    }
+   },
+   "2024-S2": {
+    "base": 6.5,
+    "min": 252306,
+    "reglas": {
+     "R1": {
+      "pct_tiempo": 1.8,
+      "prob": 15.3,
+      "veces_base": 2.36,
+      "cubre": 4.3
+     },
+     "R2": {
+      "pct_tiempo": 0.5,
+      "prob": 7.9,
+      "veces_base": 1.22,
+      "cubre": 0.6
+     },
+     "R3": {
+      "pct_tiempo": 5.2,
+      "prob": 8.9,
+      "veces_base": 1.37,
+      "cubre": 7.1
+     },
+     "R4": {
+      "pct_tiempo": 1.2,
+      "prob": 16.4,
+      "veces_base": 2.52,
+      "cubre": 3.0
+     }
+    },
+    "niveles": {
+     "BAJO": {
+      "pct_tiempo": 92.0,
+      "prob": 6.1,
+      "veces_base": 0.93,
+      "cubre": 85.9
+     },
+     "MEDIO": {
+      "pct_tiempo": 7.5,
+      "prob": 11.6,
+      "veces_base": 1.78,
+      "cubre": 13.4
+     },
+     "ALTO": {
+      "pct_tiempo": 0.5,
+      "prob": 8.8,
+      "veces_base": 1.36,
+      "cubre": 0.7
+     }
+    },
+    "SAG1_sin_R4": {
+     "pct_tiempo": 0.4,
+     "prob": 9.2,
+     "veces_base": 1.41,
+     "cubre": 0.6
+    }
+   },
+   "2025": {
+    "base": 6.33,
+    "min": 502856,
+    "reglas": {
+     "R1": {
+      "pct_tiempo": 4.3,
+      "prob": 10.5,
+      "veces_base": 1.66,
+      "cubre": 7.1
+     },
+     "R2": {
+      "pct_tiempo": 8.3,
+      "prob": 17.4,
+      "veces_base": 2.75,
+      "cubre": 22.7
+     },
+     "R3": {
+      "pct_tiempo": 11.9,
+      "prob": 13.6,
+      "veces_base": 2.16,
+      "cubre": 25.8
+     },
+     "R4": {
+      "pct_tiempo": 4.4,
+      "prob": 7.1,
+      "veces_base": 1.13,
+      "cubre": 5.0
+     }
+    },
+    "niveles": {
+     "BAJO": {
+      "pct_tiempo": 77.1,
+      "prob": 4.5,
+      "veces_base": 0.72,
+      "cubre": 55.4
+     },
+     "MEDIO": {
+      "pct_tiempo": 17.5,
+      "prob": 10.8,
+      "veces_base": 1.71,
+      "cubre": 30.0
+     },
+     "ALTO": {
+      "pct_tiempo": 5.3,
+      "prob": 17.3,
+      "veces_base": 2.73,
+      "cubre": 14.6
+     }
+    },
+    "SAG1_sin_R4": {
+     "pct_tiempo": 4.7,
+     "prob": 18.6,
+     "veces_base": 2.94,
+     "cubre": 13.8
+    }
+   },
+   "2026": {
+    "base": 9.9,
+    "min": 407206,
+    "reglas": {
+     "R1": {
+      "pct_tiempo": 8.6,
+      "prob": 20.5,
+      "veces_base": 2.07,
+      "cubre": 17.7
+     },
+     "R2": {
+      "pct_tiempo": 13.6,
+      "prob": 21.5,
+      "veces_base": 2.18,
+      "cubre": 29.7
+     },
+     "R3": {
+      "pct_tiempo": 20.2,
+      "prob": 17.8,
+      "veces_base": 1.8,
+      "cubre": 36.4
+     },
+     "R4": {
+      "pct_tiempo": 8.4,
+      "prob": 10.9,
+      "veces_base": 1.1,
+      "cubre": 9.2
+     }
+    },
+    "niveles": {
+     "BAJO": {
+      "pct_tiempo": 63.6,
+      "prob": 6.0,
+      "veces_base": 0.61,
+      "cubre": 38.6
+     },
+     "MEDIO": {
+      "pct_tiempo": 24.1,
+      "prob": 14.3,
+      "veces_base": 1.44,
+      "cubre": 34.9
+     },
+     "ALTO": {
+      "pct_tiempo": 12.2,
+      "prob": 21.4,
+      "veces_base": 2.16,
+      "cubre": 26.5
+     }
+    },
+    "SAG1_sin_R4": {
+     "pct_tiempo": 10.5,
+     "prob": 22.6,
+     "veces_base": 2.28,
+     "cubre": 23.9
+    }
+   },
+   "restricciones_lift": {
+    "apc_fuera": {
+     "pct_tiempo": 15.1,
+     "prob": 10.5,
+     "veces_base": 1.39,
+     "cubre": 21.0
+    },
+    "cr_una": {
+     "pct_tiempo": 1.6,
+     "prob": 18.7,
+     "veces_base": 2.46,
+     "cubre": 3.9
+    },
+    "hopper": {
+     "pct_tiempo": 7.9,
+     "prob": 13.8,
+     "veces_base": 1.82,
+     "cubre": 14.4
+    },
+    "faja": {
+     "pct_tiempo": 0.2,
+     "prob": 20.9,
+     "veces_base": 2.75,
+     "cubre": 0.4
+    },
+    "f3": {
+     "pct_tiempo": 0.9,
+     "prob": 12.8,
+     "veces_base": 1.68,
+     "cubre": 1.5
+    },
+    "retorno": null,
+    "harnero": {
+     "pct_tiempo": 1.6,
+     "prob": 14.0,
+     "veces_base": 1.84,
+     "cubre": 2.9
+    },
+    "peso_dcs": {
+     "pct_tiempo": 4.4,
+     "prob": 17.6,
+     "veces_base": 2.31,
+     "cubre": 10.1
+    },
+    "peso_apc": {
+     "pct_tiempo": 37.0,
+     "prob": 11.6,
+     "veces_base": 1.52,
+     "cubre": 56.3
+    },
+    "pebbles": {
+     "pct_tiempo": 9.2,
+     "prob": 13.9,
+     "veces_base": 1.82,
+     "cubre": 16.7
+    },
+    "potencia": {
+     "pct_tiempo": 11.4,
+     "prob": 8.6,
+     "veces_base": 1.12,
+     "cubre": 12.8
+    },
+    "velocidad": {
+     "pct_tiempo": 17.3,
+     "prob": 14.9,
+     "veces_base": 1.96,
+     "cubre": 33.9
+    },
+    "optimizador": {
+     "pct_tiempo": 15.2,
+     "prob": 10.3,
+     "veces_base": 1.35,
+     "cubre": 20.5
+    },
+    "duro": {
+     "pct_tiempo": 29.5,
+     "prob": 9.5,
+     "veces_base": 1.25,
+     "cubre": 36.9
+    },
+    "target": {
+     "pct_tiempo": 50.1,
+     "prob": 4.9,
+     "veces_base": 0.64,
+     "cubre": 32.1
+    }
+   }
+  },
+  "SAG2": {
+   "todo": {
+    "base": 6.56,
+    "min": 1146625,
+    "reglas": {
+     "R1": {
+      "pct_tiempo": 11.8,
+      "prob": 15.8,
+      "veces_base": 2.41,
+      "cubre": 28.4
+     },
+     "R2": {
+      "pct_tiempo": 12.1,
+      "prob": 13.9,
+      "veces_base": 2.12,
+      "cubre": 25.7
+     },
+     "R3": {
+      "pct_tiempo": 8.8,
+      "prob": 16.3,
+      "veces_base": 2.48,
+      "cubre": 21.7
+     },
+     "R4": {
+      "pct_tiempo": 1.9,
+      "prob": 14.4,
+      "veces_base": 2.2,
+      "cubre": 4.2
+     }
+    },
+    "niveles": {
+     "BAJO": {
+      "pct_tiempo": 73.3,
+      "prob": 3.9,
+      "veces_base": 0.59,
+      "cubre": 43.1
+     },
+     "MEDIO": {
+      "pct_tiempo": 19.4,
+      "prob": 12.2,
+      "veces_base": 1.86,
+      "cubre": 36.2
+     },
+     "ALTO": {
+      "pct_tiempo": 7.3,
+      "prob": 18.7,
+      "veces_base": 2.85,
+      "cubre": 20.8
+     }
+    },
+    "SAG1_sin_R4": null
+   },
+   "2024-S2": {
+    "base": 7.54,
+    "min": 251925,
+    "reglas": {
+     "R1": {
+      "pct_tiempo": 19.5,
+      "prob": 15.6,
+      "veces_base": 2.07,
+      "cubre": 40.3
+     },
+     "R2": {
+      "pct_tiempo": 6.1,
+      "prob": 12.7,
+      "veces_base": 1.68,
+      "cubre": 10.3
+     },
+     "R3": {
+      "pct_tiempo": 6.9,
+      "prob": 16.1,
+      "veces_base": 2.13,
+      "cubre": 14.6
+     },
+     "R4": {
+      "pct_tiempo": 0.3,
+      "prob": 15.3,
+      "veces_base": 2.03,
+      "cubre": 0.7
+     }
+    },
+    "niveles": {
+     "BAJO": {
+      "pct_tiempo": 72.3,
+      "prob": 5.0,
+      "veces_base": 0.67,
+      "cubre": 48.1
+     },
+     "MEDIO": {
+      "pct_tiempo": 22.9,
+      "prob": 12.8,
+      "veces_base": 1.7,
+      "cubre": 39.0
+     },
+     "ALTO": {
+      "pct_tiempo": 4.8,
+      "prob": 20.3,
+      "veces_base": 2.7,
+      "cubre": 12.9
+     }
+    },
+    "SAG1_sin_R4": null
+   },
+   "2025": {
+    "base": 5.79,
+    "min": 494447,
+    "reglas": {
+     "R1": {
+      "pct_tiempo": 5.7,
+      "prob": 14.7,
+      "veces_base": 2.54,
+      "cubre": 14.5
+     },
+     "R2": {
+      "pct_tiempo": 8.4,
+      "prob": 13.6,
+      "veces_base": 2.36,
+      "cubre": 19.8
+     },
+     "R3": {
+      "pct_tiempo": 10.7,
+      "prob": 17.3,
+      "veces_base": 2.99,
+      "cubre": 32.1
+     },
+     "R4": {
+      "pct_tiempo": 1.7,
+      "prob": 15.2,
+      "veces_base": 2.63,
+      "cubre": 4.6
+     }
+    },
+    "niveles": {
+     "BAJO": {
+      "pct_tiempo": 79.6,
+      "prob": 3.6,
+      "veces_base": 0.62,
+      "cubre": 49.5
+     },
+     "MEDIO": {
+      "pct_tiempo": 15.2,
+      "prob": 13.0,
+      "veces_base": 2.24,
+      "cubre": 33.9
+     },
+     "ALTO": {
+      "pct_tiempo": 5.3,
+      "prob": 18.2,
+      "veces_base": 3.14,
+      "cubre": 16.6
+     }
+    },
+    "SAG1_sin_R4": null
+   },
+   "2026": {
+    "base": 6.9,
+    "min": 400253,
+    "reglas": {
+     "R1": {
+      "pct_tiempo": 14.4,
+      "prob": 16.6,
+      "veces_base": 2.4,
+      "cubre": 34.7
+     },
+     "R2": {
+      "pct_tiempo": 20.4,
+      "prob": 14.3,
+      "veces_base": 2.07,
+      "cubre": 42.3
+     },
+     "R3": {
+      "pct_tiempo": 7.5,
+      "prob": 14.5,
+      "veces_base": 2.11,
+      "cubre": 15.9
+     },
+     "R4": {
+      "pct_tiempo": 3.1,
+      "prob": 13.8,
+      "veces_base": 2.0,
+      "cubre": 6.3
+     }
+    },
+    "niveles": {
+     "BAJO": {
+      "pct_tiempo": 66.2,
+      "prob": 3.4,
+      "veces_base": 0.5,
+      "cubre": 32.9
+     },
+     "MEDIO": {
+      "pct_tiempo": 22.4,
+      "prob": 11.3,
+      "veces_base": 1.63,
+      "cubre": 36.6
+     },
+     "ALTO": {
+      "pct_tiempo": 11.4,
+      "prob": 18.5,
+      "veces_base": 2.68,
+      "cubre": 30.5
+     }
+    },
+    "SAG1_sin_R4": null
+   },
+   "restricciones_lift": {
+    "apc_fuera": {
+     "pct_tiempo": 13.3,
+     "prob": 9.7,
+     "veces_base": 1.48,
+     "cubre": 19.6
+    },
+    "cr_una": {
+     "pct_tiempo": 1.6,
+     "prob": 15.7,
+     "veces_base": 2.4,
+     "cubre": 3.9
+    },
+    "hopper": {
+     "pct_tiempo": 8.0,
+     "prob": 17.0,
+     "veces_base": 2.6,
+     "cubre": 20.9
+    },
+    "faja": {
+     "pct_tiempo": 0.2,
+     "prob": 14.7,
+     "veces_base": 2.25,
+     "cubre": 0.4
+    },
+    "f3": {
+     "pct_tiempo": 0.9,
+     "prob": 8.2,
+     "veces_base": 1.25,
+     "cubre": 1.2
+    },
+    "retorno": null,
+    "harnero": {
+     "pct_tiempo": 2.0,
+     "prob": 10.6,
+     "veces_base": 1.61,
+     "cubre": 3.1
+    },
+    "peso_dcs": {
+     "pct_tiempo": 5.8,
+     "prob": 14.1,
+     "veces_base": 2.15,
+     "cubre": 12.4
+    },
+    "peso_apc": {
+     "pct_tiempo": 43.0,
+     "prob": 9.1,
+     "veces_base": 1.39,
+     "cubre": 59.7
+    },
+    "pebbles": {
+     "pct_tiempo": 13.8,
+     "prob": 13.2,
+     "veces_base": 2.02,
+     "cubre": 27.9
+    },
+    "potencia": {
+     "pct_tiempo": 10.1,
+     "prob": 11.3,
+     "veces_base": 1.73,
+     "cubre": 17.4
+    },
+    "velocidad": {
+     "pct_tiempo": 9.8,
+     "prob": 16.2,
+     "veces_base": 2.47,
+     "cubre": 24.2
+    },
+    "optimizador": {
+     "pct_tiempo": 15.6,
+     "prob": 9.4,
+     "veces_base": 1.44,
+     "cubre": 22.5
+    },
+    "duro": {
+     "pct_tiempo": 29.3,
+     "prob": 9.5,
+     "veces_base": 1.44,
+     "cubre": 42.2
+    },
+    "target": {
+     "pct_tiempo": 59.7,
+     "prob": 3.5,
+     "veces_base": 0.53,
+     "cubre": 31.5
+    }
+   }
+  }
+ },
+ "generado": "2026-11-05 14:25"
+}

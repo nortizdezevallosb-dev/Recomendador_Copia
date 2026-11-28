@@ -1,0 +1,268 @@
+{
+ "generado": "2026-10-25 23:09",
+ "base": {
+  "SAG1": {
+   "axb": 43.22,
+   "bwi": 12.73,
+   "tph": 3296.83,
+   "rpm": 7.88,
+   "peso": 1066.71,
+   "mt": 1.71,
+   "finos": 47.13,
+   "f80": 71.31
+  },
+  "SAG2": {
+   "axb": 43.22,
+   "bwi": 12.73,
+   "tph": 3299.6,
+   "rpm": 8.18,
+   "peso": 905.98,
+   "mt": 8.79,
+   "finos": 33.79,
+   "f80": 106.91
+  }
+ },
+ "nota": "ambas líneas con el mismo mineral (un solo stockpile); límite de operador liberado a 4500 t/h por línea para ver la restricción física; Cpy/sulfuros no son entrada de los modelos de conminución",
+ "casos": [
+  {
+   "caso": "Base (mineral actual)",
+   "TPH_max": 6625.0,
+   "SAG1": 3325.0,
+   "SAG2": 3300.0,
+   "manda": "peso SAG2 (APC)",
+   "faja_th": 959.0,
+   "silo_pct_h": -64.3,
+   "peb1": 518.0,
+   "peb2": 462.0,
+   "tph_e1": 3438.0,
+   "tph_e2": 3305.0,
+   "ce1": 4.26,
+   "ce2": 5.39,
+   "cap_chanc": 1830.0,
+   "avisos": 0
+  },
+  {
+   "caso": "Blando · fino (Axb p95)",
+   "TPH_max": 7550.0,
+   "SAG1": 3825.0,
+   "SAG2": 3725.0,
+   "manda": "peso SAG2 (APC)",
+   "faja_th": 1306.0,
+   "silo_pct_h": -38.5,
+   "peb1": 570.0,
+   "peb2": 559.0,
+   "tph_e1": 3881.0,
+   "tph_e2": 3642.0,
+   "ce1": 3.78,
+   "ce2": 4.89,
+   "cap_chanc": 1830.0,
+   "avisos": 4
+  },
+  {
+   "caso": "Medio (Axb p50)",
+   "TPH_max": 6575.0,
+   "SAG1": 3300.0,
+   "SAG2": 3275.0,
+   "manda": "peso SAG2 (APC)",
+   "faja_th": 953.0,
+   "silo_pct_h": -64.7,
+   "peb1": 521.0,
+   "peb2": 463.0,
+   "tph_e1": 3425.0,
+   "tph_e2": 3305.0,
+   "ce1": 4.28,
+   "ce2": 5.39,
+   "cap_chanc": 1830.0,
+   "avisos": 2
+  },
+  {
+   "caso": "Duro (Axb p25)",
+   "TPH_max": 6500.0,
+   "SAG1": 3250.0,
+   "SAG2": 3250.0,
+   "manda": "peso SAG1 (APC)",
+   "faja_th": 947.0,
+   "silo_pct_h": -65.1,
+   "peb1": 525.0,
+   "peb2": 464.0,
+   "tph_e1": 3394.0,
+   "tph_e2": 3305.0,
+   "ce1": 4.32,
+   "ce2": 5.39,
+   "cap_chanc": 1830.0,
+   "avisos": 2
+  },
+  {
+   "caso": "Muy duro (Axb p5)",
+   "TPH_max": 6450.0,
+   "SAG1": 3200.0,
+   "SAG2": 3250.0,
+   "manda": "peso SAG2 (APC)",
+   "faja_th": 943.0,
+   "silo_pct_h": -65.8,
+   "peb1": 527.0,
+   "peb2": 466.0,
+   "tph_e1": 3366.0,
+   "tph_e2": 3305.0,
+   "ce1": 4.35,
+   "ce2": 5.39,
+   "cap_chanc": 1830.0,
+   "avisos": 2
+  },
+  {
+   "caso": "Muy duro · grueso",
+   "TPH_max": 5875.0,
+   "SAG1": 2925.0,
+   "SAG2": 2950.0,
+   "manda": "peso SAG2 (APC)",
+   "faja_th": 723.0,
+   "silo_pct_h": -81.5,
+   "peb1": 472.0,
+   "peb2": 373.0,
+   "tph_e1": 3100.0,
+   "tph_e2": 3024.0,
+   "ce1": 4.73,
+   "ce2": 5.89,
+   "cap_chanc": 1830.0,
+   "avisos": 4
+  },
+  {
+   "caso": "Muy duro · fino",
+   "TPH_max": 7075.0,
+   "SAG1": 3500.0,
+   "SAG2": 3575.0,
+   "manda": "peso SAG2 (APC)",
+   "faja_th": 1228.0,
+   "silo_pct_h": -43.9,
+   "peb1": 581.0,
+   "peb2": 558.0,
+   "tph_e1": 3676.0,
+   "tph_e2": 3642.0,
+   "ce1": 3.99,
+   "ce2": 4.89,
+   "cap_chanc": 1830.0,
+   "avisos": 4
+  },
+  {
+   "caso": "Base · 1 chancadora (CR-002)",
+   "TPH_max": 6625.0,
+   "SAG1": 3325.0,
+   "SAG2": 3300.0,
+   "manda": "peso SAG2 (APC)",
+   "faja_th": 959.0,
+   "silo_pct_h": -6.9,
+   "peb1": 518.0,
+   "peb2": 462.0,
+   "tph_e1": 3438.0,
+   "tph_e2": 3305.0,
+   "ce1": 4.26,
+   "ce2": 5.39,
+   "cap_chanc": 1053.0,
+   "avisos": 0
+  },
+  {
+   "caso": "Blando · 1 chancadora",
+   "TPH_max": 6475.0,
+   "SAG1": 3200.0,
+   "SAG2": 3275.0,
+   "manda": "peso SAG2 (APC)",
+   "faja_th": 1074.0,
+   "silo_pct_h": 2.0,
+   "peb1": 563.0,
+   "peb2": 555.0,
+   "tph_e1": 3881.0,
+   "tph_e2": 3642.0,
+   "ce1": 3.78,
+   "ce2": 4.89,
+   "cap_chanc": 1053.0,
+   "avisos": 7
+  },
+  {
+   "caso": "Muy duro · 1 chancadora",
+   "TPH_max": 6450.0,
+   "SAG1": 3200.0,
+   "SAG2": 3250.0,
+   "manda": "peso SAG2 (APC)",
+   "faja_th": 943.0,
+   "silo_pct_h": -8.2,
+   "peb1": 527.0,
+   "peb2": 466.0,
+   "tph_e1": 3366.0,
+   "tph_e2": 3305.0,
+   "ce1": 4.35,
+   "ce2": 5.39,
+   "cap_chanc": 1053.0,
+   "avisos": 2
+  },
+  {
+   "caso": "Muy duro · grueso · 1 chancadora",
+   "TPH_max": 5875.0,
+   "SAG1": 2925.0,
+   "SAG2": 2950.0,
+   "manda": "peso SAG2 (APC)",
+   "faja_th": 723.0,
+   "silo_pct_h": -24.3,
+   "peb1": 472.0,
+   "peb2": 373.0,
+   "tph_e1": 3100.0,
+   "tph_e2": 3024.0,
+   "ce1": 4.73,
+   "ce2": 5.89,
+   "cap_chanc": 1053.0,
+   "avisos": 4
+  }
+ ],
+ "avisos": {
+  "Base (mineral actual)": [],
+  "Blando · fino (Axb p95)": [
+   "SAG1: Granulometría: CE -0.37 kWh/t por finos +3.4 pts y F80 -11.3 mm (efecto medido con ±60 % de error; la cámara cambia de nivel entre trimestres: usar cambios cerca del valor actual)",
+   "SAG2: Granulometría: CE -0.50 kWh/t por finos +7.6 pts y F80 -19.9 mm (efecto medido con ±60 % de error; la cámara cambia de nivel entre trimestres: usar cambios cerca del valor actual)",
+   "SAG2: CE: Axb no entra (coeficiente varía ±51.0 % entre campañas)",
+   "SAG2: CE: BWI no entra (coeficiente varía ±146.0 % entre campañas)"
+  ],
+  "Medio (Axb p50)": [
+   "SAG2: CE: Axb no entra (coeficiente varía ±51.0 % entre campañas)",
+   "SAG2: CE: BWI no entra (coeficiente varía ±146.0 % entre campañas)"
+  ],
+  "Duro (Axb p25)": [
+   "SAG2: CE: Axb no entra (coeficiente varía ±51.0 % entre campañas)",
+   "SAG2: CE: BWI no entra (coeficiente varía ±146.0 % entre campañas)"
+  ],
+  "Muy duro (Axb p5)": [
+   "SAG2: CE: Axb no entra (coeficiente varía ±51.0 % entre campañas)",
+   "SAG2: CE: BWI no entra (coeficiente varía ±146.0 % entre campañas)"
+  ],
+  "Muy duro · grueso": [
+   "SAG1: Granulometría: CE +0.37 kWh/t por finos -3.4 pts y F80 +11.7 mm (efecto medido con ±60 % de error; la cámara cambia de nivel entre trimestres: usar cambios cerca del valor actual)",
+   "SAG2: Granulometría: CE +0.50 kWh/t por finos -7.6 pts y F80 +20.1 mm (efecto medido con ±60 % de error; la cámara cambia de nivel entre trimestres: usar cambios cerca del valor actual)",
+   "SAG2: CE: Axb no entra (coeficiente varía ±51.0 % entre campañas)",
+   "SAG2: CE: BWI no entra (coeficiente varía ±146.0 % entre campañas)"
+  ],
+  "Muy duro · fino": [
+   "SAG1: Granulometría: CE -0.37 kWh/t por finos +3.4 pts y F80 -11.3 mm (efecto medido con ±60 % de error; la cámara cambia de nivel entre trimestres: usar cambios cerca del valor actual)",
+   "SAG2: Granulometría: CE -0.50 kWh/t por finos +7.6 pts y F80 -19.9 mm (efecto medido con ±60 % de error; la cámara cambia de nivel entre trimestres: usar cambios cerca del valor actual)",
+   "SAG2: CE: Axb no entra (coeficiente varía ±51.0 % entre campañas)",
+   "SAG2: CE: BWI no entra (coeficiente varía ±146.0 % entre campañas)"
+  ],
+  "Base · 1 chancadora (CR-002)": [],
+  "Blando · 1 chancadora": [
+   "SAG1: Granulometría: CE -0.37 kWh/t por finos +3.4 pts y F80 -11.3 mm (efecto medido con ±60 % de error; la cámara cambia de nivel entre trimestres: usar cambios cerca del valor actual)",
+   "SAG2: Granulometría: CE -0.50 kWh/t por finos +7.6 pts y F80 -19.9 mm (efecto medido con ±60 % de error; la cámara cambia de nivel entre trimestres: usar cambios cerca del valor actual)",
+   "SAG2: CE: Axb no entra (coeficiente varía ±51.0 % entre campañas)",
+   "SAG2: CE: BWI no entra (coeficiente varía ±146.0 % entre campañas)",
+   "SAG1: optimizador de planta conectado (objetivo 3,300 t/h); con el hopper sobre 78 % recorta su objetivo de TPH",
+   "SAG2: optimizador de planta conectado (objetivo 3,300 t/h); con el hopper sobre 78 % recorta su objetivo de TPH",
+   "Hopper llega al 84 % en ~7.3 h"
+  ],
+  "Muy duro · 1 chancadora": [
+   "SAG2: CE: Axb no entra (coeficiente varía ±51.0 % entre campañas)",
+   "SAG2: CE: BWI no entra (coeficiente varía ±146.0 % entre campañas)"
+  ],
+  "Muy duro · grueso · 1 chancadora": [
+   "SAG1: Granulometría: CE +0.37 kWh/t por finos -3.4 pts y F80 +11.7 mm (efecto medido con ±60 % de error; la cámara cambia de nivel entre trimestres: usar cambios cerca del valor actual)",
+   "SAG2: Granulometría: CE +0.50 kWh/t por finos -7.6 pts y F80 +20.1 mm (efecto medido con ±60 % de error; la cámara cambia de nivel entre trimestres: usar cambios cerca del valor actual)",
+   "SAG2: CE: Axb no entra (coeficiente varía ±51.0 % entre campañas)",
+   "SAG2: CE: BWI no entra (coeficiente varía ±146.0 % entre campañas)"
+  ]
+ }
+}

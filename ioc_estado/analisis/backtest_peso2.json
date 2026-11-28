@@ -1,0 +1,208 @@
+{
+ "SAG1": {
+  "horas_prueba": 13231,
+  "desde": "2025-03-01 17:00:00",
+  "pct_SAG_manda": 42.2,
+  "Jc_rec_mediana": 27.0,
+  "Jc_real_mediana": 27.5,
+  "w_rec_menos_target_mediana": -12.7,
+  "fuera_DCS_%": 0.0,
+  "validacion_total": {
+   "SAG manda: TPH": {
+    "horas": 5583,
+    "cerca_h": 1268,
+    "lejos_h": 2319,
+    "cerca_menos_lejos": 60.475,
+    "media": 3124.28
+   },
+   "otro manda: kWh/t": {
+    "horas": 7648,
+    "cerca_h": 1838,
+    "lejos_h": 2707,
+    "cerca_menos_lejos": -0.114,
+    "media": 5.13
+   }
+  },
+  "por_campana": {
+   "C5": {
+    "horas": 3910,
+    "Jc_real": 34.6,
+    "Jc_rec": 34.6,
+    "SAG manda: TPH": {
+     "horas": 1234,
+     "cerca_h": 240,
+     "lejos_h": 539,
+     "cerca_menos_lejos": 24.917,
+     "media": 3034.39
+    },
+    "otro manda: kWh/t": {
+     "horas": 2676,
+     "cerca_h": 541,
+     "lejos_h": 1057,
+     "cerca_menos_lejos": 0.027,
+     "media": 5.25
+    }
+   },
+   "C6": {
+    "horas": 4174,
+    "Jc_real": 25.5,
+    "Jc_rec": 25.0,
+    "SAG manda: TPH": {
+     "horas": 1808,
+     "cerca_h": 518,
+     "lejos_h": 592,
+     "cerca_menos_lejos": 66.452,
+     "media": 3150.59
+    },
+    "otro manda: kWh/t": {
+     "horas": 2366,
+     "cerca_h": 621,
+     "lejos_h": 719,
+     "cerca_menos_lejos": -0.098,
+     "media": 5.04
+    }
+   },
+   "C7": {
+    "horas": 4415,
+    "Jc_real": 27.4,
+    "Jc_rec": 26.4,
+    "SAG manda: TPH": {
+     "horas": 2336,
+     "cerca_h": 483,
+     "lejos_h": 1104,
+     "cerca_menos_lejos": 22.899,
+     "media": 3153.08
+    },
+    "otro manda: kWh/t": {
+     "horas": 2079,
+     "cerca_h": 441,
+     "lejos_h": 875,
+     "cerca_menos_lejos": -0.039,
+     "media": 5.13
+    }
+   },
+   "C8": {
+    "horas": 732,
+    "Jc_real": 25.3,
+    "Jc_rec": 25.0,
+    "SAG manda: TPH": {
+     "horas": 205,
+     "cerca_h": 27,
+     "lejos_h": 84,
+     "cerca_menos_lejos": -37.135,
+     "media": 3105.0
+    },
+    "otro manda: kWh/t": {
+     "horas": 527,
+     "cerca_h": 235,
+     "lejos_h": 56,
+     "cerca_menos_lejos": -0.163,
+     "media": 5.02
+    }
+   }
+  }
+ },
+ "SAG2": {
+  "horas_prueba": 12875,
+  "desde": "2025-03-01 17:00:00",
+  "pct_SAG_manda": 32.0,
+  "Jc_rec_mediana": 32.5,
+  "Jc_real_mediana": 33.0,
+  "w_rec_menos_target_mediana": -15.0,
+  "fuera_DCS_%": 0.0,
+  "validacion_total": {
+   "SAG manda: TPH": {
+    "horas": 4116,
+    "cerca_h": 929,
+    "lejos_h": 1455,
+    "cerca_menos_lejos": 39.09,
+    "media": 3171.76
+   },
+   "otro manda: kWh/t": {
+    "horas": 8759,
+    "cerca_h": 1986,
+    "lejos_h": 3034,
+    "cerca_menos_lejos": -0.145,
+    "media": 5.76
+   }
+  },
+  "por_campana": {
+   "C4": {
+    "horas": 1527,
+    "Jc_real": 34.1,
+    "Jc_rec": 32.9,
+    "SAG manda: TPH": {
+     "horas": 109,
+     "cerca_h": 14,
+     "lejos_h": 62,
+     "cerca_menos_lejos": null,
+     "media": 3057.34
+    },
+    "otro manda: kWh/t": {
+     "horas": 1418,
+     "cerca_h": 239,
+     "lejos_h": 557,
+     "cerca_menos_lejos": -0.031,
+     "media": 6.05
+    }
+   },
+   "C5": {
+    "horas": 4698,
+    "Jc_real": 38.5,
+    "Jc_rec": 37.4,
+    "SAG manda: TPH": {
+     "horas": 1728,
+     "cerca_h": 347,
+     "lejos_h": 663,
+     "cerca_menos_lejos": 45.55,
+     "media": 3147.79
+    },
+    "otro manda: kWh/t": {
+     "horas": 2970,
+     "cerca_h": 491,
+     "lejos_h": 1426,
+     "cerca_menos_lejos": -0.129,
+     "media": 5.68
+    }
+   },
+   "C6": {
+    "horas": 4072,
+    "Jc_real": 29.4,
+    "Jc_rec": 29.9,
+    "SAG manda: TPH": {
+     "horas": 1729,
+     "cerca_h": 489,
+     "lejos_h": 455,
+     "cerca_menos_lejos": 46.483,
+     "media": 3215.63
+    },
+    "otro manda: kWh/t": {
+     "horas": 2343,
+     "cerca_h": 626,
+     "lejos_h": 598,
+     "cerca_menos_lejos": 0.018,
+     "media": 5.67
+    }
+   },
+   "C7": {
+    "horas": 2578,
+    "Jc_real": 31.8,
+    "Jc_rec": 31.0,
+    "SAG manda: TPH": {
+     "horas": 550,
+     "cerca_h": 79,
+     "lejos_h": 275,
+     "cerca_menos_lejos": -28.177,
+     "media": 3131.88
+    },
+    "otro manda: kWh/t": {
+     "horas": 2028,
+     "cerca_h": 630,
+     "lejos_h": 453,
+     "cerca_menos_lejos": -0.133,
+     "media": 5.76
+    }
+   }
+  }
+ }
+}

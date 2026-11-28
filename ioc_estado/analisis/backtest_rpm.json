@@ -1,0 +1,257 @@
+{
+ "SAG1": {
+  "horas": 11115,
+  "desde": "2025-04-30 17:00:00",
+  "regimen_%": {
+   "2": 51.5,
+   "0": 42.8,
+   "1": 5.7
+  },
+  "SAG manda: TPH": {
+   "horas": 4760,
+   "rpm_rec_mediana": 8.62,
+   "rpm_real_mediana": 8.93,
+   "rpm_rec_p10_p90": [
+    7.88,
+    9.12
+   ],
+   "Jc_obj_mediana": 25.0,
+   "rpm: cerca − lejos": 39.961,
+   "rpm: h cerca/lejos": [
+    1011,
+    2617
+   ],
+   "rpm+Jc: cerca − lejos": 160.952,
+   "rpm+Jc: h cerca/lejos": [
+    307,
+    1391
+   ],
+   "por_campana": {
+    "C5": [
+     21.95,
+     118,
+     614
+    ],
+    "C6": [
+     52.883,
+     250,
+     966
+    ],
+    "C7": [
+     41.407,
+     602,
+     929
+    ],
+    "C8": [
+     34.95,
+     41,
+     108
+    ]
+   }
+  },
+  "pebbles manda: % pebbles": {
+   "horas": 633,
+   "rpm_rec_mediana": 9.12,
+   "rpm_real_mediana": 8.73,
+   "rpm_rec_p10_p90": [
+    8.12,
+    9.12
+   ],
+   "Jc_obj_mediana": 31.0,
+   "rpm: cerca − lejos": 1.941,
+   "rpm: h cerca/lejos": [
+    105,
+    391
+   ],
+   "rpm+Jc: cerca − lejos": null,
+   "rpm+Jc: h cerca/lejos": [
+    6,
+    312
+   ],
+   "por_campana": {
+    "C6": [
+     1.672,
+     61,
+     132
+    ],
+    "C7": [
+     -0.135,
+     20,
+     219
+    ],
+    "C8": [
+     0.455,
+     23,
+     35
+    ]
+   }
+  },
+  "otro manda: kWh/t": {
+   "horas": 5722,
+   "rpm_rec_mediana": 7.62,
+   "rpm_real_mediana": 8.42,
+   "rpm_rec_p10_p90": [
+    7.12,
+    8.12
+   ],
+   "Jc_obj_mediana": 26.0,
+   "rpm: cerca − lejos": -0.684,
+   "rpm: h cerca/lejos": [
+    416,
+    4436
+   ],
+   "rpm+Jc: cerca − lejos": -0.689,
+   "rpm+Jc: h cerca/lejos": [
+    134,
+    1813
+   ],
+   "por_campana": {
+    "C5": [
+     -0.56,
+     113,
+     1126
+    ],
+    "C6": [
+     -0.871,
+     158,
+     1637
+    ],
+    "C7": [
+     -0.526,
+     100,
+     1392
+    ],
+    "C8": [
+     -0.589,
+     45,
+     281
+    ]
+   }
+  }
+ },
+ "SAG2": {
+  "horas": 10702,
+  "desde": "2025-04-30 17:00:00",
+  "regimen_%": {
+   "2": 57.0,
+   "0": 33.0,
+   "1": 10.0
+  },
+  "SAG manda: TPH": {
+   "horas": 3534,
+   "rpm_rec_mediana": 8.62,
+   "rpm_real_mediana": 8.71,
+   "rpm_rec_p10_p90": [
+    7.88,
+    9.12
+   ],
+   "Jc_obj_mediana": 35.0,
+   "rpm: cerca − lejos": 15.092,
+   "rpm: h cerca/lejos": [
+    602,
+    2046
+   ],
+   "rpm+Jc: cerca − lejos": 59.441,
+   "rpm+Jc: h cerca/lejos": [
+    157,
+    1523
+   ],
+   "por_campana": {
+    "C5": [
+     -10.118,
+     209,
+     848
+    ],
+    "C6": [
+     25.867,
+     323,
+     876
+    ],
+    "C7": [
+     68.913,
+     70,
+     322
+    ]
+   }
+  },
+  "pebbles manda: % pebbles": {
+   "horas": 1068,
+   "rpm_rec_mediana": 8.62,
+   "rpm_real_mediana": 8.67,
+   "rpm_rec_p10_p90": [
+    8.38,
+    8.88
+   ],
+   "Jc_obj_mediana": 29.0,
+   "rpm: cerca − lejos": -0.988,
+   "rpm: h cerca/lejos": [
+    294,
+    336
+   ],
+   "rpm+Jc: cerca − lejos": -0.543,
+   "rpm+Jc: h cerca/lejos": [
+    39,
+    249
+   ],
+   "por_campana": {
+    "C5": [
+     0.87,
+     30,
+     93
+    ],
+    "C6": [
+     -2.472,
+     96,
+     92
+    ],
+    "C7": [
+     -1.07,
+     168,
+     151
+    ]
+   }
+  },
+  "otro manda: kWh/t": {
+   "horas": 6100,
+   "rpm_rec_mediana": 7.62,
+   "rpm_real_mediana": 8.4,
+   "rpm_rec_p10_p90": [
+    7.12,
+    8.12
+   ],
+   "Jc_obj_mediana": 35.0,
+   "rpm: cerca − lejos": -0.549,
+   "rpm: h cerca/lejos": [
+    620,
+    4336
+   ],
+   "rpm+Jc: cerca − lejos": -0.644,
+   "rpm+Jc: h cerca/lejos": [
+    213,
+    2048
+   ],
+   "por_campana": {
+    "C4": [
+     -0.156,
+     31,
+     86
+    ],
+    "C5": [
+     -0.443,
+     312,
+     1575
+    ],
+    "C6": [
+     -0.745,
+     143,
+     1603
+    ],
+    "C7": [
+     -0.607,
+     134,
+     1072
+    ]
+   }
+  }
+ }
+}

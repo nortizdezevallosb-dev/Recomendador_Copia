@@ -1,0 +1,42 @@
+{
+ "names": [
+  "ln_kd0",
+  "ln_kb0",
+  "logit_fc0",
+  "a_R",
+  "b_R",
+  "a_P",
+  "b_A",
+  "c_F",
+  "b_B",
+  "ln_phi_C6",
+  "ln_phi_C7"
+ ],
+ "train": [
+  -2.2013406930525607,
+  -3.066511572546238,
+  -1.5504725256223686,
+  5.249916165080557,
+  1.1581552690260517e-15,
+  -0.024383736564951557,
+  0.08909589669353125,
+  0.007893605399852965,
+  0.026584599003555594,
+  0.07194948973776406,
+  1.9999999999999998
+ ],
+ "trainval": [
+  -2.5308263403574274,
+  -3.1357979521704205,
+  -1.4259117747809706,
+  4.893644093536406,
+  2.823143435924511e-36,
+  -0.01353778275027621,
+  0.07591498932207846,
+  0.005379436010608575,
+  0.023901423474948284,
+  0.07209328246703892,
+  1.0979617135787827
+ ],
+ "nota": "v5 26-sep-2026 \u00b7 SOLO para interpretaci\u00f3n (elasticidades del Por qu\u00e9, What-if y receta). Reajuste de la f\u00edsica de SAG2 con \u03c6 de campa\u00f1a en cotas \u00b13: ln \u03c6_C7 = 1,10 (antes 2,0, pegado a la cota), clasificaci\u00f3n 0,79 en vez de 0,99. Elasticidades en el punto de prueba: velocidad 1,05 (vigente 0,08; emp\u00edrica 1,5), TPH 0,83 (emp\u00edrica 0,9), Axb \u22120,06 (emp\u00edrica \u22120,16). Error horario solo f\u00edsica en prueba 9,3 % (vigente 14,9 %). El servicio de predicci\u00f3n sigue con fisico_SAG2.json porque su GB se entren\u00f3 con esos estados. r_c = 0,25 (el retenido +1/2 medido, 0,5, empeora las elasticidades: no todo lo que vuelve sobre 1/2 pulgada queda en rango pebble)."
+}

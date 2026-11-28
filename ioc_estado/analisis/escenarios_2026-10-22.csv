@@ -1,0 +1,41 @@
+rpm,Axb,chancado,SAG1,SAG1_lim,SAG2,SAG2_lim,total,faja,CE1,CE2,TPHmax1_sin_faja,TPHmax2_sin_faja
+actual,30,CR002 CSS 15,2930,chancado,2995,chancado,5925,1185,4.49,5.62,3329,3402
+actual,30,CR002 CSS 13,2883,chancado,2946,chancado,5829,1160,4.49,5.62,3329,3402
+actual,30,Ambas CSS 15,3002,faja segura,3068,faja segura,6070,1210,4.49,5.62,3329,3402
+actual,30,Ambas CSS 13,3038,faja segura,3105,faja segura,6143,1210,4.49,5.62,3329,3402
+actual,35,CR002 CSS 15,2970,chancado,3010,chancado,5980,1185,4.41,5.56,3390,3436
+actual,35,CR002 CSS 13,2919,chancado,2958,chancado,5877,1160,4.41,5.56,3390,3436
+actual,35,Ambas CSS 15,3053,faja segura,3094,faja segura,6147,1210,4.41,5.56,3390,3436
+actual,35,Ambas CSS 13,3088,faja segura,3130,faja segura,6218,1210,4.41,5.56,3390,3436
+actual,40,CR002 CSS 15,3032,chancado,3055,chancado,6087,1185,4.34,5.51,3440,3466
+actual,40,CR002 CSS 13,2984,chancado,3006,chancado,5990,1160,4.34,5.51,3440,3466
+actual,40,Ambas CSS 15,3112,faja segura,3135,faja segura,6247,1210,4.34,5.51,3440,3466
+actual,40,Ambas CSS 13,3146,faja segura,3170,faja segura,6316,1210,4.34,5.51,3440,3466
+actual,45,CR002 CSS 15,3078,chancado,3094,chancado,6172,1185,4.28,5.47,3474,3492
+actual,45,CR002 CSS 13,3025,chancado,3041,chancado,6066,1160,4.28,5.47,3474,3492
+actual,45,Ambas CSS 15,3166,faja segura,3183,faja segura,6349,1210,4.28,5.47,3474,3492
+actual,45,Ambas CSS 13,3206,faja segura,3222,faja segura,6428,1210,4.28,5.47,3474,3492
+actual,50,CR002 CSS 15,3042,chancado,3049,chancado,6091,1185,4.22,5.43,3507,3515
+actual,50,CR002 CSS 13,2981,chancado,2988,chancado,5969,1160,4.22,5.43,3507,3515
+actual,50,Ambas CSS 15,3147,faja segura,3155,faja segura,6302,1210,4.22,5.43,3507,3515
+actual,50,Ambas CSS 13,3193,faja segura,3201,faja segura,6394,1210,4.22,5.43,3507,3515
++0.2,30,CR002 CSS 15,2628,chancado,2620,chancado,5248,1185,4.49,5.62,3072,3063
++0.2,30,CR002 CSS 13,2587,chancado,2579,chancado,5166,1160,4.49,5.62,3072,3063
++0.2,30,Ambas CSS 15,2702,faja segura,2694,faja segura,5396,1210,4.49,5.62,3072,3063
++0.2,30,Ambas CSS 13,2735,faja segura,2727,faja segura,5462,1210,4.49,5.62,3072,3063
++0.2,35,CR002 CSS 15,2666,chancado,2624,chancado,5290,1185,4.41,5.56,3112,3063
++0.2,35,CR002 CSS 13,2622,chancado,2581,chancado,5203,1160,4.41,5.56,3112,3063
++0.2,35,Ambas CSS 15,2742,faja segura,2699,faja segura,5441,1210,4.41,5.56,3112,3063
++0.2,35,Ambas CSS 13,2776,faja segura,2732,faja segura,5508,1210,4.41,5.56,3112,3063
++0.2,40,CR002 CSS 15,2724,chancado,2656,chancado,5380,1185,4.34,5.51,3176,3096
++0.2,40,CR002 CSS 13,2680,chancado,2613,chancado,5293,1160,4.34,5.51,3176,3096
++0.2,40,Ambas CSS 15,2798,faja segura,2728,faja segura,5526,1210,4.34,5.51,3176,3096
++0.2,40,Ambas CSS 13,2827,faja segura,2756,faja segura,5583,1210,4.34,5.51,3176,3096
++0.2,45,CR002 CSS 15,2755,chancado,2650,chancado,5405,1185,4.28,5.47,3227,3104
++0.2,45,CR002 CSS 13,2712,chancado,2608,chancado,5320,1160,4.28,5.47,3227,3104
++0.2,45,Ambas CSS 15,2828,faja segura,2720,faja segura,5548,1210,4.28,5.47,3227,3104
++0.2,45,Ambas CSS 13,2859,faja segura,2750,faja segura,5609,1210,4.28,5.47,3227,3104
++0.2,50,CR002 CSS 15,2785,chancado,2484,chancado,5269,1185,4.22,5.43,3284,2929
++0.2,50,CR002 CSS 13,2744,chancado,2447,chancado,5191,1160,4.22,5.43,3284,2929
++0.2,50,Ambas CSS 15,2856,faja segura,2547,faja segura,5403,1210,4.22,5.43,3284,2929
++0.2,50,Ambas CSS 13,2887,faja segura,2574,faja segura,5461,1210,4.22,5.43,3284,2929

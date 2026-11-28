@@ -1,0 +1,386 @@
+‎[10/08/26, 1:14:22 a. m.] IOC: CR 001
+• Setting : 15 mm
+• Altura vida remanente de bowl : 388 mm ‎imagen omitida
+‎[10/08/26, 1:14:23 a. m.] IOC: CR 002
+• Setting : 20 mm
+• Altura vida remanente de bowl : 435 mm ‎imagen omitida
+‎[11/08/26, 2:31:00 a. m.] IOC: CR 001
+• Setting : 15.1 mm
+• Altura vida remanente de bowl : 381 mm ‎imagen omitida
+‎[11/08/26, 2:31:00 a. m.] IOC: CR 002
+• Setting : 18.5 mm
+• Altura vida remanente de bowl : 432 mm ‎imagen omitida
+‎[12/08/26, 6:24:13 a. m.] IOC: CR 001
+• Setting : 15 mm
+• Altura vida remanente de bowl : 374 mm ‎imagen omitida
+‎[12/08/26, 6:24:13 a. m.] IOC: CR 002
+• Setting : 18 mm
+• Altura vida remanente de bowl : 427 mm ‎imagen omitida
+‎[13/08/26, 11:55:19 a. m.] IOC: 3220-CR-002 
+Setting 16 mm
+Altura de vida remanente del bowl 412 mm ‎imagen omitida
+‎[13/08/26, 12:04:09 p. m.] IOC: 3220-CR-001 
+Setting  15 mm
+Altura de vida remanente del bowl  362 mm ‎imagen omitida
+‎[14/08/26, 8:42:20 a. m.] IOC: 3220-CR-001 
+Setting 16.1 mm
+Altura de vida remanente del bowl 359 mm ‎imagen omitida
+‎[14/08/26, 8:43:25 a. m.] IOC: Se verifico el setting de la chancadora de pebbles 02 , esta en 18.1 mm ‎imagen omitida
+‎[14/08/26, 10:01:29 a. m.] IOC: 3220-CR-002 
+Setting 16.2 mm
+Altura de vida remanente del bowl 404 mm ‎imagen omitida
+‎[16/08/26, 8:30:45 a. m.] IOC: 3220-CR-002 
+Setting 13.9 mm
+Altura de vida remanente del bowl 380 mm ‎imagen omitida
+‎[16/08/26, 9:00:36 a. m.] IOC: 3220-CR-001 
+Setting 15 mm
+Altura de vida remanente del bowl 346 mm ‎imagen omitida
+‎[17/08/26, 10:07:17 p. m.] IOC: 3220-CR-001 
+Setting 14.9 mm
+Altura de vida remanente del bowl  337 mm ‎imagen omitida
+‎[17/08/26, 10:07:21 p. m.] IOC: 3220-CR-002 
+Setting 14.1 mm
+Altura de vida remanente del bowl  376 mm ‎imagen omitida
+‎[20/08/26, 8:29:34 p. m.] IOC: 3220-CR-001 
+Setting 15.2 mm
+Altura de vida remanente del bowl 324 mm ‎imagen omitida
+‎[20/08/26, 8:29:37 p. m.] IOC: 3220-CR-002 
+Setting 13.1 mm
+Altura de vida remanente del bowl 335 mm ‎imagen omitida
+[27/08/26, 9:15:59 a. m.] IOC: @⁨Filimom⁩ @⁨~Hugo⁩ mejoremos potencia en Chancadoras de pebbles - priorizar la CR001 con setting de 15 mm y operar con taza llena
+‎[27/08/26, 10:53:49 a. m.] IOC: Incremento de vibración en chancadora 1 luego de setting ‎imagen omitida
+‎[29/08/26, 12:32:34 a. m.] IOC: *CR 001*
+* Setting : 15.2 mm
+* Altura vida remanente de bowl : 302 mm ‎imagen omitida
+‎[29/08/26, 12:32:34 a. m.] IOC: *CR 002*
+* Setting : 15 mm
+* Altura vida remanente de bowl : 305 mm ‎imagen omitida
+‎[29/08/26, 7:45:32 a. m.] IOC: Mejoremos la potencia de CR001 - desde las 03:00 am esta baja 720 Kpa  (a medio turno debemos realizar un ajuste de setting nuevamente a 15 mm) ‎imagen omitida
+‎[29/08/26, 1:14:24 p. m.] IOC: 3220-CR-001 
+Setting 15 mm
+Altura de vida remanente del bowl 295 mm ‎imagen omitida
+[29/08/26, 1:15:33 p. m.] IOC: Se realiza ajuste de setting a medio turno CR001 _ 15 mm pebbles.
+‎[31/08/26, 11:38:36 a. m.] IOC: 3220-CR-002 
+Setting 18.8 mm
+Altura de vida remanente del bowl 302 mm ‎imagen omitida
+[1/09/26, 7:49:25 a. m.] IOC: @⁨~gustavotapara⁩ @⁨~Karen Yauri⁩ coordinemos para cerrar setting de CR002 - a  20 mm - tenemos carga circulante de pebbles no esta en equilibro hay mayor generación y menor retorno
+[1/09/26, 7:50:40 a. m.] IOC: Setting al cierre de turno 25 mm
+‎[1/09/26, 9:19:33 a. m.] IOC: 3220-CR-002 
+Setting 19.9 mm
+Altura de vida remanente del bowl 297 mm ‎imagen omitida
+‎[2/09/26, 10:54:12 a. m.] IOC: Condiciones de chancado Pebbles al momento, Nivel de tasa aporx 80%, potencias de 620kw, setting realizado a 20mm ‎imagen omitida
+‎[3/09/26, 11:10:43 p. m.] IOC: 3220-CR-002 
+Setting 28 mm
+Altura de vida remanente del bowl 298 mm ‎imagen omitida
+‎[4/09/26, 6:23:20 a. m.] IOC: 3220-CR-002 
+Setting 24.1 mm
+Altura de vida remanente del bowl 292 mm ‎imagen omitida
+‎[4/09/26, 9:00:50 p. m.] IOC: 3220-CR-002 
+Setting 18 mm
+Altura de vida remanente del bowl 277 mm ‎imagen omitida
+‎[4/09/26, 11:47:30 p. m.] IOC: 3220-CR-002 
+Setting 16.2 mm
+Altura de vida remanente del bowl  275 mm ‎imagen omitida
+‎[5/09/26, 8:26:02 p. m.] IOC: 3220-CR-002 
+Setting 16 mm
+Altura de vida remanente del bowl 270 mm ‎imagen omitida
+‎[5/09/26, 10:20:46 p. m.] IOC: 3220-CR-001 
+Setting 20.2 mm
+Altura de vida remanente del bowl 497 mm ‎imagen omitida
+‎[6/09/26, 10:54:33 a. m.] IOC: *CR 001*
+*Setting: 19 mm
+*Altura vida remanente de bowl: 495 mm ‎imagen omitida
+‎[6/09/26, 10:54:34 a. m.] IOC: *CR 002*
+*Setting: 16.3 mm
+*Altura vida remanente de bowl: 268 mm ‎imagen omitida
+‎[10/09/26, 12:15:29 p. m.] IOC: @⁨~Hugo⁩ @⁨~Edwin Davila⁩ cunato esta setting de CR002  ?  nivel de cavidad bajo 2% ‎imagen omitida
+‎[11/09/26, 12:44:47 a. m.] IOC: *CR 001*
+*Setting: 18.1 mm
+*Altura vida remanente de bowl: 483 mm ‎imagen omitida
+‎[11/09/26, 12:44:47 a. m.] IOC: *CR 002*
+*Setting: 19.3 mm
+*Altura vida remanente de bowl: 487 mm ‎imagen omitida
+‎[11/09/26, 9:27:17 p. m.] IOC: *CR 001*
+*Setting: 18 mm
+*Altura vida remanente de bowl: 480 mm ‎imagen omitida
+‎[11/09/26, 11:52:53 p. m.] IOC: *CR 002*
+*Setting: 18 mm
+*Altura vida remanente de bowl: 479 mm ‎imagen omitida
+‎[12/09/26, 11:38:41 p. m.] IOC: *CR 001*
+*Setting: 18.1 mm
+*Altura vida remanente de bowl: 477 mm ‎imagen omitida
+‎[12/09/26, 11:38:41 p. m.] IOC: *CR 002*
+*Setting: 17 mm
+*Altura vida remanente de bowl: 473 mm ‎imagen omitida
+[13/09/26, 4:11:13 p. m.] IOC: Setting Chancado Primario
+‎[13/09/26, 10:31:10 p. m.] IOC: *CR 001*
+*Setting: 17.5 mm
+*Altura vida remanente de bowl: 475 mm ‎imagen omitida
+‎[13/09/26, 10:31:11 p. m.] IOC: *CR 002*
+*Setting: 16.5 mm
+*Altura vida remanente de bowl: 461 mm ‎imagen omitida
+‎[14/09/26, 9:40:54 a. m.] IOC: 3220-CR-001
+Setting 18.1 mm
+Altura de vida remanente del bowl 473 mm ‎imagen omitida
+‎[14/09/26, 9:40:58 a. m.] IOC: 3220-CR-002
+Setting 15.7 mm
+Altura de vida remanente del bowl 459 mm ‎imagen omitida
+‎[15/09/26, 9:01:35 a. m.] IOC: 3220-CR-001
+Setting 18.2 mm
+Altura de vida remanente del bowl 471 mm ‎imagen omitida
+‎[15/09/26, 9:01:38 a. m.] IOC: 3220-CR-002
+Setting 15.7 mm
+Altura de vida remanente del bowl 452 mm ‎imagen omitida
+‎[16/09/26, 8:05:00 a. m.] IOC: *3220-CR-002*
+Setting 15.6 mm
+Altura de vida remanente del bowl 442 mm ‎imagen omitida
+‎[16/09/26, 11:47:02 a. m.] IOC: *3220-CR-002*
+Setting 20.1 mm
+Altura de vida remanente del bowl 455 mm ‎imagen omitida
+‎[17/09/26, 9:51:50 a. m.] IOC: *3220-CR-002*
+Setting 20.2 mm
+Altura de vida remanente del bowl 445 mm ‎imagen omitida
+‎[18/09/26, 9:04:53 p. m.] IOC: *3220-CR-001*
+Setting 18.0 mm
+Altura de vida remanente del bowl 473 mm ‎imagen omitida
+‎[18/09/26, 9:04:58 p. m.] IOC: *3220-CR-002*
+Setting 16.1 mm
+Altura de vida remanente del bowl 427 mm ‎imagen omitida
+‎[19/09/26, 3:39:20 a. m.] IOC: *3220-CR-002*
+Setting 15.7 mm
+Altura de vida remanente del bowl 424 mm ‎imagen omitida
+‎[19/09/26, 9:17:31 p. m.] IOC: *3220-CR-001*
+Setting        = 18.2 mm
+Altura bowl = 472 mm ‎imagen omitida
+‎[19/09/26, 9:17:39 p. m.] IOC: *3220-CR-002*
+Setting        = 15.5 mm
+Altura bowl = 416 mm ‎imagen omitida
+‎[20/09/26, 9:21:36 p. m.] IOC: *3220-CR-001*
+Setting        = 18.0 mm
+Altura bowl = 465 mm ‎imagen omitida
+‎[20/09/26, 9:21:42 p. m.] IOC: *3220-CR-002*
+Setting        = 15.7 mm
+Altura bowl = 406 mm ‎imagen omitida
+‎[21/09/26, 8:34:17 p. m.] IOC: *3220-CR-002*
+Setting        = 15.6 mm
+Altura bowl = 396 mm ‎imagen omitida
+‎[21/09/26, 8:34:28 p. m.] IOC: *3220-CR-001*
+Setting        = 18.0 mm
+Altura bowl = 465 mm ‎imagen omitida
+‎[22/09/26, 4:29:53 p. m.] IOC: CR 002
+*Setting: 15 mm
+*Altura vida remanente de bowl: 395 mm ‎imagen omitida
+‎[22/09/26, 4:29:53 p. m.] IOC: CR 001
+*Setting: 18 mm
+*Altura vida remanente de bowl: 464 mm ‎imagen omitida
+‎[24/09/26, 5:33:56 p. m.] IOC: *CR 001*
+*Setting: 18.2 mm
+*Altura vida remanente de bowl: 464mm ‎imagen omitida
+‎[24/09/26, 5:33:57 p. m.] IOC: *CR 002*
+*Setting: 15.5 mm
+*Altura vida remanente de bowl: 380 mm ‎imagen omitida
+‎[25/09/26, 11:55:45 a. m.] IOC: CR 001
+*Setting: 18 mm
+*Altura vida remanente de bowl: 459 mm ‎imagen omitida
+‎[25/09/26, 11:55:46 a. m.] IOC: CR 002
+*Setting: 15.5 mm
+*Altura vida remanente de bowl: 368 mm ‎imagen omitida
+‎[27/09/26, 6:42:51 a. m.] IOC: *CR 001*
+*Setting: 19 mm
+*Altura vida remanente de bowl: 456 mm ‎imagen omitida
+‎[27/09/26, 11:51:43 p. m.] IOC: *CR 001*
+*Setting: 20.5 mm
+*Altura vida remanente de bowl: 454 mm ‎imagen omitida
+‎[29/09/26, 8:00:24 a. m.] IOC: Curso Trabajos en altura.pptx ‎documento omitido
+‎[30/09/26, 9:26:43 a. m.] IOC: *3220-CR-001*
+Setting        = 21.0 mm
+Altura bowl = 435 mm ‎imagen omitida
+‎[1/10/26, 8:53:58 a. m.] IOC: *3220-CR-001*
+Setting        = 20.0 mm
+Altura bowl = 427 mm ‎imagen omitida
+‎[6/10/26, 12:39:35 a. m.] IOC: *3220-CR-001*
+Setting        = 27.5 mm
+Altura bowl = 514 mm.
+Se inicia con el procedimiento de endurecimiento de forros de head y bowl de la chancadora. ‎imagen omitida
+‎[6/10/26, 11:07:58 p. m.] IOC: *3220-CR-001*
+Setting        = 25.0mm
+Altura bowl = 507 mm.
+Se continúa el procedimiento de endurecimiento de forros de head y bowl de la chancadora. 75% de amperaje ‎imagen omitida
+‎[7/10/26, 1:30:57 a. m.] IOC: *3220-CR-001*
+Setting        = 23.0mm
+Altura bowl = 505 mm.
+Se continúa el procedimiento de endurecimiento de forros de head y bowl de la chancadora. ‎imagen omitida
+‎[7/10/26, 8:14:05 p. m.] IOC: *3220-CR-001*
+Setting        = 20.0mm
+Altura bowl = 500 mm. ‎imagen omitida
+‎[8/10/26, 12:32:14 p. m.] IOC: CR 002
+*Setting: 30.5 mm
+*Altura vida remanente de bowl: 515 mm
+
+
+Cr2 trabajando al 50% de amperaje ‎imagen omitida
+‎[8/10/26, 2:08:59 p. m.] IOC: *CR 001*
+*Setting: 20.1 mm
+*Altura vida remanente de bowl: 496 mm ‎imagen omitida
+‎[8/10/26, 4:52:44 p. m.] IOC: CR 001
+*Setting: 19 mm
+*Altura vida remanente de bowl: 494 mm ‎imagen omitida
+‎[9/10/26, 11:19:13 a. m.] IOC: CR 001
+*Setting: 18.5 mm
+*Altura vida remanente de bowl: 493 mm ‎imagen omitida
+‎[9/10/26, 11:19:13 a. m.] IOC: CR 002
+*Setting: 24.8 mm
+*Altura vida remanente de bowl: 503 mm ‎imagen omitida
+[10/10/26, 12:59:52 p. m.] IOC: @⁨~Hoover⁩ setting de chanacoras de pebbles ??
+[10/10/26, 1:12:27 p. m.] IOC: La chancadora 2 esta con alta velocidad del feeder y no sube la potencia, vamos a ajustar el setting para subir potencia
+‎[11/10/26, 3:19:12 p. m.] IOC: CR 001
+*Setting: 18.8 mm
+*Altura vida remanente de bowl: 493 mm ‎imagen omitida
+‎[11/10/26, 3:19:13 p. m.] IOC: *CR 002*
+*Setting: 21 mm
+*Altura vida remanente de bowl: 487 mm ‎imagen omitida
+‎[12/10/26, 10:23:44 p. m.] IOC: *CR 001*
+*Setting: 17.3 mm
+*Altura vida remanente de bowl: 486 mm ‎imagen omitida
+‎[12/10/26, 10:23:44 p. m.] IOC: *CR 002*
+*Setting: 17.6 mm
+*Altura vida remanente de bowl: 474 mm ‎imagen omitida
+‎[13/10/26, 10:16:55 p. m.] IOC: *CR 001*
+*Setting: 16.5 mm
+*Altura vida remanente de bowl: 484 mm ‎imagen omitida
+‎[13/10/26, 10:16:55 p. m.] IOC: *CR 002*
+*Setting: 16.4 mm
+*Altura vida remanente de bowl: 465 mm ‎imagen omitida
+‎[15/10/26, 12:33:18 a. m.] IOC: *CR 001*
+*Setting: 16.1 mm
+*Altura vida remanente de bowl: 476 mm ‎imagen omitida
+‎[15/10/26, 12:33:18 a. m.] IOC: *CR 002*
+*Setting: 16 mm
+*Altura vida remanente de bowl: 457 mm ‎imagen omitida
+‎[16/10/26, 8:21:45 a. m.] IOC: *3220-CR-002*
+Setting        = 16.2mm
+Altura bowl = 443 mm. ‎imagen omitida
+‎[16/10/26, 8:21:50 a. m.] IOC: *3220-CR-001*
+Setting        = 15.3mm
+Altura bowl = 465 mm. ‎imagen omitida
+‎[17/10/26, 8:44:10 a. m.] IOC: *3220-CR-001*
+Setting        = 15.3mm
+Altura bowl = 462 mm. ‎imagen omitida
+‎[17/10/26, 8:44:10 a. m.] IOC: *3220-CR-002*
+Setting        = 16.1mm
+Altura bowl = 432mm. ‎imagen omitida
+‎[18/10/26, 8:29:29 a. m.] IOC: *3220-CR-001*
+Setting        = 15.7mm
+Altura bowl = 458mm. ‎imagen omitida
+‎[18/10/26, 8:29:29 a. m.] IOC: *3220-CR-002*
+Setting        = 15.4mm.
+Altura bowl = 421mm. ‎imagen omitida
+‎[18/10/26, 2:50:08 p. m.] IOC: *3220-CR-001*
+Setting        = 15.0mm
+Altura bowl = 457mm. ‎imagen omitida
+‎[20/10/26, 8:37:28 p. m.] IOC: *3220-CR-001*
+Setting        = 15.4mm
+Altura bowl = 456mm. ‎imagen omitida
+‎[20/10/26, 8:37:28 p. m.] IOC: *3220-CR-002*
+Setting        = 15.3mm
+Altura bowl = 401mm. ‎imagen omitida
+‎[21/10/26, 8:33:22 p. m.] IOC: *3220-CR-001*
+Setting        = 15.5mm
+Altura bowl = 453mm. ‎imagen omitida
+‎[21/10/26, 8:33:22 p. m.] IOC: *3220-CR-002*
+Setting        = 15.1mm
+Altura bowl = 396mm. ‎imagen omitida
+‎[22/10/26, 8:54:21 p. m.] IOC: *3220-CR-001*
+Setting        = 15.4mm
+Altura bowl = 449mm. ‎imagen omitida
+‎[22/10/26, 8:54:22 p. m.] IOC: *3220-CR-002*
+Setting        = 15.5mm
+Altura bowl = 387mm. ‎imagen omitida
+‎[24/10/26, 10:10:53 a. m.] IOC: *CR 001*
+*Setting: 14 mm
+*Altura vida remanente de bowl: 444 mm ‎imagen omitida
+‎[24/10/26, 10:10:53 a. m.] IOC: *CR 002*
+*Setting: 15 mm
+*Altura vida remanente de bowl: 376 mm ‎imagen omitida
+‎[25/10/26, 1:07:53 p. m.] IOC: *CR 001*
+*Setting: 15 mm
+*Altura vida remanente de bowl: 441 mm ‎imagen omitida
+‎[25/10/26, 1:07:54 p. m.] IOC: *CR 002*
+*Setting: 15.1 mm
+*Altura vida remanente de bowl: 367 mm ‎imagen omitida
+‎[26/10/26, 12:54:24 p. m.] IOC: *CR 001*
+*Setting: 15 mm
+*Altura vida remanente de bowl: 441 mm ‎imagen omitida
+‎[26/10/26, 12:54:25 p. m.] IOC: *CR 002*
+*Setting: 15 mm
+*Altura vida remanente de bowl: 360 mm ‎imagen omitida
+‎[27/10/26, 4:58:40 p. m.] IOC: *CR 001*
+*Setting: 15 mm
+*Altura vida remanente de bowl: 437 mm ‎imagen omitida
+‎[27/10/26, 4:58:40 p. m.] IOC: *CR 002*
+*Setting: 15 mm
+*Altura vida remanente de bowl: 351 mm ‎imagen omitida
+‎[28/10/26, 5:51:20 p. m.] IOC: CR 001
+Setting 15 mm
+Altura bowl 436 mm ‎imagen omitida
+‎[28/10/26, 5:51:20 p. m.] IOC: CR 002
+Setting 15.1mm
+Altura bowl 342 mm ‎imagen omitida
+‎[29/10/26, 4:07:57 a. m.] IOC: *CR 001*
+*Setting: 15 mm
+*Altura vida remanente de bowl: 435 mm ‎imagen omitida
+‎[29/10/26, 4:07:58 a. m.] IOC: *CR 002*
+*Setting: 15 mm
+*Altura vida remanente de bowl: 336 mm ‎imagen omitida
+‎[30/10/26, 12:44:39 a. m.] IOC: *CR 001*
+*Setting: 15 mm
+*Altura vida remanente de bowl: 423 mm ‎imagen omitida
+‎[30/10/26, 12:44:39 a. m.] IOC: *CR 002*
+*Setting: 15 mm
+*Altura vida remanente de bowl: 334 mm ‎imagen omitida
+‎[30/10/26, 11:04:29 p. m.] IOC: *CR 001*
+*Setting: 15 mm
+*Altura vida remanente de bowl: 425 mm ‎imagen omitida
+‎[30/10/26, 11:04:30 p. m.] IOC: *CR 002*
+*Setting: 15 mm
+*Altura vida remanente de bowl: 325 mm ‎imagen omitida
+‎[1/11/26, 8:29:21 a. m.] IOC: *3220-CR-001*
+Setting        = 15.1mm
+Altura bowl = 421mm. ‎imagen omitida
+‎[1/11/26, 8:29:22 a. m.] IOC: *3220-CR-002*
+Setting        = 15.0mm
+Altura bowl = 313mm. ‎imagen omitida
+‎[2/11/26, 8:18:23 a. m.] IOC: *3220-CR-001*
+Setting        = 15.1mm
+Altura bowl = 420 mm. ‎imagen omitida
+‎[2/11/26, 8:18:24 a. m.] IOC: *3220-CR-002*
+Setting        = 15.0mm
+Altura bowl = 306 mm. ‎imagen omitida
+‎[3/11/26, 8:56:54 a. m.] IOC: *3220-CR-001*
+Setting        = 15.4mm
+Altura bowl = 420 mm. ‎imagen omitida
+‎[3/11/26, 8:56:54 a. m.] IOC: *3220-CR-002*
+Setting        = 15.0mm
+Altura bowl = 296 mm. ‎imagen omitida
+‎[4/11/26, 8:47:12 a. m.] IOC: *3220-CR-001*
+Setting        = 15.1mm
+Altura bowl = 416 mm. ‎imagen omitida
+‎[4/11/26, 8:47:12 a. m.] IOC: *3220-CR-002*
+Setting        = 15.2mm
+Altura bowl = 288 mm. ‎imagen omitida
+‎[5/11/26, 8:45:21 p. m.] IOC: *3220-CR-001*
+Setting        = 15.6mm
+Altura bowl = 407 mm. ‎imagen omitida
+‎[5/11/26, 8:45:21 p. m.] IOC: *3220-CR-002*
+Setting        = 15.5 mm
+Altura bowl = 276 mm. ‎imagen omitida
+‎[6/11/26, 8:01:08 p. m.] IOC: *3220-CR-001*
+Setting        = 15.6mm
+Altura bowl = 401 mm. ‎imagen omitida
+‎[7/11/26, 2:32:46 p. m.] IOC: A las 13 hrs se setea a 10.70 y a las 14:00 hrs regresan setting a 10.80 ??? @⁨Jhonatan Surco AAQ⁩ reportar estos cambios, motivo. ‎imagen omitida
+‎[7/11/26, 8:53:08 p. m.] IOC: *3220-CR-001*
+Setting        = 15.1 mm
+Altura bowl = 394 mm. ‎imagen omitida
+‎[7/11/26, 8:53:08 p. m.] IOC: *3220-CR-002*
+Setting        = 28.0mm
+Altura bowl = 514  mm. ‎imagen omitida

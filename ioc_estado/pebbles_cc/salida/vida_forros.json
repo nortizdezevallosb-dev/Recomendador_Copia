@@ -1,0 +1,70 @@
+{
+ "CR001": {
+  "aviso_H": "H medido 394 mm vs 294 mm con desgaste típico: esta campaña se desgasta al 94 % del ritmo típico por MWh (más lento); manda el ritmo de la campaña",
+  "H_esperado_energia": 294,
+  "inicio_campana": "2026-10-06",
+  "H0": 514.0,
+  "H_ultimo": 394.0,
+  "H_ultimo_fecha": "2026-11-07",
+  "H_estimado_hoy": 299,
+  "MWh_al_ultimo_H": 251,
+  "MWh_campana": 538,
+  "ritmo_7d_MWh_dia": 11.3,
+  "escenarios": {
+   "campaña en curso": {
+    "a": 1.36,
+    "MWh_vida": 613,
+    "MWh_restantes": 75,
+    "fecha_ritmo_7d": "2026-12-05",
+    "fecha_si_opera_sola": "2026-12-03"
+   },
+   "típico de la chancadora": {
+    "a": 1.44,
+    "MWh_vida": 591,
+    "MWh_restantes": 54,
+    "fecha_ritmo_7d": "2026-12-03",
+    "fecha_si_opera_sola": "2026-12-01"
+   }
+  },
+  "a_campanas_previas": [
+   1.45,
+   1.44,
+   1.09
+  ]
+ },
+ "CR002": {
+  "aviso_H": "forros nuevos desde 07-Nov 14:24 (registro IOC), H0 514 mm: ritmo típico hasta tener 5 alturas medidas",
+  "H_esperado_energia": 345,
+  "inicio_campana": "2026-11-07",
+  "H0": 514.0,
+  "H_ultimo": 514.0,
+  "H_ultimo_fecha": "2026-11-07",
+  "H_estimado_hoy": 345,
+  "MWh_al_ultimo_H": 0,
+  "MWh_campana": 252,
+  "ritmo_7d_MWh_dia": 12.2,
+  "escenarios": {
+   "campaña en curso": {
+    "a": 2.03,
+    "MWh_vida": 386,
+    "MWh_restantes": 133,
+    "fecha_ritmo_7d": "2026-12-09",
+    "fecha_si_opera_sola": "2026-12-06"
+   },
+   "típico de la chancadora": {
+    "a": 2.03,
+    "MWh_vida": 386,
+    "MWh_restantes": 133,
+    "fecha_ritmo_7d": "2026-12-09",
+    "fecha_si_opera_sola": "2026-12-06"
+   }
+  },
+  "a_campanas_previas": [
+   17.36,
+   2.16,
+   2.03,
+   1.31,
+   1.52
+  ]
+ }
+}

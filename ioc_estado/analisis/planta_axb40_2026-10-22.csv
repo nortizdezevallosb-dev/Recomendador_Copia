@@ -1,0 +1,5 @@
+escenario,total_hoy,manda_hoy,E1,E2,peb1,peb2,faja,hopper_pct_h,opt_total,opt_SAG1,opt_SAG2,opt_manda
+actual,6611.0,energía SAG1,3363.0,3351.0,628.0,537.0,1144.0,-1.9,6700.0,3350.0,3350.0,energía SAG2
+Axb 35 · fina,6611.0,hopper 80 %,3691.0,3679.0,674.0,619.0,1272.0,9.8,6125.0,3300.0,2825.0,faja (trip − 190)
+Axb 30 · fina,6611.0,hopper 80 %,3631.0,3679.0,680.0,618.0,1278.0,10.3,6075.0,3300.0,2775.0,faja (trip − 190)
+Axb 30 · gruesa,6611.0,energía SAG2,3090.0,3070.0,592.0,448.0,1019.0,-11.1,6125.0,3075.0,3050.0,energía SAG1

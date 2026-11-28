@@ -1,0 +1,422 @@
+rezago_ancla_h: 1
+ancla: ancla.json
+retraso_balanza_min: 7
+ventana_min: 300
+calentamiento_min: 120
+tope_minutos_motor: 180
+historian: QVC-PHD-MES
+datasource_publicacion: IOC Modelos
+prefijo_publicacion: IOC.PEB.SAG{L}
+mineral_desde: IOC.PILE31
+mineral_proyeccion_max_min: 60
+modelos:
+  SAG1:
+    gb: modelo_HIBR_v4_SAG1.joblib          # v4 2026-09-26 (v3 en modelos/v3/)
+    filtrar_picos_tph: true
+    fisico: fisico_SAG1.json
+    campana: C8          # 2026-10-22: relineo 05-oct (antes C6 = etiqueta de entrenamiento de la campaña anterior)
+    pila: false
+    z_ref:
+      peso:
+      - 995.7466430664062
+      - 62.2530517578125
+      axb:
+      - 49.285919189453125
+      - 11.393808364868164
+      bolas:
+      - 310.2794189453125
+      - 55.15448760986328
+      finos:
+      - 42.30078125
+      - 7.330811023712158
+    features:
+    - lTPH
+    - lRPM
+    - lAguaTPH
+    - lImp
+    - Peso
+    - giro
+    - lTPH_m15
+    - lTPH_m60
+    - lTPH_d15
+    - lRPM_m15
+    - lRPM_m60
+    - lRPM_d15
+    - lAguaTPH_m15
+    - lAguaTPH_m60
+    - lAguaTPH_d15
+    - lImp_m15
+    - lImp_m60
+    - lImp_d15
+    - Peso_m15
+    - Peso_m60
+    - Peso_d15
+    - lAxb
+    - Cu
+    - CuS
+    - CuCN
+    - Cpy
+    - Cc
+    - Cao
+    - Mont
+    - Py
+    - lRPM_0
+    - lRPM_l1
+    - lRPM_l2
+    - lRPM_l3
+    - lRPM_l5
+    - lRPM_l8
+    - lRPM_l12
+    - lRPM_l20
+    - lRPM_l30
+    - lRPM_d1
+    - lRPM_d3
+    - lRPM_d5
+    - lRPM_d10
+    - lRPM_dev30
+    - Peso_0
+    - Peso_l1
+    - Peso_l2
+    - Peso_l3
+    - Peso_l5
+    - Peso_l8
+    - Peso_l12
+    - Peso_l20
+    - Peso_l30
+    - Peso_d1
+    - Peso_d3
+    - Peso_d5
+    - Peso_d10
+    - Peso_dev30
+    - lPot_0
+    - lPot_l1
+    - lPot_l2
+    - lPot_l3
+    - lPot_l5
+    - lPot_l8
+    - lPot_l12
+    - lPot_l20
+    - lPot_l30
+    - lPot_d1
+    - lPot_d3
+    - lPot_d5
+    - lPot_d10
+    - lPot_dev30
+    - lAgua_0
+    - lAgua_l1
+    - lAgua_l2
+    - lAgua_l3
+    - lAgua_l5
+    - lAgua_l8
+    - lAgua_l12
+    - lAgua_l20
+    - lAgua_l30
+    - lAgua_d1
+    - lAgua_d3
+    - lAgua_d5
+    - lAgua_d10
+    - lAgua_dev30
+    - lTPH_0
+    - lTPH_l1
+    - lTPH_l2
+    - lTPH_l3
+    - lTPH_l5
+    - lTPH_l8
+    - lTPH_l12
+    - lTPH_l20
+    - lTPH_l30
+    - lTPH_d1
+    - lTPH_d3
+    - lTPH_d5
+    - lTPH_d10
+    - lTPH_dev30
+    - lImp_0
+    - lImp_l1
+    - lImp_l2
+    - lImp_l3
+    - lImp_l5
+    - lImp_l8
+    - lImp_l12
+    - lImp_l20
+    - lImp_l30
+    - lImp_d1
+    - lImp_d3
+    - lImp_d5
+    - lImp_d10
+    - lImp_dev30
+    - ZV_Agua
+    - Trommel_Agua
+    - min_desde_arranque
+    - min_desde_cambio_rpm
+    - bombas_min
+    - bombas_min_m15
+    - bombas_sum
+    - n_feeders_linea
+    - n_feeders_linea_m15
+    - otra_linea_parada
+    - bolas_kg_24h
+    - bolas_kg_7d
+    - bolas_gpt_7d
+    - bolas_exceso_gpt
+    - bolas_min_desde_recarga
+    - vaiven
+    - cortes60
+    - pila_baja
+    - deficit_kt
+    - pos_ext
+    - fen_log
+    - M_log
+    - kd
+    - kb
+    - clasif
+    - fc
+    inicio_campana: 2026-03-16 19:00
+  SAG2:
+    gb: modelo_HIBR_v4_SAG2.joblib          # v4 2026-09-26 (v3 en modelos/v3/)
+    filtrar_picos_tph: true
+    fisico: fisico_SAG2.json
+    campana: C7
+    pila: true
+    z_ref:
+      peso:
+      - 847.8563232421875
+      - 75.55635070800781
+      axb:
+      - 49.38307189941406
+      - 11.41001033782959
+      bolas:
+      - 255.40399169921875
+      - 72.54642486572266
+      finos:
+      - 36.924049377441406
+      - 7.973108291625977
+    features:
+    - lTPH
+    - lRPM
+    - lAguaTPH
+    - lImp
+    - Peso
+    - giro
+    - lTPH_m15
+    - lTPH_m60
+    - lTPH_d15
+    - lRPM_m15
+    - lRPM_m60
+    - lRPM_d15
+    - lAguaTPH_m15
+    - lAguaTPH_m60
+    - lAguaTPH_d15
+    - lImp_m15
+    - lImp_m60
+    - lImp_d15
+    - Peso_m15
+    - Peso_m60
+    - Peso_d15
+    - lAxb
+    - Cu
+    - CuS
+    - CuCN
+    - Cpy
+    - Cc
+    - Cao
+    - Mont
+    - Py
+    - edad_pila
+    - nivel_pila
+    - lRPM_0
+    - lRPM_l1
+    - lRPM_l2
+    - lRPM_l3
+    - lRPM_l5
+    - lRPM_l8
+    - lRPM_l12
+    - lRPM_l20
+    - lRPM_l30
+    - lRPM_d1
+    - lRPM_d3
+    - lRPM_d5
+    - lRPM_d10
+    - lRPM_dev30
+    - Peso_0
+    - Peso_l1
+    - Peso_l2
+    - Peso_l3
+    - Peso_l5
+    - Peso_l8
+    - Peso_l12
+    - Peso_l20
+    - Peso_l30
+    - Peso_d1
+    - Peso_d3
+    - Peso_d5
+    - Peso_d10
+    - Peso_dev30
+    - lPot_0
+    - lPot_l1
+    - lPot_l2
+    - lPot_l3
+    - lPot_l5
+    - lPot_l8
+    - lPot_l12
+    - lPot_l20
+    - lPot_l30
+    - lPot_d1
+    - lPot_d3
+    - lPot_d5
+    - lPot_d10
+    - lPot_dev30
+    - lAgua_0
+    - lAgua_l1
+    - lAgua_l2
+    - lAgua_l3
+    - lAgua_l5
+    - lAgua_l8
+    - lAgua_l12
+    - lAgua_l20
+    - lAgua_l30
+    - lAgua_d1
+    - lAgua_d3
+    - lAgua_d5
+    - lAgua_d10
+    - lAgua_dev30
+    - lTPH_0
+    - lTPH_l1
+    - lTPH_l2
+    - lTPH_l3
+    - lTPH_l5
+    - lTPH_l8
+    - lTPH_l12
+    - lTPH_l20
+    - lTPH_l30
+    - lTPH_d1
+    - lTPH_d3
+    - lTPH_d5
+    - lTPH_d10
+    - lTPH_dev30
+    - lImp_0
+    - lImp_l1
+    - lImp_l2
+    - lImp_l3
+    - lImp_l5
+    - lImp_l8
+    - lImp_l12
+    - lImp_l20
+    - lImp_l30
+    - lImp_d1
+    - lImp_d3
+    - lImp_d5
+    - lImp_d10
+    - lImp_dev30
+    - ZV_Agua
+    - Trommel_Agua
+    - min_desde_arranque
+    - min_desde_cambio_rpm
+    - bombas_min
+    - bombas_min_m15
+    - bombas_sum
+    - n_feeders_linea
+    - n_feeders_linea_m15
+    - otra_linea_parada
+    - bolas_kg_24h
+    - bolas_kg_7d
+    - bolas_gpt_7d
+    - bolas_exceso_gpt
+    - bolas_min_desde_recarga
+    - vaiven
+    - cortes60
+    - pila_baja
+    - deficit_kt
+    - pos_ext
+    - fen_log
+    - M_log
+    - kd
+    - kb
+    - clasif
+    - fc
+    inicio_campana: 2026-07-08 12:00
+parquet_pruebas: /mnt/user-data/outputs/mina_planta_parrillas_1min.parquet
+r_c_por_linea:
+  SAG1: 0.25     # se mantiene: con r medido (0.12) empeora la respuesta a escalones (22 -> 36 t/h); C8 con parrillas nuevas recircula más
+  SAG2: 0.193    # 2026-10-22: medido (k 0.350 x f13 0.55); fisico_SAG2.json con logit_fc0 compensado. Antes 0.25
+nota_r_c: 'r_c común 0.25: fracción del retorno que vuelve a rango pebble (>13 mm). Supuesto acotado 0.15-0.50 por CSS (12-20 mm) y zaranda de 13 mm; respaldado por paradas de chancado (0.18) y diferencia
+  entre líneas (~0.30). No depende de mediciones inexistentes.'
+dias_siembra_ancla: 3
+nota_campana: Etiquetas internas del entrenamiento (Bradken). En la numeración de Johan, SAG1 C6 = C7 actual.
+nota_f_c: 'f_c común 0.12 en ambas líneas: el mismo stockpile alimenta a los dos SAG, así que la diferencia entre molinos vive en la descarga (k_d), no en la fracción crítica del fresco.'
+tags:
+  SAG1:
+    TPH: PCS.P.ML1_ALIMENTACION.3140WIT118.PV.PV_OUT.VALUE
+    RPM: PCS.P.ML1_SM.3210MI001.MILLDRIVE.RBKOUT.VALUE
+    Peso: PCS.P.ML1_SM.3210WI200.PV.PV_OUT.VALUE
+    Potencia: PCS.P.ML1_SM.3210MI001.MILLDRIVE.POWER.VALUE
+    Agua: PCS.P.ML1_SM.3210FIC071.PID.PV.VALUE
+    Impactos: PCS.P.ML1_SM.3210AI078F.PV.PV_OUT.VALUE
+    P80: PCS.P.ML1_ALIMENTACION.3140AI124AH24.PV.VALUE
+    Finos: PCS.P.ML1_ALIMENTACION.3140AI124AH20.PV.VALUE
+    Torque: PCS.P.ML1_SM.3210MI001.MILLDRIVE.TORQUE.VALUE
+    ZV: PCS.P.ML1_ALIMENTACION.3220WIT018S1.PV.PV_OUT.VALUE
+    Retorno: PCS.P.CPE_RETORNO.3220WIT149.PV.PV_OUT.VALUE
+    ZV_Agua: PCS.P.ML1_DESCARGA.3210FIC074.PID.PV.VALUE
+    Trommel_Agua: PCS.P.ML1_DESCARGA.3210FIT073.PV.PV_OUT.VALUE
+    otra_RPM: PCS.P.ML2_SM.3210MI002.MILLDRIVE.RBKOUT.VALUE
+    bomba1: PCS.P.ML1_DESCARGA.3210FIT604.PV.PV_OUT.VALUE
+    bomba2: PCS.P.ML1_DESCARGA.3210FIT624.PV.PV_OUT.VALUE
+    bomba3: PCS.P.ML2_DESCARGA.3210FIT704.PV.PV_OUT.VALUE
+    bomba4: PCS.P.ML2_DESCARGA.3210FIT724.PV.PV_OUT.VALUE
+    feeder1: PCS.P.ML1_ALIMENTACION.3140FE001.DRV.RBKOUT.VALUE
+    feeder2: PCS.P.ML1_ALIMENTACION.3140FE002.DRV.RBKOUT.VALUE
+    feeder3: PCS.P.ML1_ALIMENTACION.3140FE003.DRV.RBKOUT.VALUE
+    feeder4: PCS.P.ML1_ALIMENTACION.3140FE004.DRV.RBKOUT.VALUE
+    runstop1: DOM.P.ML1_ALIMENTACION.3140FE001.DRV.STATUS1.HLT
+    runstop2: DOM.P.ML1_ALIMENTACION.3140FE002.DRV.STATUS1.HLT
+    runstop3: DOM.P.ML1_ALIMENTACION.3140FE003.DRV.STATUS1.HLT
+    runstop4: DOM.P.ML1_ALIMENTACION.3140FE004.DRV.STATUS1.HLT
+    totalizador_bolas: PCS.P.ML1_ALIMENTACION.3210QFQIC961.TOT.CS
+  SAG2:
+    TPH: PCS.P.ML2_ALIMENTACION.3140WIT318.PV.PV_OUT.VALUE
+    RPM: PCS.P.ML2_SM.3210MI002.MILLDRIVE.RBKOUT.VALUE
+    Peso: PCS.P.ML2_SM.3210WI363.PV.PV_OUT.VALUE
+    Potencia: PCS.P.ML2_SM.3210MI002.MILLDRIVE.POWER.VALUE
+    Agua: PCS.P.ML2_SM.3210FIC171.PID.PV.VALUE
+    Impactos: PCS.P.ML2_SM.3210AI178F.PV.PV_OUT.VALUE
+    P80: PCS.P.ML2_ALIMENTACION.3140AI341AH24.PV.VALUE
+    Finos: PCS.P.ML2_ALIMENTACION.3140AI341AH20.PV.VALUE
+    Torque: PCS.P.ML2_SM.3210MI002.MILLDRIVE.TORQUE.VALUE
+    ZV: PCS.P.ML2_ALIMENTACION.3220WIT018S2.PV.PV_OUT.VALUE
+    Retorno: PCS.P.CPE_RETORNO.3220WIT178.PV.PV_OUT.VALUE
+    ZV_Agua: PCS.P.ML2_DESCARGA.3210FIC174.PID.PV.VALUE
+    Trommel_Agua: PCS.P.ML2_DESCARGA.3210FIT173.PV.PV_OUT.VALUE
+    otra_RPM: PCS.P.ML1_SM.3210MI001.MILLDRIVE.RBKOUT.VALUE
+    bomba1: PCS.P.ML1_DESCARGA.3210FIT604.PV.PV_OUT.VALUE
+    bomba2: PCS.P.ML1_DESCARGA.3210FIT624.PV.PV_OUT.VALUE
+    bomba3: PCS.P.ML2_DESCARGA.3210FIT704.PV.PV_OUT.VALUE
+    bomba4: PCS.P.ML2_DESCARGA.3210FIT724.PV.PV_OUT.VALUE
+    feeder1: PCS.P.ML2_ALIMENTACION.3140FE005.DRV.RBKOUT.VALUE
+    feeder2: PCS.P.ML2_ALIMENTACION.3140FE006.DRV.RBKOUT.VALUE
+    feeder3: PCS.P.ML2_ALIMENTACION.3140FE007.DRV.RBKOUT.VALUE
+    feeder4: PCS.P.ML2_ALIMENTACION.3140FE008.DRV.RBKOUT.VALUE
+    runstop1: DOM.P.ML2_ALIMENTACION.3140FE005.DRV.STATUS1.HLT
+    runstop2: DOM.P.ML2_ALIMENTACION.3140FE006.DRV.STATUS1.HLT
+    runstop3: DOM.P.ML2_ALIMENTACION.3140FE007.DRV.STATUS1.HLT
+    runstop4: DOM.P.ML2_ALIMENTACION.3140FE008.DRV.STATUS1.HLT
+    totalizador_bolas: PCS.P.ML2_ALIMENTACION.3210QFQIC971.TOT.CS
+tags_comunes:
+  nivel_pila: PCS.P.CHP_FAJASTRANSP.2730LIT447B.PV.PV_OUT.VALUE
+mineral_sufijos:
+  Axb_al: AXB_ALINEADO
+  BWI_al: BWI_ALINEADO
+  publicable: PUBLICABLE
+  Cu_al: CU_ALINEADO
+  CuS_al: CUS_ALINEADO
+  CuCN_al: CUCN_ALINEADO
+  Cpy_al: CPY_ALINEADO
+  Cc_al: CC_ALINEADO
+  Cao_al: CAO_ALINEADO
+  Mont_al: MONT_ALINEADO
+  Py_al: PY_ALINEADO
+  Axb_P60: AXB_P60
+  deficit: DEFICIT_T
+  edad_pila_SAG1: EDAD_SALIDA_SAG1_P50
+  edad_pila_SAG2: EDAD_SALIDA_SAG2_P50
+registro_relineos: /home/datalab/.ioc_estado/geometria_sag/relineos.yaml
+geometria_sag: /home/datalab/.ioc_estado/geometria_sag

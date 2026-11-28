@@ -1,0 +1,865 @@
+{
+ "ultimo": "2026-11-28 14:29:00",
+ "vigente": {
+  "SAG1": {
+   "r_c": 0.25,
+   "campana": "C8"
+  },
+  "SAG2": {
+   "r_c": 0.193,
+   "campana": "C7"
+  }
+ },
+ "ultimo_resultado": {
+  "SAG1": {
+   "phi": {
+    "estado": "ok",
+    "campana": "C8",
+    "phi": -0.003,
+    "phi_previo": -0.04560153682408392,
+    "dias": 53.9,
+    "mae": 35.4,
+    "sesgo": -0.1,
+    "horas": 105,
+    "escalon": NaN,
+    "n_escalones": 0
+   },
+   "r_c": {
+    "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+   }
+  },
+  "SAG2": {
+   "phi": {
+    "estado": "ok",
+    "campana": "C7",
+    "phi": 1.343,
+    "phi_previo": 1.2558499132787104,
+    "dias": 139.7,
+    "mae": 28.3,
+    "sesgo": -0.8,
+    "horas": 104,
+    "escalon": NaN,
+    "n_escalones": 0
+   },
+   "r_c": {
+    "estado": "sin cambio",
+    "r_c": 0.193,
+    "r_c_medido": 0.2
+   }
+  }
+ },
+ "segundos": 120,
+ "historial": [
+  {
+   "t": "2026-10-22 18:00:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": 0.212,
+      "phi_previo": 0.2,
+      "dias": 17.0,
+      "mae": 118.8,
+      "sesgo": -0.0,
+      "horas": 229,
+      "escalon": 34.5,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.5,
+      "phi_previo": 1.9999999999999998,
+      "dias": 102.8,
+      "mae": 56.3,
+      "sesgo": -16.0,
+      "horas": 231,
+      "escalon": 26.0,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.185
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-10-22 18:00:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": 0.212,
+      "phi_previo": 0.2,
+      "dias": 17.0,
+      "mae": 118.8,
+      "sesgo": -0.0,
+      "horas": 229,
+      "escalon": 34.5,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.648,
+      "phi_previo": 1.5,
+      "dias": 102.8,
+      "mae": 54.3,
+      "sesgo": 0.1,
+      "horas": 231,
+      "escalon": 38.8,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.185
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-10-23 18:04:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": 0.185,
+      "phi_previo": 0.2,
+      "dias": 18.0,
+      "mae": 103.8,
+      "sesgo": -0.1,
+      "horas": 210,
+      "escalon": 35.3,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.601,
+      "phi_previo": 1.6480559056986666,
+      "dias": 103.8,
+      "mae": 53.2,
+      "sesgo": 0.0,
+      "horas": 210,
+      "escalon": 20.4,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-10-24 18:04:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": 0.152,
+      "phi_previo": 0.2,
+      "dias": 19.0,
+      "mae": 89.7,
+      "sesgo": -0.2,
+      "horas": 197,
+      "escalon": 34.1,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.57,
+      "phi_previo": 1.6480559056986666,
+      "dias": 104.8,
+      "mae": 53.9,
+      "sesgo": -0.5,
+      "horas": 197,
+      "escalon": 19.6,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-10-25 20:35:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": 0.041,
+      "phi_previo": 0.2,
+      "dias": 20.1,
+      "mae": 83.4,
+      "sesgo": -0.6,
+      "horas": 180,
+      "escalon": 27.0,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.614,
+      "phi_previo": 1.5696809208699531,
+      "dias": 105.9,
+      "mae": 54.8,
+      "sesgo": 0.1,
+      "horas": 180,
+      "escalon": 21.1,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-10-26 20:37:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.06,
+      "phi_previo": 0.040535365986727336,
+      "dias": 21.1,
+      "mae": 74.3,
+      "sesgo": -0.3,
+      "horas": 167,
+      "escalon": 35.4,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.769,
+      "phi_previo": 1.5696809208699531,
+      "dias": 106.9,
+      "mae": 45.6,
+      "sesgo": 0.2,
+      "horas": 167,
+      "escalon": 39.1,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-10-27 20:39:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.228,
+      "phi_previo": -0.05996841237296026,
+      "dias": 22.1,
+      "mae": 57.4,
+      "sesgo": -0.1,
+      "horas": 152,
+      "escalon": 1.1,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.894,
+      "phi_previo": 1.7691967058445572,
+      "dias": 107.9,
+      "mae": 45.2,
+      "sesgo": -0.0,
+      "horas": 152,
+      "escalon": 50.3,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-10-28 21:50:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.328,
+      "phi_previo": -0.22770209850583406,
+      "dias": 23.2,
+      "mae": 53.1,
+      "sesgo": -0.3,
+      "horas": 139,
+      "escalon": 12.7,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.835,
+      "phi_previo": 1.8938434553466756,
+      "dias": 109.0,
+      "mae": 55.8,
+      "sesgo": -0.0,
+      "horas": 139,
+      "escalon": 56.4,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-10-29 21:54:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.332,
+      "phi_previo": -0.32833403806189765,
+      "dias": 24.2,
+      "mae": 48.7,
+      "sesgo": -0.1,
+      "horas": 126,
+      "escalon": NaN,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.787,
+      "phi_previo": 1.8351859684711915,
+      "dias": 110.0,
+      "mae": 54.1,
+      "sesgo": 0.0,
+      "horas": 126,
+      "escalon": 58.7,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-11-01 12:01:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.309,
+      "phi_previo": -0.32833403806189765,
+      "dias": 26.8,
+      "mae": 43.3,
+      "sesgo": -0.1,
+      "horas": 149,
+      "escalon": NaN,
+      "n_escalones": 3
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.675,
+      "phi_previo": 1.8351859684711915,
+      "dias": 112.6,
+      "mae": 39.9,
+      "sesgo": 0.6,
+      "horas": 149,
+      "escalon": NaN,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-11-02 12:04:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.293,
+      "phi_previo": -0.32833403806189765,
+      "dias": 27.8,
+      "mae": 40.7,
+      "sesgo": -0.0,
+      "horas": 150,
+      "escalon": NaN,
+      "n_escalones": 3
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.681,
+      "phi_previo": 1.67511601170027,
+      "dias": 113.6,
+      "mae": 37.4,
+      "sesgo": 0.4,
+      "horas": 150,
+      "escalon": NaN,
+      "n_escalones": 4
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-11-03 12:04:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.279,
+      "phi_previo": -0.32833403806189765,
+      "dias": 28.8,
+      "mae": 39.4,
+      "sesgo": -0.1,
+      "horas": 158,
+      "escalon": NaN,
+      "n_escalones": 3
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.706,
+      "phi_previo": 1.67511601170027,
+      "dias": 114.6,
+      "mae": 36.0,
+      "sesgo": 0.1,
+      "horas": 158,
+      "escalon": NaN,
+      "n_escalones": 3
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-11-04 15:25:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.388,
+      "phi_previo": -0.32833403806189765,
+      "dias": 29.9,
+      "mae": 38.2,
+      "sesgo": -0.1,
+      "horas": 165,
+      "escalon": NaN,
+      "n_escalones": 3
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.708,
+      "phi_previo": 1.67511601170027,
+      "dias": 115.7,
+      "mae": 31.9,
+      "sesgo": 0.1,
+      "horas": 165,
+      "escalon": NaN,
+      "n_escalones": 3
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-11-05 15:29:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "error ArrowInvalid: Could not open Parquet input source '<Buffer>': Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file."
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.752,
+      "phi_previo": 1.67511601170027,
+      "dias": 116.7,
+      "mae": 33.1,
+      "sesgo": 0.2,
+      "horas": 165,
+      "escalon": NaN,
+      "n_escalones": 3
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-11-06 15:33:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.411,
+      "phi_previo": -0.38789008726023094,
+      "dias": 31.9,
+      "mae": 35.0,
+      "sesgo": -0.1,
+      "horas": 152,
+      "escalon": NaN,
+      "n_escalones": 2
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.754,
+      "phi_previo": 1.7517877976176819,
+      "dias": 117.7,
+      "mae": 34.5,
+      "sesgo": 0.3,
+      "horas": 152,
+      "escalon": NaN,
+      "n_escalones": 2
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-11-07 15:33:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.401,
+      "phi_previo": -0.38789008726023094,
+      "dias": 32.9,
+      "mae": 32.5,
+      "sesgo": -0.0,
+      "horas": 153,
+      "escalon": NaN,
+      "n_escalones": 1
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.838,
+      "phi_previo": 1.7517877976176819,
+      "dias": 118.7,
+      "mae": 27.7,
+      "sesgo": -0.1,
+      "horas": 153,
+      "escalon": NaN,
+      "n_escalones": 1
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-11-08 15:33:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.432,
+      "phi_previo": -0.38789008726023094,
+      "dias": 33.9,
+      "mae": 29.3,
+      "sesgo": -0.0,
+      "horas": 130,
+      "escalon": NaN,
+      "n_escalones": 1
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.821,
+      "phi_previo": 1.8383109295998972,
+      "dias": 119.7,
+      "mae": 23.5,
+      "sesgo": -0.2,
+      "horas": 130,
+      "escalon": NaN,
+      "n_escalones": 1
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-11-09 15:57:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.432,
+      "phi_previo": -0.38789008726023094,
+      "dias": 34.9,
+      "mae": 30.6,
+      "sesgo": -0.0,
+      "horas": 114,
+      "escalon": NaN,
+      "n_escalones": 0
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.82,
+      "phi_previo": 1.8383109295998972,
+      "dias": 120.7,
+      "mae": 23.5,
+      "sesgo": -0.0,
+      "horas": 114,
+      "escalon": NaN,
+      "n_escalones": 1
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-11-27 14:29:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.046,
+      "phi_previo": -0.38789008726023094,
+      "dias": 52.9,
+      "mae": 38.8,
+      "sesgo": -0.5,
+      "horas": 125,
+      "escalon": NaN,
+      "n_escalones": 0
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.256,
+      "phi_previo": 1.8383109295998972,
+      "dias": 138.7,
+      "mae": 33.8,
+      "sesgo": -0.8,
+      "horas": 124,
+      "escalon": NaN,
+      "n_escalones": 0
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  },
+  {
+   "t": "2026-11-28 14:29:00",
+   "res": {
+    "SAG1": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C8",
+      "phi": -0.003,
+      "phi_previo": -0.04560153682408392,
+      "dias": 53.9,
+      "mae": 35.4,
+      "sesgo": -0.1,
+      "horas": 105,
+      "escalon": NaN,
+      "n_escalones": 0
+     },
+     "r_c": {
+      "estado": "k de SAG1 acumulando (3/25): se mantiene r_c 0.25"
+     }
+    },
+    "SAG2": {
+     "phi": {
+      "estado": "ok",
+      "campana": "C7",
+      "phi": 1.343,
+      "phi_previo": 1.2558499132787104,
+      "dias": 139.7,
+      "mae": 28.3,
+      "sesgo": -0.8,
+      "horas": 104,
+      "escalon": NaN,
+      "n_escalones": 0
+     },
+     "r_c": {
+      "estado": "sin cambio",
+      "r_c": 0.193,
+      "r_c_medido": 0.2
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+L,var,MAE_h,MAE_h_anc,MAE_15_anc
+SAG1,Z sin granulometría,67.5,33.7,36.6
+SAG1,A crudo,63.4,33.6,36.6
+SAG1,B limpio,62.4,33.3,36.5
+SAG1,C ewma15,61.4,33.7,36.9
+SAG1,C ewma60,60.0,33.0,36.0
+SAG1,D ewma15+ratio+6,60.4,33.6,36.7
+SAG1,D ewma60+ratio+6,60.9,33.2,36.3
+SAG2,Z sin granulometría,71.2,36.5,40.7
+SAG2,A crudo,75.8,35.4,39.4
+SAG2,B limpio,75.3,35.3,39.5
+SAG2,C ewma15,75.1,35.4,39.5
+SAG2,C ewma60,75.5,35.8,39.8
+SAG2,D ewma15+ratio+6,73.9,35.1,39.0
+SAG2,D ewma60+ratio+6,75.0,35.5,39.2

@@ -1,0 +1,61 @@
+{
+ "version": "2026-10-29",
+ "datos": "15-may -> 28-oct-2026, guardias de 12 h, efecto fijo de campaña, señales IOC.PILECAM.SAG{L}.*",
+ "uso": "solo explicativo (causa raíz); no entra a los modelos de predicción",
+ "lineas": {
+  "SAG1": {
+   "n_guardias": 320,
+   "ucs_p10_p90": [
+    56,
+    95
+   ],
+   "ce": {
+    "ln_axb": -0.1944,
+    "ln_bwi": 0.2064,
+    "ucs_por_10mpa": 0.025,
+    "t_ucs": 6.1,
+    "t_axb": -4.9,
+    "t_bwi": 2.3,
+    "r2_sin_ucs": 0.298,
+    "r2_con_ucs": 0.372
+   },
+   "tph": {
+    "ln_axb": 0.1079,
+    "ln_bwi": -0.0689,
+    "ucs_por_10mpa": -0.0138,
+    "t_ucs": -4.8,
+    "t_axb": 3.9,
+    "t_bwi": -1.1,
+    "r2_sin_ucs": 0.156,
+    "r2_con_ucs": 0.215
+   }
+  },
+  "SAG2": {
+   "n_guardias": 315,
+   "ucs_p10_p90": [
+    56,
+    94
+   ],
+   "ce": {
+    "ln_axb": -0.2862,
+    "ln_bwi": 0.0567,
+    "ucs_por_10mpa": 0.016,
+    "t_ucs": 3.9,
+    "t_axb": -7.2,
+    "t_bwi": 0.6,
+    "r2_sin_ucs": 0.274,
+    "r2_con_ucs": 0.307
+   },
+   "tph": {
+    "ln_axb": 0.099,
+    "ln_bwi": 0.1243,
+    "ucs_por_10mpa": -0.0048,
+    "t_ucs": -1.6,
+    "t_axb": 3.4,
+    "t_bwi": 1.9,
+    "r2_sin_ucs": 0.135,
+    "r2_con_ucs": 0.142
+   }
+  }
+ }
+}

@@ -1,0 +1,29 @@
+Axb,gran,palanca,SAG1,SAG2,planta,delta,faja,manda
+36,típica,"ancla (15-oct, operación tal cual)",3234,3244,6478,0,1090,energía
+36,típica,+0.2 rpm ambas,3246,3329,6574,96,1141,energía
+36,típica,+0.2 rpm + CSS 13 / 2 CR,3246,3329,6574,96,1127,energía
+36,típica,+20 t bolas sostenido,3321,3292,6613,135,1074,energía
+36,típica,+0.2 rpm + 20 t bolas,3330,3376,6706,228,1124,energía
+36,típica,+0.4 rpm + 20 t bolas + CSS13 + reparto,3338,3459,6797,319,1162,energía
+36,típica,+0.4 rpm sin bolas (riesgo faja),3256,3412,6668,190,1192,energía
+36,peor: finos+ / F80 fino,"ancla (15-oct, operación tal cual)",3334,3385,6719,0,1160,energía
+36,peor: finos+ / F80 fino,+0.2 rpm ambas,3335,3465,6800,81,1210,faja pebbles
+36,peor: finos+ / F80 fino,+0.2 rpm + CSS 13 / 2 CR,3343,3472,6815,96,1198,energía
+36,peor: finos+ / F80 fino,+20 t bolas sostenido,3424,3435,6859,139,1146,energía
+36,peor: finos+ / F80 fino,+0.2 rpm + 20 t bolas,3429,3522,6951,232,1198,energía
+36,peor: finos+ / F80 fino,+0.4 rpm + 20 t bolas + CSS13 + reparto,3309,3607,6916,197,1210,faja pebbles
+36,peor: finos+ / F80 fino,+0.4 rpm sin bolas (riesgo faja),3204,3402,6605,-114,1210,faja pebbles
+39,peor: finos+ / F80 fino,"ancla (15-oct, operación tal cual)",3378,3451,6829,0,1173,energía
+39,peor: finos+ / F80 fino,+0.2 rpm ambas,3342,3494,6836,7,1210,faja pebbles
+39,peor: finos+ / F80 fino,+0.2 rpm + CSS 13 / 2 CR,3383,3536,6919,90,1210,faja pebbles
+39,peor: finos+ / F80 fino,+20 t bolas sostenido,3469,3502,6970,142,1158,energía
+39,peor: finos+ / F80 fino,+0.2 rpm + 20 t bolas,3470,3586,7056,228,1210,faja pebbles
+39,peor: finos+ / F80 fino,+0.4 rpm + 20 t bolas + CSS13 + reparto,3292,3666,6957,129,1210,faja pebbles
+39,peor: finos+ / F80 fino,+0.4 rpm sin bolas (riesgo faja),3209,3430,6638,-191,1210,faja pebbles
+32,mejor: finos− / F80 grueso,"ancla (15-oct, operación tal cual)",3090,3043,6133,0,1013,energía
+32,mejor: finos− / F80 grueso,+0.2 rpm ambas,3105,3124,6229,96,1061,energía
+32,mejor: finos− / F80 grueso,+0.2 rpm + CSS 13 / 2 CR,3105,3124,6229,96,1048,energía
+32,mejor: finos− / F80 grueso,+20 t bolas sostenido,3173,3088,6261,128,995,energía
+32,mejor: finos− / F80 grueso,+0.2 rpm + 20 t bolas,3185,3169,6354,221,1043,energía
+32,mejor: finos− / F80 grueso,+0.4 rpm + 20 t bolas + CSS13 + reparto,3197,3248,6445,313,1079,energía
+32,mejor: finos− / F80 grueso,+0.4 rpm sin bolas (riesgo faja),3119,3204,6323,190,1110,energía

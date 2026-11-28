@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulación de guardias SAG</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Barlow+Semi+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --abismo:#03121b; --casco:#072331; --rejilla:#0f3a4d; --holo:#6fe7ff; --holo-2:#2fb6d9;
+  --texto:#d7f3fb; --tenue:#7fa9b8; --alerta:#ffb547; --falla:#ff5e6c; --ok:#6ff0b0;
+  --display:"Chakra Petch","Segoe UI",system-ui,sans-serif; --cuerpo:"Barlow Semi Condensed","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:radial-gradient(1200px 700px at 30% 20%,#0a2c3d 0%,var(--abismo) 60%) fixed;color:var(--texto);font-family:var(--cuerpo);font-size:16px;line-height:1.45}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--holo);outline-offset:2px}
+.barra{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 28px;padding:20px 24px 12px;border-bottom:1px solid var(--rejilla)}
+.barra h1{font-family:var(--display);font-weight:500;font-size:28px;letter-spacing:.02em;margin:0;color:var(--holo);text-shadow:0 0 18px rgba(111,231,255,.45)}
+.barra p{margin:2px 0 0;color:var(--tenue);font-size:15px;max-width:60ch}
+.ctrl{display:flex;gap:8px;align-items:center;margin-left:auto}
+.seg{display:inline-flex;border:1px solid var(--holo-2);border-radius:999px;overflow:hidden}
+.seg button{background:none;border:0;padding:6px 16px;cursor:pointer;color:var(--tenue)}
+.seg button[aria-pressed=true]{background:rgba(111,231,255,.16);color:var(--holo)}
+.btn{background:rgba(111,231,255,.08);border:1px solid var(--holo-2);border-radius:999px;padding:6px 18px;cursor:pointer;color:var(--holo)}
+.ir{color:var(--tenue);font-size:14px}.ir input,.ir select{background:transparent;color:var(--texto);border:1px solid var(--holo-2);border-radius:8px;padding:4px 6px;font:inherit;color-scheme:dark}
+.btn:hover{background:rgba(111,231,255,.18)}
+.kpis{display:flex;flex-wrap:wrap;gap:6px 28px;padding:12px 24px 0}
+.kpi b{display:block;font-family:var(--display);font-size:24px;font-weight:500;color:var(--texto)}
+.kpi span{color:var(--tenue);font-size:14px}
+.escena{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr);gap:0;min-height:560px}
+.holo{position:relative;border-right:1px solid var(--rejilla);display:flex;flex-direction:column;height:min(82vh,780px)}
+canvas#helice{display:block;width:100%;flex:1 1 auto;min-height:0;cursor:crosshair}
+.estado{position:absolute;left:24px;top:14px;font-family:var(--display);font-size:15px;color:var(--holo);text-shadow:0 0 10px rgba(111,231,255,.6);max-width:70%}
+.estado.falla{color:var(--falla);text-shadow:0 0 10px rgba(255,94,108,.6)}
+.leyenda{display:flex;flex-wrap:wrap;gap:4px 6px;padding:10px 20px 14px;font-size:13px;color:var(--tenue)}
+.leyenda button{background:none;border:1px solid transparent;border-radius:999px;padding:2px 10px;cursor:pointer;color:var(--tenue)}
+.leyenda button[aria-pressed=true]{border-color:var(--holo-2);color:var(--texto)}
+.leyenda i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;box-shadow:0 0 8px currentColor}
+.panel{padding:18px 22px 24px;overflow:auto;max-height:760px}
+.panel h2{font-family:var(--display);font-weight:500;font-size:21px;margin:0 0 2px}
+.sub{color:var(--tenue);font-size:15px;margin:0 0 12px}
+.caso{display:inline-block;padding:2px 12px;border-radius:999px;border:1px solid currentColor;font-size:14px;margin-bottom:10px}
+.veredicto{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:8px 0 14px}
+.veredicto div{border-left:2px solid var(--rejilla);padding-left:10px}
+.veredicto b{display:block;font-family:var(--display);font-size:20px;font-weight:500}
+.veredicto span{font-size:13px;color:var(--tenue)}
+.ok{color:var(--ok)} .mal{color:var(--falla)} .med{color:var(--alerta)}
+svg text{font-family:var(--cuerpo);fill:var(--tenue);font-size:11px}
+.raiz{margin:10px 0 0;padding:0;list-style:none;font-size:15px}
+.raiz li{padding:6px 0;border-top:1px solid var(--rejilla)}
+.min{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;color:var(--tenue);margin-top:8px}
+.min b{color:var(--texto);font-weight:500}
+.abajo{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(300px,1fr);border-top:1px solid var(--rejilla)}
+.abajo section{padding:18px 24px 28px}
+.abajo h3{font-family:var(--display);font-weight:500;font-size:18px;margin:0 0 4px;color:var(--holo)}
+.abajo p.sub{margin-bottom:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:5px 6px;text-align:right;border-bottom:1px solid var(--rejilla);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--tenue);font-weight:500}
+.mapa,#aprende{overflow-x:auto}
+.mapa td.c{width:44px;text-align:center;font-size:12px;color:#022}
+.vacio{padding:40px 24px;color:var(--tenue)}
+@media (max-width:900px){.escena,.abajo{grid-template-columns:1fr}.holo{border-right:0;border-bottom:1px solid var(--rejilla)}.holo{height:560px}.ctrl{margin-left:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="barra">
+  <div>
+    <h1>Simulación de guardias</h1>
+    <p id="rango">Cada punto es una guardia de 12 h. El modelo la reproduce, identifica el caso y mide su brecha.</p>
+  </div>
+  <div class="ctrl">
+    <div class="seg" role="group" aria-label="Línea">
+      <button id="bS1" aria-pressed="true">SAG1</button><button id="bS2" aria-pressed="false">SAG2</button>
+    </div>
+    <label class="ir">Ir a <input type="date" id="fecha"> <select id="turno"><option value="D">día</option><option value="N">noche</option></select></label>
+    <button class="btn" id="play">Reproducir el año</button>
+  </div>
+</header>
+<div class="kpis" id="kpis"></div>
+<main class="escena">
+  <div class="holo">
+    <canvas id="helice" aria-label="Hélice de guardias; clic para abrir una guardia"></canvas>
+    <div class="leyenda" id="leyenda"></div>
+    <div class="estado" id="estado" aria-live="polite"></div>
+  </div>
+  <aside class="panel" id="panel"><div class="vacio">Elige una guardia en la hélice o reproduce el año.</div></aside>
+</main>
+<div class="abajo">
+  <section>
+    <h3>Brecha del modelo por caso y mes</h3>
+    <p class="sub">Error medio del CE de seguimiento (entrenado solo con los meses anteriores). Rojo indica brecha alta.</p>
+    <div class="mapa" id="mapa"></div>
+  </section>
+  <section>
+    <h3>¿Aprende cada caso?</h3>
+    <p class="sub">Brecha del CE por guardia con el modelo base y con el modelo recursivo, que ajusta sus coeficientes cada hora. La última columna muestra si el recursivo mejora de la primera a la segunda mitad del año.</p>
+    <div id="aprende"></div>
+  </section>
+</div>
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+let pausa=false, filtro=null, D=null, L='SAG1', sel=null, jugando=false, idxPlay=0, rot=0, puntos=[];
+const fmt=(v,d=0)=>v==null||isNaN(v)?'—':Number(v).toLocaleString('es-PE',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct=(v,d=1)=>v==null||isNaN(v)?'—':(v>0?'+':'')+fmt(v,d)+' %';
+function casoDe(id){return D.meta.casos.find(c=>c.id===id)||{nombre:'—',color:'#7fa9b8'}}
+fetch(window.SIM_URL||'api/guardias').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(j=>{D=j;init()}).catch(e=>{$('#panel').innerHTML='<div class="vacio">No se pudo leer la simulación ('+e.message+'). Corre analisis/simulacion_guardias.py y recarga.</div>'});
+function init(){
+  $('#rango').textContent='Del '+D.meta.desde+' al '+D.meta.hasta+'. Cada punto es una guardia de 12 h: el modelo la reproduce, identifica el caso y mide su brecha. Tamaño = brecha del CE; anillo ámbar = mineral competente.';
+  $('#leyenda').innerHTML=D.meta.casos.map(c=>'<button data-c="'+c.id+'" aria-pressed="false" title="'+c.desc+'"><i style="color:'+c.color+';background:'+c.color+'"></i>'+c.nombre+'</button>').join('');
+  $('#leyenda').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;const id=+b.dataset.c;filtro=filtro===id?null:id;document.querySelectorAll('#leyenda button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.c===filtro))};
+  $('#bS1').onclick=()=>cambia('SAG1'); $('#bS2').onclick=()=>cambia('SAG2');
+  $('#play').onclick=()=>{jugando=!jugando;$('#play').textContent=jugando?'Pausar':'Reproducir el año';if(jugando&&idxPlay>=D.g.length-1)idxPlay=0};
+  const cv=$('#helice'); cv.addEventListener('click',ev=>{const r=cv.getBoundingClientRect();const x=ev.clientX-r.left,y=ev.clientY-r.top;let best=null,bd=1e9;for(const p of puntos){const d=(p.x-x)**2+(p.y-y)**2;if(d<bd){bd=d;best=p}}if(best&&bd<300){jugando=false;$('#play').textContent='Reproducir el año';idxPlay=best.i;abrir(best.i)}});
+  cv.addEventListener('mouseenter',()=>pausa=true);cv.addEventListener('mouseleave',()=>pausa=false);
+  const ir=()=>{const f=$('#fecha').value,tu=$('#turno').value;const i=D.g.findIndex(x=>x.t===f&&x.tu===tu);if(i>=0){jugando=false;$('#play').textContent='Reproducir el año';idxPlay=i;abrir(i)}};
+  $('#fecha').min=D.g[0].t;$('#fecha').max=D.g[D.g.length-1].t;$('#fecha').onchange=ir;$('#turno').onchange=ir;
+  cambia('SAG1'); requestAnimationFrame(dibuja);
+}
+function cambia(l){L=l;$('#bS1').setAttribute('aria-pressed',l==='SAG1');$('#bS2').setAttribute('aria-pressed',l==='SAG2');kpis();mapa();aprende();if(sel!=null)abrir(sel)}
+function kpis(){const k=D.meta.kpi[L];$('#kpis').innerHTML=[
+  [fmt(k.guardias),'guardias simuladas'],[fmt(k.identificado,0)+' %','de la pérdida con causa identificada'],
+  [fmt(k.brecha_seg,1)+' %','brecha del CE (seguimiento)'],[fmt(k.brecha_corr,1)+' %','brecha con el modelo recursivo'],
+  [fmt(k.perdida_kt,0)+' kt','perdidas contra el límite del operador']].map(a=>'<div class="kpi"><b>'+a[0]+'</b><span>'+a[1]+'</span></div>').join('')}
+function dibuja(t){
+  const cv=$('#helice'),dpr=window.devicePixelRatio||1,W=cv.clientWidth,H=cv.clientHeight;
+  if(cv.width!==W*dpr||cv.height!==H*dpr){cv.width=W*dpr;cv.height=H*dpr}
+  const g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+  if(!D){requestAnimationFrame(dibuja);return}
+  const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!red&&!pausa)rot+=0.0025;
+  const n=D.g.length,cx=W/2,cy=H/2,R=Math.min(W,H)*0.34,vueltas=6,alto=H*0.78;
+  g.strokeStyle='rgba(111,231,255,.07)';g.lineWidth=1;
+  for(let k=0;k<=12;k++){const y=cy-alto/2+alto*k/12;g.beginPath();g.ellipse(cx,y,R,R*0.22,0,0,Math.PI*2);g.stroke()}
+  puntos=[];
+  const pts=[];
+  for(let i=0;i<n;i++){const s=D.g[i].L[L];if(!s)continue;const a=i/n*vueltas*Math.PI*2+rot;const z=Math.sin(a);
+    pts.push({i,x:cx+R*Math.cos(a),y:cy-alto/2+alto*i/n+R*0.22*z,z,s})}
+  pts.sort((a,b)=>a.z-b.z);
+  for(const p of pts){const c=casoDe(p.s.c).color;const gap=Math.min(Math.abs(p.s.gs||0),20)/20;
+    const r=(2+3*gap)*(0.7+0.5*(p.z+1)/2);const al=(0.25+0.75*(p.z+1)/2)*(filtro!=null&&p.s.c!==filtro?0.08:1);
+    g.globalAlpha=al;g.fillStyle=c;g.beginPath();g.arc(p.x,p.y,r,0,Math.PI*2);g.fill();
+    if(p.s.min&&(filtro==null||p.s.c===filtro)){g.strokeStyle='rgba(255,181,71,.8)';g.lineWidth=1;g.beginPath();g.arc(p.x,p.y,r+2.5,0,Math.PI*2);g.stroke()}
+    puntos.push(p)}
+  g.globalAlpha=1;
+  g.fillStyle='rgba(127,169,184,.9)';g.font='12px '+getComputedStyle(document.body).fontFamily;let mm='';
+  let ly=-99;for(let i=0;i<n;i++){const m=(D.g[i].t||'').slice(0,7);const y=cy-alto/2+alto*i/n+4;if(m!==mm){mm=m;if(y-ly>=14){g.fillText(m,10,y);ly=y}}}
+  if(jugando&&!red){if(Math.floor(t/90)!==dibuja._k){dibuja._k=Math.floor(t/90);abrir(idxPlay);idxPlay=Math.min(idxPlay+1,n-1);if(idxPlay>=n-1){jugando=false;$('#play').textContent='Reproducir el año'}}}
+  if(sel!=null){const p=puntos.find(q=>q.i===sel);if(p){g.strokeStyle='#6fe7ff';g.lineWidth=1.5;g.shadowColor='#6fe7ff';g.shadowBlur=14;g.beginPath();g.arc(p.x,p.y,11,0,Math.PI*2);g.stroke();g.shadowBlur=0;
+    g.beginPath();g.moveTo(p.x+11,p.y);g.lineTo(W-18,p.y);g.stroke()}}
+  requestAnimationFrame(dibuja)}
+function mini(h){
+  const W=400,H=130,pl=34,pr=8,pt=8,pb=20,n=h.tph.length;
+  const ys=[...h.tph,...h.lim].filter(v=>v!=null);const mx=Math.max(...ys,1),mn=Math.min(...ys,mx*0.6);
+  const X=i=>pl+(W-pl-pr)*i/(n-1),Y=v=>pt+(H-pt-pb)*(1-(v-mn)/(mx-mn||1));
+  const path=a=>a.map((v,i)=>v==null?'':(i&&a[i-1]!=null?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join(' ');
+  const band=h.r.map((c,i)=>'<rect x="'+(X(i)-(W-pl-pr)/(2*(n-1)))+'" y="'+(H-pb+4)+'" width="'+((W-pl-pr)/(n-1))+'" height="6" fill="'+casoDe(c).color+'" opacity=".85"/>').join('');
+  return '<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="TPH y límite por hora">'+
+   '<text x="0" y="'+(Y(mx)+4)+'">'+fmt(mx)+'</text><text x="0" y="'+(Y(mn)+4)+'">'+fmt(mn)+'</text>'+
+   '<path d="'+path(h.lim)+'" fill="none" stroke="#7fa9b8" stroke-dasharray="4 3"/>'+
+   '<path d="'+path(h.tph)+'" fill="none" stroke="#6fe7ff" stroke-width="2"/>'+band+'</svg>'}
+function miniCE(h){
+  const W=400,H=100,pl=34,pr=8,pt=8,pb=8,n=h.ce.length;const ys=[...h.ce,...h.seg,...(h.rec||[])].filter(v=>v!=null);if(!ys.length)return '';
+  const mx=Math.max(...ys),mn=Math.min(...ys);const X=i=>pl+(W-pl-pr)*i/(n-1),Y=v=>pt+(H-pt-pb)*(1-(v-mn)/(mx-mn||1));
+  const path=a=>a.map((v,i)=>v==null?'':(i&&a[i-1]!=null?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join(' ');
+  return '<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="CE real y del modelo por hora"><text x="0" y="'+(Y(mx)+4)+'">'+fmt(mx,1)+'</text><text x="0" y="'+(Y(mn)+4)+'">'+fmt(mn,1)+'</text>'+
+   '<path d="'+path(h.seg)+'" fill="none" stroke="#ffb547" stroke-dasharray="4 3"/>'+(h.rec?'<path d="'+path(h.rec)+'" fill="none" stroke="#6ff0b0" stroke-width="1.5"/>':'')+'<path d="'+path(h.ce)+'" fill="none" stroke="#d7f3fb" stroke-width="2"/></svg>'}
+function abrir(i){sel=i;const G=D.g[i],s=G.L[L];if(!s){$('#panel').innerHTML='<div class="vacio">Sin datos de '+L+' en esta guardia.</div>';return}
+  const c=casoDe(s.c);const est=$('#estado');
+  const gap=s.gs;const bien=Math.abs(gap)<=5;
+  est.className='estado'+(bien?'':' falla');
+  est.textContent=G.t+' · '+c.nombre+' · brecha '+pct(gap)+(s.id==null?'':s.id?' · causa identificada':' · causa sin identificar');
+  const v=(x,lim)=>Math.abs(x)<=lim?'ok':(Math.abs(x)<=2*lim?'med':'mal');
+  $('#panel').innerHTML=
+   '<h2>'+G.t+(G.tu==='D'?' día':' noche')+'</h2><p class="sub">'+L+' · TPH '+fmt(s.tph)+' t/h contra límite '+fmt(s.lim)+' t/h · pérdida '+fmt(s.perd)+' t</p>'+
+   '<span class="caso" style="color:'+c.color+'">'+c.nombre+(s.min?' · mineral competente':'')+'</span>'+
+   '<div class="veredicto"><div><b class="'+v(s.gs,5)+'">'+pct(s.gs)+'</b><span>brecha CE seguimiento</span></div>'+
+   '<div><b class="'+v(s.gc,5)+'">'+pct(s.gc)+'</b><span>con el modelo recursivo</span></div>'+
+   '<div><b class="'+(s.id==null?'':s.id?'ok':'mal')+'">'+(s.id==null?'sin pérdida':s.id?'sí':'no')+'</b><span>causa identificada</span></div></div>'+
+   mini(s.h)+'<p class="sub" style="margin-top:4px">TPH (línea continua), límite del operador (punteada) y caso de cada hora.</p>'+
+   miniCE(s.h)+'<p class="sub" style="margin-top:4px">CE real (continua), modelo base (punteada ámbar) y modelo recursivo (verde), kWh/t.</p>'+
+   '<div class="min"><span>dureza aparente <b>'+(s.ida==null?'—':(s.ida>0?'+':'')+fmt(s.ida,1)+' σ')+'</b></span><span>UCS <b>'+fmt(s.m.ucs)+' MPa</b></span><span>hipógeno <b>'+fmt(s.m.hip)+' %</b></span><span>Axb <b>'+fmt(s.m.axb,1)+'</b></span><span>BWI <b>'+fmt(s.m.bwi,1)+'</b></span><span>velocidad al máximo <b>'+fmt(100*s.f.rpmsat)+' %</b></span></div>'+
+   '<div class="min"><span>peso <b>'+fmt(100*s.f.peso)+' %</b></span><span>potencia <b>'+fmt(100*s.f.pot)+' %</b></span><span>pebbles <b>'+fmt(100*s.f.peb)+' %</b></span><span>optimizador <b>'+fmt(100*s.f.opt)+' %</b></span><span>parada/APC fuera <b>'+fmt(100*s.f.par)+' %</b></span></div>'+
+   (s.r&&s.r.length?'<ul class="raiz">'+s.r.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'')}
+function mapa(){const M=D.meta.mapa[L];const meses=M.meses;
+  const col=v=>{if(v==null)return 'transparent';const a=Math.min(Math.abs(v)/12,1);return 'rgba('+Math.round(111+144*a)+','+Math.round(231-137*a)+','+Math.round(255-147*a)+','+(0.25+0.6*a)+')'};
+  $('#mapa').innerHTML='<table><thead><tr><th>Caso</th>'+meses.map(m=>'<th>'+m+'</th>').join('')+'</tr></thead><tbody>'+
+   M.filas.map(f=>'<tr><td><span style="color:'+casoDe(f.c).color+'">●</span> '+casoDe(f.c).nombre+'</td>'+f.v.map(v=>'<td class="c" style="background:'+col(v)+'" title="'+(v==null?'sin guardias':fmt(v,1)+' %')+'">'+(v==null?'':fmt(v,0))+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function aprende(){const A=D.meta.aprende[L];
+  $('#aprende').innerHTML='<table><thead><tr><th>Caso</th><th>guardias</th><th>identificado</th><th>brecha base</th><th>recursivo</th><th>1.ª mitad → 2.ª</th></tr></thead><tbody>'+
+   A.map(a=>'<tr><td><span style="color:'+casoDe(a.c).color+'">●</span> '+casoDe(a.c).nombre+'</td><td>'+fmt(a.n)+'</td><td>'+(a.ident==null?'—':fmt(a.ident)+' %')+'</td><td>'+fmt(a.base,1)+' %</td><td class="'+(a.corr<a.base?'ok':'mal')+'">'+fmt(a.corr,1)+' %</td><td class="'+(a.m2<a.m1?'ok':'mal')+'">'+fmt(a.m1,1)+' → '+fmt(a.m2,1)+' %</td></tr>').join('')+'</tbody></table>'}
+})();
+</script>
+</body>
+</html>

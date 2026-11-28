@@ -1,0 +1,343 @@
+{
+ "periodo": "27-sep → 27-oct-2026",
+ "cortes_dcs": [
+  {
+   "L": "SAG1",
+   "t": "10-05 21:12",
+   "peso_max_menos_hh": -34,
+   "min_sobre_hh": 0,
+   "faja_max": 291,
+   "otra_linea_corta": true,
+   "avisado_min": NaN,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-07 13:37",
+   "peso_max_menos_hh": -50,
+   "min_sobre_hh": 0,
+   "faja_max": 920,
+   "otra_linea_corta": false,
+   "avisado_min": NaN,
+   "causa": "otra causa"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-10 09:19",
+   "peso_max_menos_hh": -22,
+   "min_sobre_hh": 0,
+   "faja_max": 1187,
+   "otra_linea_corta": true,
+   "avisado_min": NaN,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-12 14:52",
+   "peso_max_menos_hh": -17,
+   "min_sobre_hh": 0,
+   "faja_max": 1323,
+   "otra_linea_corta": true,
+   "avisado_min": 6.0,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-13 09:07",
+   "peso_max_menos_hh": -66,
+   "min_sobre_hh": 0,
+   "faja_max": 1087,
+   "otra_linea_corta": false,
+   "avisado_min": 60.0,
+   "causa": "otra causa"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-13 10:46",
+   "peso_max_menos_hh": -84,
+   "min_sobre_hh": 0,
+   "faja_max": 692,
+   "otra_linea_corta": false,
+   "avisado_min": NaN,
+   "causa": "otra causa"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-18 15:50",
+   "peso_max_menos_hh": -55,
+   "min_sobre_hh": 0,
+   "faja_max": 1257,
+   "otra_linea_corta": true,
+   "avisado_min": NaN,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-18 16:57",
+   "peso_max_menos_hh": -114,
+   "min_sobre_hh": 0,
+   "faja_max": 719,
+   "otra_linea_corta": true,
+   "avisado_min": NaN,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-20 12:32",
+   "peso_max_menos_hh": -60,
+   "min_sobre_hh": 0,
+   "faja_max": 1188,
+   "otra_linea_corta": false,
+   "avisado_min": NaN,
+   "causa": "otra causa"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-21 18:36",
+   "peso_max_menos_hh": 34,
+   "min_sobre_hh": 9,
+   "faja_max": 1432,
+   "otra_linea_corta": false,
+   "avisado_min": NaN,
+   "causa": "peso sobre el límite alto"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-22 18:16",
+   "peso_max_menos_hh": -63,
+   "min_sobre_hh": 0,
+   "faja_max": 1238,
+   "otra_linea_corta": true,
+   "avisado_min": 60.0,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-23 19:48",
+   "peso_max_menos_hh": 46,
+   "min_sobre_hh": 8,
+   "faja_max": 1314,
+   "otra_linea_corta": false,
+   "avisado_min": NaN,
+   "causa": "peso sobre el límite alto"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-24 15:32",
+   "peso_max_menos_hh": 87,
+   "min_sobre_hh": 11,
+   "faja_max": 1069,
+   "otra_linea_corta": false,
+   "avisado_min": 14.0,
+   "causa": "peso sobre el límite alto"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-25 02:05",
+   "peso_max_menos_hh": -74,
+   "min_sobre_hh": 0,
+   "faja_max": 1147,
+   "otra_linea_corta": false,
+   "avisado_min": NaN,
+   "causa": "otra causa"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-25 19:20",
+   "peso_max_menos_hh": -49,
+   "min_sobre_hh": 0,
+   "faja_max": 1053,
+   "otra_linea_corta": true,
+   "avisado_min": 58.0,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-25 19:59",
+   "peso_max_menos_hh": -132,
+   "min_sobre_hh": 0,
+   "faja_max": 911,
+   "otra_linea_corta": true,
+   "avisado_min": NaN,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-27 00:06",
+   "peso_max_menos_hh": 29,
+   "min_sobre_hh": 9,
+   "faja_max": 1420,
+   "otra_linea_corta": false,
+   "avisado_min": 11.0,
+   "causa": "peso sobre el límite alto"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-27 07:21",
+   "peso_max_menos_hh": 35,
+   "min_sobre_hh": 4,
+   "faja_max": 1193,
+   "otra_linea_corta": false,
+   "avisado_min": 6.0,
+   "causa": "peso sobre el límite alto"
+  },
+  {
+   "L": "SAG1",
+   "t": "10-27 08:37",
+   "peso_max_menos_hh": 34,
+   "min_sobre_hh": 8,
+   "faja_max": 1218,
+   "otra_linea_corta": false,
+   "avisado_min": 14.0,
+   "causa": "peso sobre el límite alto"
+  },
+  {
+   "L": "SAG2",
+   "t": "10-01 11:29",
+   "peso_max_menos_hh": -36,
+   "min_sobre_hh": 0,
+   "faja_max": 924,
+   "otra_linea_corta": false,
+   "avisado_min": NaN,
+   "causa": "otra causa"
+  },
+  {
+   "L": "SAG2",
+   "t": "10-02 05:47",
+   "peso_max_menos_hh": -46,
+   "min_sobre_hh": 0,
+   "faja_max": 691,
+   "otra_linea_corta": true,
+   "avisado_min": NaN,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG2",
+   "t": "10-02 06:43",
+   "peso_max_menos_hh": -24,
+   "min_sobre_hh": 0,
+   "faja_max": 811,
+   "otra_linea_corta": true,
+   "avisado_min": NaN,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG2",
+   "t": "10-06 19:31",
+   "peso_max_menos_hh": -169,
+   "min_sobre_hh": 0,
+   "faja_max": 494,
+   "otra_linea_corta": false,
+   "avisado_min": NaN,
+   "causa": "otra causa"
+  },
+  {
+   "L": "SAG2",
+   "t": "10-06 19:53",
+   "peso_max_menos_hh": -23,
+   "min_sobre_hh": 0,
+   "faja_max": 409,
+   "otra_linea_corta": false,
+   "avisado_min": NaN,
+   "causa": "otra causa"
+  },
+  {
+   "L": "SAG2",
+   "t": "10-10 09:19",
+   "peso_max_menos_hh": -39,
+   "min_sobre_hh": 0,
+   "faja_max": 1187,
+   "otra_linea_corta": true,
+   "avisado_min": NaN,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG2",
+   "t": "10-12 14:52",
+   "peso_max_menos_hh": -29,
+   "min_sobre_hh": 0,
+   "faja_max": 1323,
+   "otra_linea_corta": true,
+   "avisado_min": 15.0,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG2",
+   "t": "10-18 15:50",
+   "peso_max_menos_hh": -18,
+   "min_sobre_hh": 0,
+   "faja_max": 1257,
+   "otra_linea_corta": true,
+   "avisado_min": 1.0,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG2",
+   "t": "10-18 16:57",
+   "peso_max_menos_hh": -50,
+   "min_sobre_hh": 0,
+   "faja_max": 719,
+   "otra_linea_corta": true,
+   "avisado_min": NaN,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG2",
+   "t": "10-22 18:16",
+   "peso_max_menos_hh": -57,
+   "min_sobre_hh": 0,
+   "faja_max": 1238,
+   "otra_linea_corta": true,
+   "avisado_min": NaN,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG2",
+   "t": "10-25 19:20",
+   "peso_max_menos_hh": -10,
+   "min_sobre_hh": 0,
+   "faja_max": 1053,
+   "otra_linea_corta": true,
+   "avisado_min": 60.0,
+   "causa": "ambas líneas (causa común)"
+  },
+  {
+   "L": "SAG2",
+   "t": "10-25 19:59",
+   "peso_max_menos_hh": 19,
+   "min_sobre_hh": 3,
+   "faja_max": 911,
+   "otra_linea_corta": true,
+   "avisado_min": NaN,
+   "causa": "peso sobre el límite alto"
+  }
+ ],
+ "niveles": {
+  "aviso": "≤60 t del corte y ≤30 min",
+  "alerta": "≤30 t y ≤20 min"
+ },
+ "SAG1": {
+  "cortes_por_peso": 6,
+  "avisados": 4,
+  "anticipacion_min_aviso": [
+   16,
+   12,
+   32,
+   19
+  ],
+  "anticipacion_min_alerta": [
+   12,
+   11,
+   6,
+   12
+  ],
+  "falsas_dia_aviso": 4.1,
+  "falsas_dia_alerta": 0.7
+ },
+ "SAG2": {
+  "cortes_por_peso": 1,
+  "avisados": 0,
+  "falsas_dia_aviso": 6.4,
+  "falsas_dia_alerta": 2.1
+ }
+}

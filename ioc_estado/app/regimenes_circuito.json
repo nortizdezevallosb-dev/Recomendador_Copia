@@ -1,0 +1,534 @@
+{
+ "periodo": "25-Oct-2025 – 25-Oct-2026",
+ "dias": 365,
+ "resolucion": "10 min",
+ "tph_normal_p50": 6644,
+ "regimenes": {
+  "bypass parcial HV041": {
+   "pct_tiempo": 19.4,
+   "episodios": 389,
+   "por_mes": 32.4,
+   "dur_min_p50": 50.0,
+   "dur_min_p90": 581.9999999999993,
+   "tph_p50": 6616,
+   "efecto_tph_pct": -0.4,
+   "pebbles_p50": 836,
+   "silo_p50": 56,
+   "silo_pend_tph": -19.0
+  },
+  "normal (1 chancadora instalada)": {
+   "pct_tiempo": 35.5,
+   "episodios": 733,
+   "por_mes": 61.0,
+   "dur_min_p50": 160.0,
+   "dur_min_p90": 588.0000000000007,
+   "tph_p50": 6498,
+   "efecto_tph_pct": -2.2,
+   "pebbles_p50": 851,
+   "silo_p50": 61,
+   "silo_pend_tph": -1.0
+  },
+  "normal (2 chancadoras)": {
+   "pct_tiempo": 17.6,
+   "episodios": 1149,
+   "por_mes": 95.7,
+   "dur_min_p50": 50.0,
+   "dur_min_p90": 170.0,
+   "tph_p50": 6644,
+   "efecto_tph_pct": 0.0,
+   "pebbles_p50": 1007,
+   "silo_p50": 59,
+   "silo_pend_tph": -18.0
+  },
+  "pebbles en HH": {
+   "pct_tiempo": 1.0,
+   "episodios": 81,
+   "por_mes": 6.7,
+   "dur_min_p50": 20.0,
+   "dur_min_p90": 40.0,
+   "tph_p50": 6452,
+   "efecto_tph_pct": -2.9,
+   "pebbles_p50": 1260,
+   "silo_p50": 69,
+   "silo_pend_tph": 13.0
+  },
+  "peso en límite": {
+   "pct_tiempo": 4.2,
+   "episodios": 474,
+   "por_mes": 39.5,
+   "dur_min_p50": 30.0,
+   "dur_min_p90": 60.0,
+   "tph_p50": 6379,
+   "efecto_tph_pct": -4.0,
+   "pebbles_p50": 1035,
+   "silo_p50": 63,
+   "silo_pend_tph": -14.0
+  },
+  "planta parada": {
+   "pct_tiempo": 3.8,
+   "episodios": 39,
+   "por_mes": 3.2,
+   "dur_min_p50": 50.0,
+   "dur_min_p90": 1368.000000000006,
+   "tph_p50": 0,
+   "efecto_tph_pct": -100.0,
+   "pebbles_p50": 0,
+   "silo_p50": 25,
+   "silo_pend_tph": 0.0
+  },
+  "silo alto": {
+   "pct_tiempo": 0.1,
+   "episodios": 4,
+   "por_mes": 0.3,
+   "dur_min_p50": 25.0,
+   "dur_min_p90": 37.0,
+   "tph_p50": 5917,
+   "efecto_tph_pct": -10.9,
+   "pebbles_p50": 823,
+   "silo_p50": 86,
+   "silo_pend_tph": 3.0
+  },
+  "sin chancado · pebbles a CV-003": {
+   "pct_tiempo": 0.9,
+   "episodios": 49,
+   "por_mes": 4.1,
+   "dur_min_p50": 20.0,
+   "dur_min_p90": 72.00000000000003,
+   "tph_p50": 6188,
+   "efecto_tph_pct": -6.9,
+   "pebbles_p50": 825,
+   "silo_p50": 59,
+   "silo_pend_tph": 5.0
+  },
+  "sin chancado · silo acumulando": {
+   "pct_tiempo": 1.2,
+   "episodios": 84,
+   "por_mes": 7.0,
+   "dur_min_p50": 20.0,
+   "dur_min_p90": 40.0,
+   "tph_p50": 6694,
+   "efecto_tph_pct": 0.8,
+   "pebbles_p50": 503,
+   "silo_p50": 33,
+   "silo_pend_tph": 227.0
+  },
+  "solo SAG1": {
+   "pct_tiempo": 2.9,
+   "episodios": 75,
+   "por_mes": 6.2,
+   "dur_min_p50": 60.0,
+   "dur_min_p90": 546.0000000000001,
+   "tph_p50": 3350,
+   "efecto_tph_pct": -49.6,
+   "pebbles_p50": 396,
+   "silo_p50": 45,
+   "silo_pend_tph": -8.0
+  },
+  "solo SAG2": {
+   "pct_tiempo": 1.3,
+   "episodios": 59,
+   "por_mes": 4.9,
+   "dur_min_p50": 50.0,
+   "dur_min_p90": 272.0,
+   "tph_p50": 3439,
+   "efecto_tph_pct": -48.2,
+   "pebbles_p50": 503,
+   "silo_p50": 53,
+   "silo_pend_tph": -10.0
+  },
+  "una chancadora": {
+   "pct_tiempo": 12.2,
+   "episodios": 490,
+   "por_mes": 40.8,
+   "dur_min_p50": 80.0,
+   "dur_min_p90": 300.0,
+   "tph_p50": 6705,
+   "efecto_tph_pct": 0.9,
+   "pebbles_p50": 825,
+   "silo_p50": 56,
+   "silo_pend_tph": 29.0
+  }
+ },
+ "altapendiente_pct": {
+  "ambas": 46.4,
+  "sin dato": 21.2,
+  "CV-010": 18.2,
+  "CV-009": 11.3,
+  "ninguna": 3.0
+ },
+ "chancadoras_pct_post_CR002": {
+  "0": 4.5,
+  "1": 36.8,
+  "2": 58.8
+ },
+ "bypass_pct": 24.6,
+ "puesta_en_marcha_CR002": "16-Apr-2026",
+ "eras": {
+  "1 chancadora instalada": {
+   "dias": 173,
+   "tph_p50": 6479,
+   "pebbles_p50": 848,
+   "silo_p50": 60,
+   "pct_sin_chancado": 3.3,
+   "pct_bypass": 16.5,
+   "pct_peb_hh": 0.4
+  },
+  "2 chancadoras instaladas": {
+   "dias": 192,
+   "tph_p50": 6653,
+   "pebbles_p50": 909,
+   "silo_p50": 58,
+   "pct_sin_chancado": 1.5,
+   "pct_bypass": 27.2,
+   "pct_peb_hh": 2.8
+  }
+ },
+ "altapendiente_pct_post_CR002": {
+  "ambas": 47.2,
+  "sin dato": 17.5,
+  "CV-009": 17.1,
+  "CV-010": 15.6,
+  "ninguna": 2.6
+ },
+ "por_mes": {
+  "2025-10": {
+   "TPH": 6114.4,
+   "PEB": 961.1,
+   "una_chanc": 96.7,
+   "sin_chanc": 3.3,
+   "bypass": 3.6,
+   "peb_hh": 0.2
+  },
+  "2025-11": {
+   "TPH": 6531.1,
+   "PEB": 819.7,
+   "una_chanc": 96.0,
+   "sin_chanc": 4.0,
+   "bypass": 18.2,
+   "peb_hh": 0.2
+  },
+  "2025-12": {
+   "TPH": 6071.0,
+   "PEB": 779.4,
+   "una_chanc": 88.7,
+   "sin_chanc": 11.3,
+   "bypass": 12.6,
+   "peb_hh": 0.7
+  },
+  "2026-01": {
+   "TPH": 6393.1,
+   "PEB": 877.0,
+   "una_chanc": 97.8,
+   "sin_chanc": 2.2,
+   "bypass": 26.1,
+   "peb_hh": 0.5
+  },
+  "2026-02": {
+   "TPH": 6649.8,
+   "PEB": 789.6,
+   "una_chanc": 95.9,
+   "sin_chanc": 4.1,
+   "bypass": 25.3,
+   "peb_hh": 0.1
+  },
+  "2026-03": {
+   "TPH": 6522.7,
+   "PEB": 806.5,
+   "una_chanc": 90.1,
+   "sin_chanc": 9.9,
+   "bypass": 14.1,
+   "peb_hh": 0.4
+  },
+  "2026-04": {
+   "TPH": 6664.7,
+   "PEB": 834.3,
+   "una_chanc": 82.1,
+   "sin_chanc": 3.4,
+   "bypass": 25.5,
+   "peb_hh": 0.4
+  },
+  "2026-05": {
+   "TPH": 6861.1,
+   "PEB": 803.4,
+   "una_chanc": 26.6,
+   "sin_chanc": 2.2,
+   "bypass": 38.6,
+   "peb_hh": 1.6
+  },
+  "2026-06": {
+   "TPH": 6692.2,
+   "PEB": 762.5,
+   "una_chanc": 61.6,
+   "sin_chanc": 2.6,
+   "bypass": 62.7,
+   "peb_hh": 1.4
+  },
+  "2026-07": {
+   "TPH": 6414.1,
+   "PEB": 838.2,
+   "una_chanc": 38.5,
+   "sin_chanc": 8.4,
+   "bypass": 27.2,
+   "peb_hh": 0.2
+  },
+  "2026-08": {
+   "TPH": 6367.6,
+   "PEB": 1035.9,
+   "una_chanc": 22.0,
+   "sin_chanc": 1.2,
+   "bypass": 11.4,
+   "peb_hh": 6.8
+  },
+  "2026-09": {
+   "TPH": 6465.3,
+   "PEB": 983.4,
+   "una_chanc": 31.3,
+   "sin_chanc": 1.6,
+   "bypass": 17.3,
+   "peb_hh": 2.7
+  },
+  "2026-10": {
+   "TPH": 6436.8,
+   "PEB": 1094.2,
+   "una_chanc": 24.8,
+   "sin_chanc": 13.2,
+   "bypass": 20.9,
+   "peb_hh": 4.4
+  }
+ },
+ "situaciones": [
+  {
+   "de": "peso en límite",
+   "a": "normal (2 chancadoras)",
+   "n": 544,
+   "por_mes": 45.3,
+   "dur_min_p50": 50.0,
+   "dTPH_1h_p50": 12,
+   "vuelve_a": "peso en límite"
+  },
+  {
+   "de": "normal (2 chancadoras)",
+   "a": "peso en límite",
+   "n": 386,
+   "por_mes": 32.1,
+   "dur_min_p50": 30.0,
+   "dTPH_1h_p50": -55,
+   "vuelve_a": "normal (2 chancadoras)"
+  },
+  {
+   "de": "sin chancado · silo acumulando",
+   "a": "normal (1 chancadora instalada)",
+   "n": 343,
+   "por_mes": 28.6,
+   "dur_min_p50": 140.0,
+   "dTPH_1h_p50": 13,
+   "vuelve_a": "sin chancado · silo acumulando"
+  },
+  {
+   "de": "una chancadora",
+   "a": "normal (2 chancadoras)",
+   "n": 302,
+   "por_mes": 25.2,
+   "dur_min_p50": 70.0,
+   "dTPH_1h_p50": 4,
+   "vuelve_a": "peso en límite"
+  },
+  {
+   "de": "bypass parcial HV041",
+   "a": "normal (1 chancadora instalada)",
+   "n": 263,
+   "por_mes": 21.9,
+   "dur_min_p50": 170.0,
+   "dTPH_1h_p50": -3,
+   "vuelve_a": "bypass parcial HV041"
+  },
+  {
+   "de": "pebbles en HH",
+   "a": "normal (2 chancadoras)",
+   "n": 203,
+   "por_mes": 16.9,
+   "dur_min_p50": 40.0,
+   "dTPH_1h_p50": -10,
+   "vuelve_a": "pebbles en HH"
+  },
+  {
+   "de": "normal (2 chancadoras)",
+   "a": "una chancadora",
+   "n": 191,
+   "por_mes": 15.9,
+   "dur_min_p50": 30.0,
+   "dTPH_1h_p50": 10,
+   "vuelve_a": "normal (2 chancadoras)"
+  },
+  {
+   "de": "sin chancado · pebbles a CV-003",
+   "a": "bypass parcial HV041",
+   "n": 181,
+   "por_mes": 15.1,
+   "dur_min_p50": 150.0,
+   "dTPH_1h_p50": -17,
+   "vuelve_a": "sin chancado · pebbles a CV-003"
+  },
+  {
+   "de": "sin chancado · silo acumulando",
+   "a": "una chancadora",
+   "n": 114,
+   "por_mes": 9.5,
+   "dur_min_p50": 125.0,
+   "dTPH_1h_p50": 1,
+   "vuelve_a": "sin chancado · silo acumulando"
+  },
+  {
+   "de": "normal (1 chancadora instalada)",
+   "a": "bypass parcial HV041",
+   "n": 92,
+   "por_mes": 7.7,
+   "dur_min_p50": 20.0,
+   "dTPH_1h_p50": -71,
+   "vuelve_a": "normal (1 chancadora instalada)"
+  },
+  {
+   "de": "bypass parcial HV041",
+   "a": "una chancadora",
+   "n": 83,
+   "por_mes": 6.9,
+   "dur_min_p50": 110.0,
+   "dTPH_1h_p50": 59,
+   "vuelve_a": "bypass parcial HV041"
+  },
+  {
+   "de": "bypass parcial HV041",
+   "a": "normal (2 chancadoras)",
+   "n": 60,
+   "por_mes": 5.0,
+   "dur_min_p50": 80.0,
+   "dTPH_1h_p50": 80,
+   "vuelve_a": "peso en límite"
+  },
+  {
+   "de": "normal (2 chancadoras)",
+   "a": "pebbles en HH",
+   "n": 57,
+   "por_mes": 4.7,
+   "dur_min_p50": 20.0,
+   "dTPH_1h_p50": -50,
+   "vuelve_a": "normal (2 chancadoras)"
+  },
+  {
+   "de": "peso en límite",
+   "a": "una chancadora",
+   "n": 55,
+   "por_mes": 4.6,
+   "dur_min_p50": 60.0,
+   "dTPH_1h_p50": 28,
+   "vuelve_a": "normal (2 chancadoras)"
+  },
+  {
+   "de": "sin chancado · pebbles a CV-003",
+   "a": "normal (1 chancadora instalada)",
+   "n": 42,
+   "por_mes": 3.5,
+   "dur_min_p50": 300.0,
+   "dTPH_1h_p50": 21,
+   "vuelve_a": "bypass parcial HV041"
+  },
+  {
+   "de": "una chancadora",
+   "a": "peso en límite",
+   "n": 40,
+   "por_mes": 3.3,
+   "dur_min_p50": 20.0,
+   "dTPH_1h_p50": -113,
+   "vuelve_a": "normal (2 chancadoras)"
+  },
+  {
+   "de": "una chancadora",
+   "a": "sin chancado · silo acumulando",
+   "n": 40,
+   "por_mes": 3.3,
+   "dur_min_p50": 20.0,
+   "dTPH_1h_p50": 30,
+   "vuelve_a": "una chancadora"
+  },
+  {
+   "de": "normal (1 chancadora instalada)",
+   "a": "sin chancado · silo acumulando",
+   "n": 37,
+   "por_mes": 3.1,
+   "dur_min_p50": 20.0,
+   "dTPH_1h_p50": -8,
+   "vuelve_a": "normal (1 chancadora instalada)"
+  },
+  {
+   "de": "solo SAG1",
+   "a": "normal (1 chancadora instalada)",
+   "n": 37,
+   "por_mes": 3.1,
+   "dur_min_p50": 140.0,
+   "dTPH_1h_p50": 1071,
+   "vuelve_a": "sin chancado · silo acumulando"
+  },
+  {
+   "de": "pebbles en HH",
+   "a": "peso en límite",
+   "n": 36,
+   "por_mes": 3.0,
+   "dur_min_p50": 20.0,
+   "dTPH_1h_p50": -187,
+   "vuelve_a": "normal (2 chancadoras)"
+  },
+  {
+   "de": "solo SAG2",
+   "a": "normal (1 chancadora instalada)",
+   "n": 36,
+   "por_mes": 3.0,
+   "dur_min_p50": 120.0,
+   "dTPH_1h_p50": 1556,
+   "vuelve_a": "sin chancado · silo acumulando"
+  },
+  {
+   "de": "bypass parcial HV041",
+   "a": "sin chancado · pebbles a CV-003",
+   "n": 34,
+   "por_mes": 2.8,
+   "dur_min_p50": 20.0,
+   "dTPH_1h_p50": 26,
+   "vuelve_a": "bypass parcial HV041"
+  },
+  {
+   "de": "una chancadora",
+   "a": "bypass parcial HV041",
+   "n": 31,
+   "por_mes": 2.6,
+   "dur_min_p50": 20.0,
+   "dTPH_1h_p50": 46,
+   "vuelve_a": "una chancadora"
+  },
+  {
+   "de": "normal (1 chancadora instalada)",
+   "a": "solo SAG1",
+   "n": 28,
+   "por_mes": 2.3,
+   "dur_min_p50": 35.0,
+   "dTPH_1h_p50": -1562,
+   "vuelve_a": "normal (1 chancadora instalada)"
+  },
+  {
+   "de": "normal (2 chancadoras)",
+   "a": "bypass parcial HV041",
+   "n": 27,
+   "por_mes": 2.2,
+   "dur_min_p50": 20.0,
+   "dTPH_1h_p50": 1,
+   "vuelve_a": "normal (2 chancadoras)"
+  }
+ ],
+ "reglas": [
+  "Una chancadora: 12.2 % del año, 40.8 episodios/mes, p50 80 min; silo 29.0 t/h. TPH 0.9 % vs normal. Acción: confirmar descarga a CV-011, bajar setpoint de pebbles del APC antes de que el silo pase 80 % y priorizar la línea con más peso.",
+  "sin chancado · silo acumulando: 1.2 % del año, p50 20 min, TPH 0.8 % vs normal; el silo (700 t) da ~3.1 h de autonomía al ritmo típico.",
+  "sin chancado · pebbles a CV-003: 0.9 % del año, p50 20 min, TPH -6.9 % vs normal; el silo (700 t) da ~140.0 h de autonomía al ritmo típico.",
+  "Pebbles en HH (>90 % del límite de corte): 1.0 % del año; TPH -2.9 %. Cerca del HH se corta la alimentación de ambos SAG: actuar con el límite APC de pebbles, no esperar el corte.",
+  "Peso en límite: 4.2 % del año, TPH -4.0 % vs normal."
+ ],
+ "aprendido": "2026-10-25 23:01"
+}

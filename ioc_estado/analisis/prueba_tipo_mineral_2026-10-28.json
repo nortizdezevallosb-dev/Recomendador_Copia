@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-10-28",
+ "fuente_tipo": "export MineStar Fleet 2024-01-01..2026-10-23 + Kusto (trazabilidad camiones) 2026-10-20..; empalme corr 0.999",
+ "diccionario": {
+  "HY/H": "hipogeno (Mzone 5)",
+  "SS/S": "supergeno (Mzone 3)",
+  "A/B": "alta/baja ley"
+ },
+ "ucs_confiable_desde": "2026-05-01 (2024 otra version; ene-2025..abr-2026 ~0)",
+ "validacion_ucs": "UCS camiones alineado vs IOC.PILE31.UCS_ALINEADO 26-27 oct: mismo nivel y forma (61->70 MPa)",
+ "resultado": {
+  "CE": "tipo como ajuste sobre modelo de produccion 2026.09.26b: test 15-sep..27-oct no mejora (RMSE 7.57->7.66 SAG1, 7.75->7.88 SAG2); ult 20-27 oct ~igual",
+  "pebbles": "desvio horario: SAG1 sin mejora; SAG2 RMSE 14.42->14.14 %",
+  "UCS": "no agrega sobre Axb alineado",
+  "correlaciones": "pebbles diario vs HYA% 0.33-0.35; vs Axb -0.35/-0.54; HIP chancado 2-4 h antes vs desvio pebbles 0.14-0.19"
+ },
+ "decision": "no integrar a modelos; mantener indicador de tipo; reentrenar con senales del proyecto trazabilidad camiones cuando termine",
+ "archivos": [
+  "analisis/camiones_tipo_2024-2026.parquet",
+  "analisis/tipo_mineral_chancado_1min_2026.parquet",
+  "analisis/tipo_mineral_alineado_1min_2026.parquet",
+  "analisis/ce_prod_reproducido_2026.parquet",
+  "analisis/pile31_local_2026.parquet",
+  "analisis/ce_raw_1min_2026_completo.parquet"
+ ]
+}

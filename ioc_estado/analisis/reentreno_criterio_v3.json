@@ -1,0 +1,39 @@
+{
+ "periodo": [
+  "2026-10-10 16:00:00",
+  "2026-11-09 16:00:00"
+ ],
+ "corte_test": "2026-10-31 16:00:00",
+ "TPH_REF": 900.0,
+ "cobertura_tonelaje": 1.0,
+ "n_train": 2872,
+ "n_test": 1281,
+ "mae_C_10min": {
+  "v2": 42.6,
+  "v3": 78.2,
+  "persistencia": 34.0
+ },
+ "hopper_2h": {
+  "n": 404,
+  "v2": {
+   "mae": 8.2,
+   "sesgo": 5.39
+  },
+  "v3": {
+   "mae": 7.1,
+   "sesgo": 1.05
+  },
+  "v3_con_tope_faja3": {
+   "mae": 7.16,
+   "sesgo": 1.13
+  },
+  "persistencia": {
+   "mae": 7.23,
+   "sesgo": -0.29
+  }
+ },
+ "efecto_FE001_mas100_hopper_2h": {
+  "n": 150,
+  "media_%": -1.19
+ }
+}

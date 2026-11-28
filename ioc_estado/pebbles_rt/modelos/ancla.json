@@ -1,0 +1,19 @@
+{
+  "SAG1": {
+    "q": 0.001,
+    "r": 0.0013200090491334022,
+    "banda": [
+      -0.189,
+      0.189
+    ]
+  },
+  "SAG2": {
+    "q": 0.003,
+    "r": 0.0022615973796880793,
+    "banda": [
+      -0.128,
+      0.128
+    ]
+  },
+  "nota": "v4 2026-09-26: q y r elegidos en VAL (jul-14 ago 2026); banda = max |p05,p95| del residuo con ancla en TEST (15 ago-15 sep 2026, fuera de muestra), ~90 % de cobertura."
+}

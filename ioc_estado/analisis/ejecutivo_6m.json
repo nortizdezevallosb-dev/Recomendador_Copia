@@ -1,0 +1,154 @@
+{
+ "nota": "t/h = toneladas perdidas / horas con APC en automático",
+ "premio_frenazos": {
+  "SAG1": {
+   "toques": 704,
+   "toques_por_guardia": 2.92,
+   "horas_auto": 3390,
+   "t_por_toque": 49.2,
+   "t_por_toque_med": 13.7,
+   "t_placebo": 5.2,
+   "t_neta_por_toque": 44.0,
+   "th_equiv": 9.1,
+   "kt_anio": 65.0,
+   "guardias": 241,
+   "t_guardia_media": 110.0,
+   "t_guardia_sd": 173.0,
+   "tph_medio": 3239,
+   "techo_medio": 3373,
+   "disponibilidad_auto": 0.82,
+   "t_neta_ic80": [
+    40.2,
+    47.8
+   ]
+  },
+  "SAG2": {
+   "toques": 930,
+   "toques_por_guardia": 3.6,
+   "horas_auto": 3428,
+   "t_por_toque": 31.7,
+   "t_por_toque_med": 8.1,
+   "t_placebo": 5.5,
+   "t_neta_por_toque": 26.2,
+   "th_equiv": 7.1,
+   "kt_anio": 51.0,
+   "guardias": 258,
+   "t_guardia_media": 86.0,
+   "t_guardia_sd": 150.0,
+   "tph_medio": 3308,
+   "techo_medio": 3389,
+   "disponibilidad_auto": 0.83,
+   "t_neta_ic80": [
+    23.6,
+    28.6
+   ]
+  }
+ },
+ "chancadora": {
+  "periodo": [
+   "2024-07-01 00:00:00",
+   "2026-10-27 00:00:00"
+  ],
+  "n_temprano": 238,
+  "n_tarde": 49,
+  "t_perdidas_crudo": {
+   "temprano": 683,
+   "tarde": 790
+  },
+  "hop78_pct": {
+   "temprano": 44,
+   "tarde": 43
+  },
+  "efecto_emparejado_t": 90,
+  "ic80": [
+   -158,
+   291
+  ],
+  "estratos": [
+   [
+    0,
+    0,
+    41,
+    9,
+    866,
+    930
+   ],
+   [
+    0,
+    1,
+    26,
+    6,
+    674,
+    661
+   ],
+   [
+    0,
+    2,
+    11,
+    3,
+    1337,
+    313
+   ],
+   [
+    1,
+    0,
+    29,
+    7,
+    629,
+    1177
+   ],
+   [
+    1,
+    1,
+    26,
+    8,
+    473,
+    942
+   ],
+   [
+    1,
+    2,
+    19,
+    6,
+    1005,
+    880
+   ],
+   [
+    2,
+    0,
+    7,
+    3,
+    612,
+    976
+   ],
+   [
+    2,
+    2,
+    51,
+    6,
+    405,
+    234
+   ]
+  ],
+  "eventos_tarde_por_anio": 21,
+  "th_equiv": 0.2
+ },
+ "piloto": {
+  "SAG1_red30": {
+   "guardias_por_brazo": 431,
+   "semanas": 61.6
+  },
+  "SAG1_red50": {
+   "guardias_por_brazo": 156,
+   "semanas": 22.3
+  },
+  "SAG2_red30": {
+   "guardias_por_brazo": 531,
+   "semanas": 75.9
+  },
+  "SAG2_red50": {
+   "guardias_por_brazo": 191,
+   "semanas": 27.3
+  }
+ }
+}

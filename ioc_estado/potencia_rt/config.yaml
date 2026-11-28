@@ -1,0 +1,95 @@
+# =============================================================================
+#  Servicio de potencia SAG a 1 min — IOC Quellaveco
+#  SAG1: híbrido con geometría dinámica (seguimiento)  ·  SAG2: explicativo (seguimiento)
+#  Ambas: pronóstico solo-mineral (explicativo, ancla rezagada 24 h)
+# =============================================================================
+version: "2026.09.22"
+
+rutas:
+  potencia_1min: /home/datalab/.ioc_estado/potencia_1min       # paquete de modelos (con el parche de geometria_sag)
+  geometria_sag: /home/datalab/.ioc_estado/geometria_sag
+  estado: ./estado                                           # cache 1 min, inventario de bolas, contador Mt, eventos de bolas
+  salida: ./salida
+
+modelos:
+  SAG1: {tipo: hibrido, archivo: modelos/potencia1m_hibrido_SAG1_geodin.pkl, pronostico: modelos/potencia1m_explicativo_SAG1.json}
+  SAG2: {tipo: explicativo, archivo: modelos/potencia1m_explicativo_SAG2.json, pronostico: modelos/potencia1m_explicativo_SAG2.json}
+  bandas: modelos/bandas.json          # q95 |residuo| fuera de muestra
+
+servicio:
+  cache_h: 80              # ≥ 72 h (mediana móvil de 3 d de las variables dX) + 8 h de margen
+  relectura_h: 6           # cada ciclo vuelve a leer 6 h (datos tardíos) y recalcula bolas desde ahí
+  publicar_max_min: 180    # si hubo atraso, se publican todos los minutos pendientes hasta este tope
+  republicar_min: 60       # siempre se reescriben los últimos 60 min (recargas de bolas que se cierran tarde)
+  datasource: IOC Modelos
+  prefijo: IOC.POT
+  zona_horaria: America/Lima
+
+fuente:
+  datasource_planta: QVC-PHD-MES
+  prefijo_pila: IOC.PILE31          # cambiar a IOC.PILE cuando el stockpile pase a producción
+  tags:
+    SAG1_TPH: PCS.P.ML1_ALIMENTACION.3140WIT118.PV.PV_OUT.VALUE
+    SAG2_TPH: PCS.P.ML2_ALIMENTACION.3140WIT318.PV.PV_OUT.VALUE
+    SAG1_Potencia: PCS.P.ML1_SM.3210MI001.MILLDRIVE.POWER.VALUE
+    SAG2_Potencia: PCS.P.ML2_SM.3210MI002.MILLDRIVE.POWER.VALUE
+    SAG1_RPM: PCS.P.ML1_SM.3210MI001.MILLDRIVE.RBKOUT.VALUE
+    SAG2_RPM: PCS.P.ML2_SM.3210MI002.MILLDRIVE.RBKOUT.VALUE
+    SAG1_Peso: PCS.P.ML1_SM.3210WI200.PV.PV_OUT.VALUE
+    SAG2_Peso: PCS.P.ML2_SM.3210WI363.PV.PV_OUT.VALUE
+    SAG1_P80: PCS.P.ML1_ALIMENTACION.3140AI124AH24.PV.VALUE
+    SAG2_P80: PCS.P.ML2_ALIMENTACION.3140AI341AH24.PV.VALUE
+    SAG1_Finos: PCS.P.ML1_ALIMENTACION.3140AI124AH20.PV.VALUE
+    SAG2_Finos: PCS.P.ML2_ALIMENTACION.3140AI341AH20.PV.VALUE
+    SAG1_Grueso: PCS.P.ML1_ALIMENTACION.3140AI124AH23.PV.VALUE
+    SAG2_Grueso: PCS.P.ML2_ALIMENTACION.3140AI341AH23.PV.VALUE
+    "Fracción pasante acumulada -1 SAG 1": PCS.P.ML1_ALIMENTACION.3140AI124AH20.PV.VALUE
+    "Fracción pasante acumulada +1 a -3 SAG 1": PCS.P.ML1_ALIMENTACION.3140AI124AH21.PV.VALUE
+    "Fracción pasante acumulada +3 a -6 SAG 1": PCS.P.ML1_ALIMENTACION.3140AI124AH22.PV.VALUE
+    "Fracción pasante acumulada +6 SAG 1": PCS.P.ML1_ALIMENTACION.3140AI124AH23.PV.VALUE
+    "Fracción pasante acumulada -1 SAG 2": PCS.P.ML2_ALIMENTACION.3140AI341AH20.PV.VALUE
+    "Fracción pasante acumulada +1 a -3 SAG 2": PCS.P.ML2_ALIMENTACION.3140AI341AH21.PV.VALUE
+    "Fracción pasante acumulada +3 a -6 SAG 2": PCS.P.ML2_ALIMENTACION.3140AI341AH22.PV.VALUE
+    "Fracción pasante acumulada +6 SAG 2": PCS.P.ML2_ALIMENTACION.3140AI341AH23.PV.VALUE
+    SAG1_Pebbles: PCS.P.CPE_RETORNO.3220WIT149.PV.PV_OUT.VALUE
+    SAG2_Pebbles: PCS.P.CPE_RETORNO.3220WIT178.PV.PV_OUT.VALUE
+    SAG1_Agua: PCS.P.ML1_SM.3210FIC071.PID.PV.VALUE
+    SAG2_Agua: PCS.P.ML2_SM.3210FIC171.PID.PV.VALUE
+    Potencia Pebble 1: PCS.P.CPE_CHANCADORAS.3220JI001.PV.PV_OUT.VALUE
+    Potencia Pebble 2: PCS.P.CPE_CHANCADORAS.3220JI002.PV.PV_OUT.VALUE
+    Nivel Stock Pile: PCS.P.CHP_FAJASTRANSP.2730LIT447B.PV.PV_OUT.VALUE
+    Bomba1_Caudal: PCS.P.ML1_DESCARGA.3210FIT604.PV.PV_OUT.VALUE
+    Bomba2_Caudal: PCS.P.ML1_DESCARGA.3210FIT624.PV.PV_OUT.VALUE
+    Bomba3_Caudal: PCS.P.ML2_DESCARGA.3210FIT704.PV.PV_OUT.VALUE
+    Bomba4_Caudal: PCS.P.ML2_DESCARGA.3210FIT724.PV.PV_OUT.VALUE
+    Feeder 1: PCS.P.ML1_ALIMENTACION.3140FE001.DRV.RBKOUT.VALUE
+    Feeder 2: PCS.P.ML1_ALIMENTACION.3140FE002.DRV.RBKOUT.VALUE
+    Feeder 3: PCS.P.ML1_ALIMENTACION.3140FE003.DRV.RBKOUT.VALUE
+    Feeder 4: PCS.P.ML1_ALIMENTACION.3140FE004.DRV.RBKOUT.VALUE
+    Feeder 5: PCS.P.ML2_ALIMENTACION.3140FE005.DRV.RBKOUT.VALUE
+    Feeder 6: PCS.P.ML2_ALIMENTACION.3140FE006.DRV.RBKOUT.VALUE
+    Feeder 7: PCS.P.ML2_ALIMENTACION.3140FE007.DRV.RBKOUT.VALUE
+    Feeder 8: PCS.P.ML2_ALIMENTACION.3140FE008.DRV.RBKOUT.VALUE
+    RunStop Feeder 1: DOM.P.ML1_ALIMENTACION.3140FE001.DRV.STATUS1.HLT
+    RunStop Feeder 2: DOM.P.ML1_ALIMENTACION.3140FE002.DRV.STATUS1.HLT
+    RunStop Feeder 3: DOM.P.ML1_ALIMENTACION.3140FE003.DRV.STATUS1.HLT
+    RunStop Feeder 4: DOM.P.ML1_ALIMENTACION.3140FE004.DRV.STATUS1.HLT
+    RunStop Feeder 5: DOM.P.ML2_ALIMENTACION.3140FE005.DRV.STATUS1.HLT
+    RunStop Feeder 6: DOM.P.ML2_ALIMENTACION.3140FE006.DRV.STATUS1.HLT
+    RunStop Feeder 7: DOM.P.ML2_ALIMENTACION.3140FE007.DRV.STATUS1.HLT
+    RunStop Feeder 8: DOM.P.ML2_ALIMENTACION.3140FE008.DRV.STATUS1.HLT
+  bolas_totalizador:
+    SAG 1: PCS.P.ML1_ALIMENTACION.3210QFQIC961.TOT.CS
+    SAG 2: PCS.P.ML2_ALIMENTACION.3210QFQIC971.TOT.CS
+  # mineral alineado: señales del stockpile v3.1 (<prefijo_pila>.<SUFIJO>)
+  mineral:
+    Cu alineado: CU_ALINEADO
+    Axb alineado: AXB_ALINEADO
+    Cao alineado: CAO_ALINEADO
+    Cpy alineado: CPY_ALINEADO
+    BWI alineado: BWI_ALINEADO
+    publicable: PUBLICABLE
+    Axb P60: AXB_P60
+    Axb P120: AXB_P120
+    BWI P60: BWI_P60
+    BWI P120: BWI_P120

@@ -1,0 +1,133 @@
+{
+ "mill": "SAG1",
+ "feats": [
+  "NM",
+  "NM2",
+  "Axb",
+  "P80",
+  "arranque",
+  "d1",
+  "d1_2"
+ ],
+ "coef": {
+  "NM": 5175.908212554959,
+  "NM2": -2250.692709428952,
+  "Axb": -10.684011461166474,
+  "P80": 11.866487247887289,
+  "arranque": 302.61831695803505,
+  "d1": 10.239460945562058,
+  "d1_2": -0.0033832236251201847
+ },
+ "b0": -8039.0845200169415,
+ "efectos_fijos": {
+  "C4": -7737.636357953894,
+  "C5": -7545.659237855827,
+  "C6": -9077.312807270368,
+  "C7": -8340.53268207999
+ },
+ "rangos": {
+  "Peso": [
+   895.0348266601562,
+   1112.17626953125
+  ],
+  "RPM": [
+   7.164576053619385,
+   9.194609642028809
+  ],
+  "Axb": [
+   34.95118026733398,
+   67.23594207763672
+  ],
+  "P80": [
+   66.09176483154297,
+   95.66941986083984
+  ],
+  "pebret": [
+   3.5396759510040283,
+   566.4942626953125
+  ]
+ },
+ "banda_q95_kW": 843.3330119580534,
+ "ancla": {
+  "ventana": "24h",
+  "rezago": "1h"
+ },
+ "campanas": [
+  "C4",
+  "C5",
+  "C6",
+  "C7"
+ ],
+ "desgaste": "d1 común (no usar en what-if)",
+ "confianza": {
+  "Peso": "cuantitativo",
+  "RPM": "cuantitativo",
+  "arranque": "cuantitativo (SAG2) / direccional (SAG1)",
+  "Axb": "direccional (±55 %)",
+  "P80": "direccional (±40–50 %)",
+  "pebret": "cuantitativo en SAG2 (±40 %)",
+  "d1": "no usar para what-if"
+ },
+ "tramos_limpios": {
+  "C5": 110,
+  "C7": 60
+ },
+ "bolas": {
+  "tau_dias": 30,
+  "desde": "2024-07-13 00:00:00",
+  "recarga_t_dia": 21.145374048437283,
+  "energia_media_kW": 16371.80078125,
+  "B_ss_t": 634.3612214531184,
+  "consumo_g_kWh": 53.81553794718824,
+  "en_modelo": false,
+  "dP_dB_kW_por_t": 0.0
+ },
+ "estabilidad": {
+  "Peso (kW/t)": {
+   "efecto": 6.2754236454951595,
+   "inestabilidad_pct": 34.0,
+   "signo_estable": true,
+   "what-if": "acepta"
+  },
+  "RPM (kW/rpm)": {
+   "efecto": 2912.6336115436216,
+   "inestabilidad_pct": 3.0,
+   "signo_estable": true,
+   "what-if": "acepta"
+  },
+  "Axb (kW/u)": {
+   "efecto": -10.684011461166474,
+   "inestabilidad_pct": 48.0,
+   "signo_estable": true,
+   "what-if": "acepta"
+  },
+  "P80 (kW/mm)": {
+   "efecto": 11.866487247887289,
+   "inestabilidad_pct": 22.0,
+   "signo_estable": true,
+   "what-if": "acepta"
+  },
+  "arranque (kW)": {
+   "efecto": 302.61831695803505,
+   "inestabilidad_pct": 22.0,
+   "signo_estable": true,
+   "what-if": "acepta"
+  }
+ },
+ "pronostico": {
+  "feats": [
+   "Axb",
+   "BWI"
+  ],
+  "co": {
+   "Axb": -43.587283152042225,
+   "BWI": 336.096976153588
+  },
+  "b0": 15304.963975274472,
+  "banda_q95_kW": 3473.5251932205147,
+  "ancla": {
+   "ventana": "24h",
+   "rezago": "24h"
+  }
+ }
+}

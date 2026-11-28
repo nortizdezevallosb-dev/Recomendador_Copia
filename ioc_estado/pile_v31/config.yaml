@@ -1,0 +1,103 @@
+# =============================================================================
+# Stockpile v3.1 — Quellaveco / IOC
+# Tags tomados de la configuración del servicio en producción (actualizada 15-sep-2026).
+# Clave = columna que usa el modelo (misma que la exportación a 1 min).
+# =============================================================================
+servicio:
+  paso_min: 1                   # el modelo corre a 1 minuto (validado sobre 2,7 años a 1 min)
+  motor: flask                  # el ciclo de cada minuto lo corre motor_ioc dentro del Flask (DataLab no permite
+                                # programar notebooks a menos de 15 min, y la terminal no tiene sesión de Seeq).
+                                # servicio_v31.py y vigilante_v31.ipynb quedan solo como referencia.
+  segundo_de_disparo: 15        # cada ciclo arranca en hh:mm:15 y calcula hasta hh:mm:00
+  publicar: true
+  ventana_h: 48                 # cada ciclo recalcula 48 h completas: no hay estado del modelo
+  relectura_h: 6                # cada ciclo vuelve a leer las últimas 6 h (la ley de mina puede llegar tarde)
+  publicar_min: 5               # minutos que se reescriben en Seeq por ciclo (programado cada 1 min)
+  balance_cada_min: 60          # la alarma de balance (7 días) se recalcula una vez por hora
+  modo: shadow                  # shadow → publica con prefijo_shadow; produccion → prefijo
+  prefijo: IOC.PILE
+  prefijo_shadow: IOC.PILE31    # no pisa las señales del servicio actual mientras se valida
+  zona_horaria: America/Lima
+
+rutas:
+  cache: ./cache/datos_1min.parquet
+  balance: ./cache/balance.parquet
+  salida: ./salida/
+  bloqueo: ./cache/ciclo.lock
+
+fuente:
+  # orden de prioridad cuando un nombre existe en varios datasources
+  # leyes de mina: [0F0349FB…] es la fuente del export de entrenamiento (verificado idéntico a ADX, 22-sep-2026)
+  datasources: ["QVC-PHD-MES", "[0F0349FB-8031-66E0-B5C0-61CD82A528CE]", "QVC-ADX-SITE"]
+  # OJO: .HLT suele significar "halted". El servicio actual lo tiene verificado en false.
+  runstop_invertido: false
+
+guardas:
+  cobertura_minima: 0.60        # bajo esto no se publican leyes
+  cobertura_parcial: 0.85       # bajo esto SALUD = 1
+  nivel_minimo: 60              # el servicio actual usa 45; con datos a 1 min la alineación
+                                # se pierde bajo 60 % (r = 0,09), por eso se mantiene 60
+  latencia_maxima_cu_mina_min: 30
+  tph_minimo: 3000
+
+tags:
+  # --- ley y geometalurgia en el chancado (familia ANALZR-AMPS-GRADES) ---
+  Cu mina:   "ANALZR-AMPS-GRADES.GRADE-CUT.READING"
+  Axb mina:  "ANALZR-AMPS-GRADES.AXB.READING"
+  BWI mina:  "ANALZR-AMPS-GRADES.BWI23.READING"
+  CuS mina:  "ANALZR-AMPS-GRADES.GRADE-CUS.READING"
+  CuCN mina: "ANALZR-AMPS-GRADES.GRADE-CUCN.READING"
+  Mont mina: "ANALZR-AMPS-GRADES.MONT18.READING"
+  Cao mina:  "ANALZR-AMPS-GRADES.CAO18.READING"
+  Fe mina:   "ANALZR-AMPS-GRADES.GRADE-FE.READING"
+  Bn mina:   "ANALZR-AMPS-GRADES.GRADE-BN.READING"
+  Cc mina:   "ANALZR-AMPS-GRADES.CC.READING"
+  Cpy mina:  "ANALZR-AMPS-GRADES.CPY.READING"
+  Cv mina:   "ANALZR-AMPS-GRADES.CV.READING"
+  Py mina:   "ANALZR-AMPS-GRADES.PY.READING"
+  UCS mina:  "ANALZR-AMPS-GRADES.UCS.READING"   # resistencia a la compresión (MPa), misma familia que Axb/BWI
+  # --- planta ---
+  Cu planta:         "PCS.P.3210AI710A.PV.PV_OUT.VALUE"
+  Nivel Stock Pile:  "PCS.P.CHP_FAJASTRANSP.2730LIT447B.PV.PV_OUT.VALUE"
+  SAG1_TPH:          "PCS.P.ML1_ALIMENTACION.3140WIT118.PV.PV_OUT.VALUE"
+  SAG2_TPH:          "PCS.P.ML2_ALIMENTACION.3140WIT318.PV.PV_OUT.VALUE"
+  SAG1_Finos:        "PCS.P.ML1_ALIMENTACION.3140AI124AH20.PV.VALUE"
+  SAG2_Finos:        "PCS.P.ML2_ALIMENTACION.3140AI341AH20.PV.VALUE"
+  # --- chancado primario ---
+  # Total a la pila: totalizador 2730WIC058 (−2,2 % contra los SAG). La suma de
+  # 2610WI001 + 2610WI101 da +45 % y NO se usa como total; esos dos solo ponderan
+  # la granulometría de cada faja.
+  Ton CH Prim Tot:   "PCS.P.CHP_FAJASTRANSP.2730WIC058.PID.PV.VALUE"
+  Ton CH Prim 1:     "PCS.P.CHP_CHANCADOR1.2610WI001.PV.PV_OUT.VALUE"
+  Ton CH Prim 2:     "PCS.P.CHP_CHANCADOR2.2610WI101.PV.PV_OUT.VALUE"
+  "Fracción pasante acumulada -1 Faja 1 CH Prim": "PCS.P.CHP_FAJASTRANSP.2730AI061AH20.PV.PV_OUT.VALUE"
+  "Fracción pasante acumulada -1 Faja 2 CH Prim": "PCS.P.CHP_FAJASTRANSP.2730AI061BH20.PV.PV_OUT.VALUE"
+  # --- feeders ---
+  Feeder 1: "PCS.P.ML1_ALIMENTACION.3140FE001.DRV.RBKOUT.VALUE"
+  Feeder 2: "PCS.P.ML1_ALIMENTACION.3140FE002.DRV.RBKOUT.VALUE"
+  Feeder 3: "PCS.P.ML1_ALIMENTACION.3140FE003.DRV.RBKOUT.VALUE"
+  Feeder 4: "PCS.P.ML1_ALIMENTACION.3140FE004.DRV.RBKOUT.VALUE"
+  Feeder 5: "PCS.P.ML2_ALIMENTACION.3140FE005.DRV.RBKOUT.VALUE"
+  Feeder 6: "PCS.P.ML2_ALIMENTACION.3140FE006.DRV.RBKOUT.VALUE"
+  Feeder 7: "PCS.P.ML2_ALIMENTACION.3140FE007.DRV.RBKOUT.VALUE"
+  Feeder 8: "PCS.P.ML2_ALIMENTACION.3140FE008.DRV.RBKOUT.VALUE"
+  RunStop Feeder 1: "DOM.P.ML1_ALIMENTACION.3140FE001.DRV.STATUS1.HLT"
+  RunStop Feeder 2: "DOM.P.ML1_ALIMENTACION.3140FE002.DRV.STATUS1.HLT"
+  RunStop Feeder 3: "DOM.P.ML1_ALIMENTACION.3140FE003.DRV.STATUS1.HLT"
+  RunStop Feeder 4: "DOM.P.ML1_ALIMENTACION.3140FE004.DRV.STATUS1.HLT"
+  RunStop Feeder 5: "DOM.P.ML2_ALIMENTACION.3140FE005.DRV.STATUS1.HLT"
+  RunStop Feeder 6: "DOM.P.ML2_ALIMENTACION.3140FE006.DRV.STATUS1.HLT"
+  RunStop Feeder 7: "DOM.P.ML2_ALIMENTACION.3140FE007.DRV.STATUS1.HLT"
+  RunStop Feeder 8: "DOM.P.ML2_ALIMENTACION.3140FE008.DRV.STATUS1.HLT"
+
+# Nombres heredados que ya consume la app de tonelaje y el tablero.
+# En modo produccion se publican con estos nombres además de los nuevos.
+compatibilidad:
+  CU_CABEZA_EST: Cu alineado corregido
+  CU_PRON_60:    Cu planta pronostico +60 min
+  CU_PRON_120:   Cu planta pronostico +120 min
+  COBERTURA:     cobertura
+  ETA_P50:       ETA p50 (min)
+  ETA_P10:       ETA p10 (min)
+  ETA_P90:       ETA p90 (min)
+  SALUD:         salud

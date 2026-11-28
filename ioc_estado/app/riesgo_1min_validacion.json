@@ -1,0 +1,438 @@
+{
+ "resolucion": "1 min",
+ "periodo": "27-Oct-2025 – 27-Oct-2026",
+ "definicion": "caída = TPH media 5 min − TPH media 15 min entre +16 y +30 min ≥ 150 t/h, línea en marcha",
+ "generado": "2026-11-05 13:23",
+ "lineas": {
+  "SAG1": {
+   "n_min": 497207,
+   "base_pct": 9.45,
+   "caida_media_th": 348,
+   "reglas": {
+    "R1": {
+     "pct_tiempo": 8.7,
+     "prob_caida": 19.2,
+     "veces_base": 2.03,
+     "cubre_caidas": 17.7
+    },
+    "R2": {
+     "pct_tiempo": 13.0,
+     "prob_caida": 20.6,
+     "veces_base": 2.18,
+     "cubre_caidas": 28.3
+    },
+    "R3": {
+     "pct_tiempo": 18.5,
+     "prob_caida": 17.1,
+     "veces_base": 1.81,
+     "cubre_caidas": 33.6
+    },
+    "R4": {
+     "pct_tiempo": 9.0,
+     "prob_caida": 10.3,
+     "veces_base": 1.09,
+     "cubre_caidas": 9.9
+    }
+   },
+   "niveles": {
+    "BAJO": {
+     "pct_tiempo": 64.3,
+     "prob_caida": 5.9,
+     "veces_base": 0.62,
+     "cubre_caidas": 40.2
+    },
+    "MEDIO": {
+     "pct_tiempo": 24.1,
+     "prob_caida": 13.7,
+     "veces_base": 1.45,
+     "cubre_caidas": 35.0
+    },
+    "ALTO": {
+     "pct_tiempo": 11.5,
+     "prob_caida": 20.4,
+     "veces_base": 2.16,
+     "cubre_caidas": 24.8
+    }
+   },
+   "por_mes_medio_alto": {
+    "2025-10": {
+     "base": 10.6,
+     "prob": 13.8,
+     "veces_base": 1.3
+    },
+    "2025-11": {
+     "base": 6.0,
+     "prob": 8.8,
+     "veces_base": 1.48
+    },
+    "2025-12": {
+     "base": 8.4,
+     "prob": 13.4,
+     "veces_base": 1.61
+    },
+    "2026-01": {
+     "base": 11.3,
+     "prob": 16.1,
+     "veces_base": 1.42
+    },
+    "2026-02": {
+     "base": 6.9,
+     "prob": 15.5,
+     "veces_base": 2.25
+    },
+    "2026-03": {
+     "base": 9.9,
+     "prob": 16.3,
+     "veces_base": 1.65
+    },
+    "2026-04": {
+     "base": 7.5,
+     "prob": 16.4,
+     "veces_base": 2.2
+    },
+    "2026-05": {
+     "base": 2.7,
+     "prob": 9.8,
+     "veces_base": 3.64
+    },
+    "2026-06": {
+     "base": 12.2,
+     "prob": 20.8,
+     "veces_base": 1.7
+    },
+    "2026-07": {
+     "base": 16.9,
+     "prob": 19.4,
+     "veces_base": 1.15
+    },
+    "2026-08": {
+     "base": 14.5,
+     "prob": 18.1,
+     "veces_base": 1.25
+    },
+    "2026-09": {
+     "base": 8.1,
+     "prob": 12.1,
+     "veces_base": 1.48
+    },
+    "2026-10": {
+     "base": 9.0,
+     "prob": 14.5,
+     "veces_base": 1.6
+    }
+   },
+   "anticipacion": {
+    "MEDIO+": {
+     "caidas": 4154,
+     "con_aviso_pct": 49.0,
+     "aviso_mediana_min": 29.0,
+     "aviso_ge_10min_pct": 36.5
+    },
+    "ALTO": {
+     "caidas": 4154,
+     "con_aviso_pct": 15.7,
+     "aviso_mediana_min": 9.0,
+     "aviso_ge_10min_pct": 7.5
+    },
+    "inicios_caida": 4154
+   },
+   "fuera_de_muestra": [
+    {
+     "mes": "2026-01",
+     "base": 11.3,
+     "pct_tiempo_alerta": 47.8,
+     "prob_caida_alerta": 15.2,
+     "veces_base": 1.35,
+     "cubre_caidas": 64.4
+    },
+    {
+     "mes": "2026-02",
+     "base": 6.4,
+     "pct_tiempo_alerta": 33.4,
+     "prob_caida_alerta": 9.5,
+     "veces_base": 1.49,
+     "cubre_caidas": 49.6
+    },
+    {
+     "mes": "2026-03",
+     "base": 9.5,
+     "pct_tiempo_alerta": 43.5,
+     "prob_caida_alerta": 13.9,
+     "veces_base": 1.47,
+     "cubre_caidas": 63.8
+    },
+    {
+     "mes": "2026-04",
+     "base": 7.5,
+     "pct_tiempo_alerta": 34.7,
+     "prob_caida_alerta": 14.3,
+     "veces_base": 1.92,
+     "cubre_caidas": 66.7
+    },
+    {
+     "mes": "2026-05",
+     "base": 2.7,
+     "pct_tiempo_alerta": 24.7,
+     "prob_caida_alerta": 6.9,
+     "veces_base": 2.55,
+     "cubre_caidas": 63.2
+    },
+    {
+     "mes": "2026-06",
+     "base": 12.2,
+     "pct_tiempo_alerta": 46.1,
+     "prob_caida_alerta": 19.2,
+     "veces_base": 1.57,
+     "cubre_caidas": 72.4
+    },
+    {
+     "mes": "2026-07",
+     "base": 16.9,
+     "pct_tiempo_alerta": 84.2,
+     "prob_caida_alerta": 18.0,
+     "veces_base": 1.07,
+     "cubre_caidas": 89.7
+    },
+    {
+     "mes": "2026-08",
+     "base": 14.5,
+     "pct_tiempo_alerta": 54.4,
+     "prob_caida_alerta": 19.3,
+     "veces_base": 1.33,
+     "cubre_caidas": 72.6
+    },
+    {
+     "mes": "2026-09",
+     "base": 8.1,
+     "pct_tiempo_alerta": 37.8,
+     "prob_caida_alerta": 13.1,
+     "veces_base": 1.61,
+     "cubre_caidas": 60.9
+    },
+    {
+     "mes": "2026-10",
+     "base": 9.0,
+     "pct_tiempo_alerta": 30.4,
+     "prob_caida_alerta": 17.7,
+     "veces_base": 1.96,
+     "cubre_caidas": 59.6
+    }
+   ]
+  },
+  "SAG2": {
+   "n_min": 488269,
+   "base_pct": 7.79,
+   "caida_media_th": 363,
+   "reglas": {
+    "R1": {
+     "pct_tiempo": 13.8,
+     "prob_caida": 16.8,
+     "veces_base": 2.16,
+     "cubre_caidas": 29.8
+    },
+    "R2": {
+     "pct_tiempo": 20.0,
+     "prob_caida": 14.8,
+     "veces_base": 1.9,
+     "cubre_caidas": 38.0
+    },
+    "R3": {
+     "pct_tiempo": 0.1,
+     "prob_caida": 20.1,
+     "veces_base": 2.58,
+     "cubre_caidas": 0.1
+    },
+    "R4": {
+     "pct_tiempo": 3.1,
+     "prob_caida": 15.3,
+     "veces_base": 1.97,
+     "cubre_caidas": 6.1
+    }
+   },
+   "niveles": {
+    "BAJO": {
+     "pct_tiempo": 72.1,
+     "prob_caida": 5.3,
+     "veces_base": 0.67,
+     "cubre_caidas": 48.6
+    },
+    "MEDIO": {
+     "pct_tiempo": 18.9,
+     "prob_caida": 11.8,
+     "veces_base": 1.52,
+     "cubre_caidas": 28.7
+    },
+    "ALTO": {
+     "pct_tiempo": 9.0,
+     "prob_caida": 19.6,
+     "veces_base": 2.51,
+     "cubre_caidas": 22.6
+    }
+   },
+   "por_mes_medio_alto": {
+    "2025-10": {
+     "base": 18.9,
+     "prob": 20.3,
+     "veces_base": 1.07
+    },
+    "2025-11": {
+     "base": 10.3,
+     "prob": 15.7,
+     "veces_base": 1.52
+    },
+    "2025-12": {
+     "base": 12.1,
+     "prob": 17.8,
+     "veces_base": 1.48
+    },
+    "2026-01": {
+     "base": 7.9,
+     "prob": 13.0,
+     "veces_base": 1.66
+    },
+    "2026-02": {
+     "base": 4.4,
+     "prob": 15.0,
+     "veces_base": 3.44
+    },
+    "2026-03": {
+     "base": 8.6,
+     "prob": 18.7,
+     "veces_base": 2.18
+    },
+    "2026-04": {
+     "base": 6.1,
+     "prob": 14.3,
+     "veces_base": 2.36
+    },
+    "2026-05": {
+     "base": 4.9,
+     "prob": 10.5,
+     "veces_base": 2.14
+    },
+    "2026-06": {
+     "base": 4.3,
+     "prob": 12.0,
+     "veces_base": 2.77
+    },
+    "2026-07": {
+     "base": 8.2,
+     "prob": 10.5,
+     "veces_base": 1.28
+    },
+    "2026-08": {
+     "base": 10.0,
+     "prob": 14.3,
+     "veces_base": 1.44
+    },
+    "2026-09": {
+     "base": 8.7,
+     "prob": 15.0,
+     "veces_base": 1.72
+    },
+    "2026-10": {
+     "base": 5.8,
+     "prob": 11.3,
+     "veces_base": 1.97
+    }
+   },
+   "anticipacion": {
+    "MEDIO+": {
+     "caidas": 2582,
+     "con_aviso_pct": 46.7,
+     "aviso_mediana_min": 37.5,
+     "aviso_ge_10min_pct": 33.9
+    },
+    "ALTO": {
+     "caidas": 2582,
+     "con_aviso_pct": 16.8,
+     "aviso_mediana_min": 12.0,
+     "aviso_ge_10min_pct": 9.6
+    },
+    "inicios_caida": 2582
+   },
+   "fuera_de_muestra": [
+    {
+     "mes": "2026-01",
+     "base": 7.9,
+     "pct_tiempo_alerta": 21.0,
+     "prob_caida_alerta": 16.2,
+     "veces_base": 2.06,
+     "cubre_caidas": 43.3
+    },
+    {
+     "mes": "2026-02",
+     "base": 3.2,
+     "pct_tiempo_alerta": 11.3,
+     "prob_caida_alerta": 10.6,
+     "veces_base": 3.37,
+     "cubre_caidas": 38.0
+    },
+    {
+     "mes": "2026-03",
+     "base": 8.2,
+     "pct_tiempo_alerta": 24.3,
+     "prob_caida_alerta": 19.6,
+     "veces_base": 2.39,
+     "cubre_caidas": 58.0
+    },
+    {
+     "mes": "2026-04",
+     "base": 6.1,
+     "pct_tiempo_alerta": 29.0,
+     "prob_caida_alerta": 13.6,
+     "veces_base": 2.25,
+     "cubre_caidas": 65.3
+    },
+    {
+     "mes": "2026-05",
+     "base": 4.9,
+     "pct_tiempo_alerta": 26.5,
+     "prob_caida_alerta": 11.3,
+     "veces_base": 2.3,
+     "cubre_caidas": 61.0
+    },
+    {
+     "mes": "2026-06",
+     "base": 4.3,
+     "pct_tiempo_alerta": 40.5,
+     "prob_caida_alerta": 7.7,
+     "veces_base": 1.77,
+     "cubre_caidas": 71.5
+    },
+    {
+     "mes": "2026-07",
+     "base": 8.2,
+     "pct_tiempo_alerta": 42.6,
+     "prob_caida_alerta": 12.0,
+     "veces_base": 1.47,
+     "cubre_caidas": 62.5
+    },
+    {
+     "mes": "2026-08",
+     "base": 10.0,
+     "pct_tiempo_alerta": 31.4,
+     "prob_caida_alerta": 14.9,
+     "veces_base": 1.5,
+     "cubre_caidas": 47.2
+    },
+    {
+     "mes": "2026-09",
+     "base": 8.7,
+     "pct_tiempo_alerta": 42.1,
+     "prob_caida_alerta": 15.0,
+     "veces_base": 1.72,
+     "cubre_caidas": 72.3
+    },
+    {
+     "mes": "2026-10",
+     "base": 5.8,
+     "pct_tiempo_alerta": 39.4,
+     "prob_caida_alerta": 11.1,
+     "veces_base": 1.93,
+     "cubre_caidas": 76.3
+    }
+   ]
+  }
+ }
+}

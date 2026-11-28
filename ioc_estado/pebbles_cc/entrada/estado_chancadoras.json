@@ -1,0 +1,21 @@
+{
+ "CR002": {
+  "estado": "asentamiento",
+  "forros_nuevos": "2026-11-07 14:24",
+  "bowl_mm": 514,
+  "css_inicial_mm": 28.0,
+  "fases": [
+   [
+    "2026-11-07 14:24",
+    "2026-11-07 20:24",
+    "50 % de amperaje (~120 A)"
+   ],
+   [
+    "2026-11-07 20:24",
+    "2026-11-07 22:24",
+    "75 % de amperaje"
+   ]
+  ],
+  "nota": "cambio de bowl y mantle 06–07 nov (mantenimiento mecánico); setting de entrega 28–30 mm"
+ }
+}

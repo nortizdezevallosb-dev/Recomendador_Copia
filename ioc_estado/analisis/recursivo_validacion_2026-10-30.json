@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-10-30",
+ "dureza_aparente": {
+  "metodo": "factor (1.er componente principal) de desvíos vs mediana 7 d de CE sin carga/alimentación/desgaste, pebbles/t, rpm, peso y TPH; pesos aprendidos hasta abr-2026 sin UCS",
+  "corr_UCS_SAG1": 0.38,
+  "corr_HIP_SAG1": 0.41,
+  "corr_UCS_SAG2": 0.23,
+  "corr_HIP_SAG2": 0.42
+ },
+ "recursivo": {
+  "metodo": "Kalman sobre 5 coeficientes del residuo del modelo físico vigente, q=3e-4, una hora adelante",
+  "rmse_hora_SAG1": {
+   "produccion": 6.92,
+   "recursivo": 5.1
+  },
+  "rmse_hora_SAG2": {
+   "produccion": 6.95,
+   "recursivo": 5.14
+  },
+  "ult6sem_SAG1": {
+   "produccion": 6.74,
+   "recursivo": 4.57
+  },
+  "ult6sem_SAG2": {
+   "produccion": 6.27,
+   "recursivo": 4.45
+  },
+  "peso_vel_SAG1": {
+   "produccion": 8.14,
+   "recursivo": 6.19
+  },
+  "peso_vel_SAG2": {
+   "produccion": 9.12,
+   "recursivo": 6.51
+  }
+ },
+ "archivos": [
+  "app/recursivo.py",
+  "app/recursivo_param.json",
+  "app/recursivo_estado.json",
+  "analisis/recursivo_SAG1_1h.parquet",
+  "analisis/recursivo_SAG2_1h.parquet"
+ ]
+}

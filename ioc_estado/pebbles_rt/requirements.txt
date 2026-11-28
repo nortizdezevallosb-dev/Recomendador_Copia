@@ -1,0 +1,9 @@
+numpy
+pandas>=2.0
+scipy
+scikit-learn==1.8.0
+joblib
+pyarrow
+pyarrow-hotfix>=0.7
+pyyaml
+pytest

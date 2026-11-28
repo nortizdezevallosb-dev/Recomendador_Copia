@@ -1,0 +1,31 @@
+Axb,gran,palanca,SAG1,SAG2,planta,delta,E1,E2
+32,finos típicos / F80 típico,base,3431,3430,6861,0,3621,3619
+32,finos típicos / F80 típico,reparto óptimo SAG1→SAG2,3277,3619,6896,35,3621,3619
+32,finos típicos / F80 típico,−0.2 rpm ambas,3580,3492,7072,211,3621,3619
+32,finos típicos / F80 típico,+20 t bolas sostenido,3560,3525,7084,223,3621,3619
+32,finos típicos / F80 típico,"CSS 13 mm, 2 chancadoras",3473,3472,6945,83,3621,3619
+32,finos típicos / F80 típico,combinado (rpm+bolas+reparto),3709,3583,7292,431,3621,3619
+36,finos típicos / F80 típico,base,3441,3470,6911,0,3682,3714
+36,finos típicos / F80 típico,reparto óptimo SAG1→SAG2,3240,3711,6951,40,3682,3714
+36,finos típicos / F80 típico,−0.2 rpm ambas,3593,3534,7127,216,3682,3714
+36,finos típicos / F80 típico,+20 t bolas sostenido,3570,3567,7136,225,3682,3714
+36,finos típicos / F80 típico,"CSS 13 mm, 2 chancadoras",3483,3512,6995,84,3682,3714
+36,finos típicos / F80 típico,combinado (rpm+bolas+reparto),3699,3666,7365,454,3682,3714
+39,finos típicos / F80 típico,base,3449,3499,6948,0,3732,3786
+39,finos típicos / F80 típico,reparto óptimo SAG1→SAG2,3209,3779,6988,40,3732,3786
+39,finos típicos / F80 típico,−0.2 rpm ambas,3603,3565,7167,219,3732,3786
+39,finos típicos / F80 típico,+20 t bolas sostenido,3578,3597,7175,227,3732,3786
+39,finos típicos / F80 típico,"CSS 13 mm, 2 chancadoras",3491,3542,7032,84,3732,3786
+39,finos típicos / F80 típico,combinado (rpm+bolas+reparto),3674,3739,7413,465,3732,3786
+36,muchos finos / F80 fino,base,3329,3410,6739,0,3797,3890
+36,muchos finos / F80 fino,reparto óptimo SAG1→SAG2,2924,3890,6814,75,3797,3890
+36,muchos finos / F80 fino,−0.2 rpm ambas,3474,3469,6944,205,3797,3890
+36,muchos finos / F80 fino,+20 t bolas sostenido,3454,3505,6959,220,3797,3890
+36,muchos finos / F80 fino,"CSS 13 mm, 2 chancadoras",3369,3451,6821,82,3797,3890
+36,muchos finos / F80 fino,combinado (rpm+bolas+reparto),3370,3847,7217,479,3797,3890
+36,pocos finos / F80 grueso,base,3557,3536,7093,0,3574,3553
+36,pocos finos / F80 grueso,reparto óptimo SAG1→SAG2,3556,3537,7093,0,3574,3553
+36,pocos finos / F80 grueso,−0.2 rpm ambas,3573,3466,7039,-54,3574,3553
+36,pocos finos / F80 grueso,+20 t bolas sostenido,3659,3603,7261,169,3574,3553
+36,pocos finos / F80 grueso,"CSS 13 mm, 2 chancadoras",3574,3553,7127,34,3574,3553
+36,pocos finos / F80 grueso,combinado (rpm+bolas+reparto),3660,3516,7177,84,3574,3553
